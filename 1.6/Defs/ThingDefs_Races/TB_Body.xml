@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BodyDef>
+    <defName>TB_BaseRobot</defName>
+    <label>heaven forged thorax</label>
+    <corePart>
+      <def>TB_Thorax</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <groups>
+        <li>Torso</li>
+      </groups>
+      <parts>
+        <li>
+          <def>TB_MechanicalNeck</def>
+          <coverage>0.10</coverage>
+          <height>Top</height>
+          <parts>
+            <li>
+              <def>MechanicalHead</def>
+              <coverage>0.80</coverage>
+              <groups>
+                <li>HeadAttackTool</li>
+              </groups>
+              <parts>
+                <li>
+                  <def>TB_ArtificialBrain</def>
+                  <coverage>0.10</coverage>
+                  <depth>Inside</depth>
+                </li>
+                <li>
+                  <def>TB_SightSensor</def>
+                  <customLabel>left heaven-forged eye</customLabel>
+                  <coverage>0.9</coverage>
+                </li>
+                <li>
+                  <def>TB_SightSensor</def>
+                  <customLabel>left heaven-forged eye</customLabel>
+                  <coverage>0.9</coverage>
+                </li>
+                <li>
+                  <def>TB_HearingSensor</def>
+                  <customLabel>right heaven-forged ear</customLabel>
+                  <coverage>0.7</coverage>
+                </li>
+                <li>
+                  <def>TB_HearingSensor</def>
+                  <customLabel>right heaven-forged ear</customLabel>
+                  <coverage>0.7</coverage>
+                </li>
+                <li>
+                  <def>TB_SmellSensor</def>
+                  <coverage>0.3</coverage>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>TB_MechanicalShoulder</def>
+          <customLabel>left heaven-forged shoulder</customLabel>
+          <coverage>0.12</coverage>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <def>TB_MechanicalArm</def>
+              <customLabel>left heaven-forged arm</customLabel>
+              <coverage>0.6</coverage>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <!--这个parts就根据不同的机械族改parts就好-->
+              <parts>
+                <li>
+                  <def>Blade</def>
+                  <customLabel>left blade</customLabel>
+                  <coverage>0.3</coverage>
+                  <groups>
+                    <li>LeftBlade</li>
+                  </groups>
+                </li>
+                <li>
+                  <def>MechanicalHand</def>
+                  <customLabel>left hand</customLabel>
+                  <coverage>0.2</coverage>
+                  <height>Bottom</height>
+                  <parts>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>left pinky</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>left middle finger</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>LeftHand</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>left index finger</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>left thumb</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>TB_MechanicalShoulder</def>
+          <customLabel>right heaven-forged shoulder</customLabel>
+          <coverage>0.12</coverage>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <def>TB_MechanicalArm</def>
+              <customLabel>right heaven-forged arm</customLabel>
+              <coverage>0.6</coverage>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <parts>
+                <li>
+                  <!--这个parts就根据不同的机械族改parts就好-->
+                  <def>Blade</def>
+                  <customLabel>right blade</customLabel>
+                  <coverage>0.3</coverage>
+                  <groups>
+                    <li>RightBlade</li>
+                  </groups>
+                </li>
+                <li>
+                  <def>MechanicalHand</def>
+                  <customLabel>right hand</customLabel>
+                  <coverage>0.2</coverage>
+                  <height>Bottom</height>
+                  <parts>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>right pinky</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>right middle finger</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>RightHand</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>right index finger</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <def>MechanicalFinger</def>
+                      <customLabel>right thumb</customLabel>
+                      <coverage>0.15</coverage>
+                      <groups>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>left heaven-forged leg</customLabel>
+          <coverage>0.14</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <def>MechanicalFoot</def>
+              <customLabel>left foot</customLabel>
+              <coverage>0.2</coverage>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>right heaven-forged leg</customLabel>
+          <coverage>0.14</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <def>MechanicalFoot</def>
+              <customLabel>right foot</customLabel>
+              <coverage>0.2</coverage>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>Reactor</def>
+          <coverage>0.03</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>FluidReprocessor</def>
+          <coverage>0.04</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>FluidReprocessor</def>
+          <coverage>0.04</coverage>
+          <depth>Inside</depth>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  
+  <!-- 玄龟 -->
+  <BodyDef>
+    <defName>TB_TurtleLike</defName>
+    <label>heaven forged black tortoise</label>
+    <corePart>
+      <def>TurtleShell</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>Plastron</def>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>TB_Tail</def>
+          <coverage>0.05</coverage>
+        </li>
+        <li>
+          <def>TB_Spine</def>
+          <coverage>0.03</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>Reactor</def>
+          <coverage>0.03</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>FluidReprocessor</def>
+          <coverage>0.04</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>FluidReprocessor</def>
+          <coverage>0.04</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>MechanicalHead</def>
+		  <coverage>0.17</coverage>
+		  <groups>
+			<li>HeadAttackTool</li>
+		  </groups>
+		  <parts>
+			<li>
+			  <def>TB_ArtificialBrain</def>
+			  <coverage>0.18</coverage>
+			  <depth>Inside</depth>
+			</li>
+			<li>
+			  <def>TB_SightSensor</def>
+			  <customLabel>left heaven-forged eye</customLabel>
+			  <coverage>0.15</coverage>
+			</li>
+			<li>
+			  <def>TB_SightSensor</def>
+			  <customLabel>right heaven-forged eye</customLabel>
+			  <coverage>0.15</coverage>
+			</li>
+			<li>
+			  <def>TB_SmellSensor</def>
+			  <coverage>0.15</coverage>
+			</li>
+		  </parts>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>front left leg</customLabel>
+          <coverage>0.05</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>front right leg</customLabel>
+          <coverage>0.05</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>rear left leg</customLabel>
+          <coverage>0.05</coverage>
+          <height>Bottom</height>
+        </li>
+        <li>
+          <def>TB_MechanicalLeg</def>
+          <customLabel>rear right leg</customLabel>
+          <coverage>0.05</coverage>
+          <height>Bottom</height>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  
+  <!-- 太昊 --><!--要补28节装甲-->
+  <BodyDef>
+    <defName>TB_DragonA</defName>
+    <label>Taihao thorax</label>
+    <corePart>
+      <def>TB_ArmorPiece</def>
+	  <coverage>1.15</coverage>
+	  <customLabel>thorax armor</customLabel>
+      <height>Middle</height>
+      <depth>Outside</depth>
+	  <groups>
+        <li>Torso</li>
+      </groups>
+      <parts>
+        <li>
+          <def>TB_DragonHead</def>
+		  <customLabel>head armor</customLabel>
+          <coverage>0.15</coverage>
+          <height>Top</height>
+	    	  <depth>Outside</depth>
+          <groups>
+            <li>HeadAttackTool</li>
+          </groups>
+        </li>
+        <li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>First segment armor</customLabel>
+          <coverage>0.025</coverage>
+		  <depth>Outside</depth>
+          <parts>
+            <li>
+              <def>TB_DragonCore</def>
+			  <customLabel>core of the thunderbolt</customLabel>
+              <coverage>0.05</coverage>
+              <depth>Inside</depth>
+            </li>
+          </parts>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Second segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Third segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fourth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fifth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Sixth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Seventh segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eighth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Ninth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Tenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eleventh segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twelfth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Thirteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fourteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fifteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Sixteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Seventeenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eighteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Nineteenth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twentieth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-first segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-second segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-third segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-fourth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-fifth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-sixth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-seventh segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-eighth segment armor</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonTail</def>
+		  <customLabel>dragon tail</customLabel>
+          <coverage>0.15</coverage>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  <!-- 第二阶段 -->
+  <BodyDef>
+    <defName>TB_DragonAB</defName>
+    <label>Taihao thorax</label>
+    <corePart>
+      <def>TB_ArmorPiece</def>
+	  <coverage>1.0</coverage>
+	  <customLabel>dragon thorax</customLabel>
+      <height>Middle</height>
+      <depth>Outside</depth>
+	  <groups>
+        <li>Torso</li>
+      </groups>
+      <parts>
+        <li>
+          <def>TB_DragonHead</def>
+		  <customLabel>dragon head</customLabel>
+          <coverage>0.15</coverage>
+          <height>Top</height>
+          <groups>
+            <li>HeadAttackTool</li>
+          </groups>
+		  <parts>
+            <li>
+              <def>TB_Beacon</def>
+              <customLabel>left dragon horn beacon</customLabel>
+              <coverage>0.08</coverage>
+            </li>
+            <li>
+              <def>TB_Beacon</def>
+              <customLabel>right dragon horn beacon</customLabel>
+              <coverage>0.08</coverage>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>First segment</customLabel>
+          <coverage>0.025</coverage>
+          <parts>
+            <li>
+              <def>TB_DragonCore</def>
+			  <customLabel>core of the thunderbolt</customLabel>
+              <coverage>0.05</coverage>
+              <depth>Inside</depth>
+            </li>
+          </parts>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Second segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Third segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fourth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fifth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Sixth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Seventh segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eighth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Ninth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Tenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eleventh segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twelfth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Thirteenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fourteenth segment</customLabel>
+          <coverage>0.025</coverage>
+		  <parts>
+            <li>
+              <def>TB_Beacon</def>
+              <customLabel>left dragon wing beacon</customLabel>
+              <coverage>0.08</coverage>
+            </li>
+            <li>
+              <def>TB_Beacon</def>
+              <customLabel>right dragon wing beacon</customLabel>
+              <coverage>0.08</coverage>
+            </li>
+          </parts>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Fifteenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Sixteenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Seventeenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Eighteenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Nineteenth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twentieth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-first segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-second segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-third segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-fourth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-fifth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-sixth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-seventh segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonPiece</def>
+		  <customLabel>Twenty-eighth segment</customLabel>
+          <coverage>0.025</coverage>
+        </li>
+		<li>
+          <def>TB_DragonTail</def>
+		  <customLabel>dragon tail</customLabel>
+          <coverage>0.15</coverage>
+		  <parts>
+            <li>
+              <def>TB_Beacon</def>
+              <customLabel>dragon tail beacon</customLabel>
+              <coverage>0.08</coverage>
+            </li>
+          </parts>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  
+</Defs>  

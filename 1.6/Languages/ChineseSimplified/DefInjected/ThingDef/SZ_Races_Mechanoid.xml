@@ -1,0 +1,24 @@
+<LanguageData>
+  
+  <SZ_HeavenForgedRanger.label>神铸轻车</SZ_HeavenForgedRanger.label>
+  <SZ_HeavenForgedRanger.description>一个快速移动的天兵机械族单位，可能使用锋利的合金剑或动力杖集群作战，具有一定的威胁。</SZ_HeavenForgedRanger.description>
+
+  <SZ_HeavenForgedMarksman.label>神铸射手</SZ_HeavenForgedMarksman.label>
+  <SZ_HeavenForgedMarksman.description>一个快速移动的天兵机械族远程单位，使用射程极远的磁弩进行精确打击，殖民者在对抗时需要当心。</SZ_HeavenForgedMarksman.description>
+
+  <SZ_HeavenForgedPositionDestroyer.label>神铸破阵</SZ_HeavenForgedPositionDestroyer.label>
+  <SZ_HeavenForgedPositionDestroyer.description>天兵机械族的重型战车单位，威胁较大，攻守兼备，既可以用能量护盾阻挡敌人的攻击，用可以用强有力的近战武器快速地击溃敌人的防御。在受伤时，他可以调动纳米微械对自身进行短暂的强化，并提高战斗能力。</SZ_HeavenForgedPositionDestroyer.description>
+
+  <SZ_HeavenForgedThunder.label>神铸迅雷</SZ_HeavenForgedThunder.label>
+  <SZ_HeavenForgedThunder.description>天兵的重型远程单位，射程远，伤害较高，坚固的机械结构也赋予了它强大的承伤能力。通过共享数据与算力，他可以提高周围其它远程天兵的作战能力。</SZ_HeavenForgedThunder.description>
+
+  <SZ_HeavenForgedBattlefieldDestroyer.label>神铸破军</SZ_HeavenForgedBattlefieldDestroyer.label>
+  <SZ_HeavenForgedBattlefieldDestroyer.description>天兵机械族的“机械将军”，它通常出现在大规模的天兵机械族袭击中，具有相当高的智能，运筹帷幄。\n\n借助强有力的仿生肌肉纤维与推进器辅助，神铸破军可以高高跃起突入敌阵，还可以通过巨戟中的纳米机械将敌人的鲜血转化为修复自身所用的材料。\n\n在他的统领下天兵部队显示出惊人的组织性与战术水平，没有哪支在宇宙中游荡的舰队敢想象遇上神铸破军的后果。而现在，它已出现在你的面前了。</SZ_HeavenForgedBattlefieldDestroyer.description>
+
+  <SZ_DragonA.label>太昊</SZ_DragonA.label>
+  <SZ_DragonA.description>这是天兵机械族的终极杀器，由最精良工艺培育出的机械巨龙。\n\n“太昊”的本体实际上是被叼在巨龙口中的雷劫核心，它自上而下地输送能量，驱动着这台庞然大物的躯体整齐划一地行动。在战斗状态时，太昊不仅可以电离大气层引导出恐怖的天雷，还可以弹出表面的龙鳞，使其作为灵活的无人机加入战场。</SZ_DragonA.description>
+
+  <SZ_DragonAB.label>太昊</SZ_DragonAB.label>
+  <SZ_DragonAB.description>天兵机械族的终极杀器，由最精良工艺培育出的机械巨龙。\n\n尽管仍勉强维持着龙的形态，但此时的太昊已完全失去了作为龙的尊严，从其如蛇一般盘绕狂舞的机体中不断放出震慑人心的电磁波，似乎是想与这片大地同归于尽。除了不停释放的雷劫外，疯狂的龙吼也会调动着空气中的每一台纳米机械，它们会在太昊的号召下吸附并入侵敌人的身体，最后将其四分五裂。</SZ_DragonAB.description>
+  
+</LanguageData>

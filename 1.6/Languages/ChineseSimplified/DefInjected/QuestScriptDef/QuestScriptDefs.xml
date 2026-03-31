@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <DanRoomQuest.questDescriptionRules.rulesStrings>
+    <li>questDescription->一个由扫描仪扫描出来的天兵炼丹遗迹，令人兴奋的是，在我们破解完炼丹炉之后，就可以获得炼丹所需的丹引和材料！\n\n但是在这个遗迹中肯定隐藏着大量的天兵机械族守卫，另外据已有的情报判断，炼丹炉在被破解后还会导致天兵雕像被激活，一定要务必当心！</li>
+  </DanRoomQuest.questDescriptionRules.rulesStrings>
+
+  <DanRoomQuest.questNameRules.rulesStrings>
+    <li>questName->天兵炼丹炉</li>
+  </DanRoomQuest.questNameRules.rulesStrings>
+</LanguageData>

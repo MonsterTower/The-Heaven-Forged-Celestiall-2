@@ -1,0 +1,15 @@
+E:\Steam\steamapps\common\RimWorld\Mods\Dummy source\Assemblies\HitAct.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Dummy source\Source\source\obj\Debug\HitAct.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Dummy source\Source\source\obj\Debug\HitAct.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Dummy source\Source\source\obj\Debug\HitAct.csproj.CopyComplete
+E:\Steam\steamapps\common\RimWorld\Mods\Dummy source\Source\source\obj\Debug\HitAct.dll
+C:\Users\xlz\Desktop\C#\Dummies\Dummy source\Assemblies\HitAct.dll
+C:\Users\xlz\Desktop\C#\Dummies\Dummy source\Source\source\obj\Debug\HitAct.csproj.AssemblyReference.cache
+C:\Users\xlz\Desktop\C#\Dummies\Dummy source\Source\source\obj\Debug\HitAct.csproj.CoreCompileInputs.cache
+C:\Users\xlz\Desktop\C#\Dummies\Dummy source\Source\source\obj\Debug\HitAct.csproj.CopyComplete
+C:\Users\xlz\Desktop\C#\Dummies\Dummy source\Source\source\obj\Debug\HitAct.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\HitAct\obj\Debug\HitAct.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\HitAct\obj\Debug\HitAct.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\HitAct\obj\Debug\HitAct.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Assemblies\HitAct.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\HitAct\obj\Debug\HitAct.csproj.CopyComplete

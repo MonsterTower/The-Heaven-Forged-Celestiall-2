@@ -1,0 +1,27 @@
+<LanguageData>
+
+  <SZ_Melee_PowerSword.label>仿制神铸动力剑</SZ_Melee_PowerSword.label>
+  <SZ_Melee_PowerSword.description>采取神铸天兵锻造技术仿制出的神铸动力剑，它的出剑速度很快，能够对低护甲单位造成巨额伤害，但对装甲的穿透能力较弱。对于大多数闪耀世界的士兵而言，黑夜中闪烁的绿光往往意味着死神的降临。</SZ_Melee_PowerSword.description>
+
+  <SZ_Melee_EMPHammer.label>仿制神铸动力杖</SZ_Melee_EMPHammer.label>
+  <SZ_Melee_EMPHammer.description>采取神铸天兵锻造技术仿制出的动力杖，它的伤害极高，能够轻易击碎各种建筑和重型盔甲，同样它内置了EMP材料，能够它的攻击还能使得一些机械族设施失灵。它唯一的缺点就是出击速度较慢。</SZ_Melee_EMPHammer.description>
+
+  <SZ_Melee_Halberd.label>仿制神铸动力戟</SZ_Melee_Halberd.label>
+  <SZ_Melee_Halberd.description>采取神铸天兵仿制技术锻造而成的动力戟，这种戟在注入神铸合金之后伤害能力得到了极大的增强，它的护甲穿透能力被提升到了一个新的高度。\n\n这把戟能够对成群的敌人造成伤害。</SZ_Melee_Halberd.description>
+
+  <SZ_Melee_BreakingArmyHalberd.label>仿制神铸破军戟</SZ_Melee_BreakingArmyHalberd.label>
+  <SZ_Melee_BreakingArmyHalberd.description>采取神铸天兵仿制技术锻造而成的破军戟，这种戟在注入神铸合金之后伤害能力得到了极大的增强，它的护甲穿透能力被提升到了一个新的高度。\n\n这把戟能够对成群的敌人造成伤害，同时吸取敌人的鲜血用于治疗自己。</SZ_Melee_BreakingArmyHalberd.description>
+  
+  <SZ_Melee_PowerSword_P.label>仿制神铸动力剑</SZ_Melee_PowerSword_P.label>
+  <SZ_Melee_PowerSword_P.description>采取神铸天兵锻造技术仿制出的神铸动力剑，它的出剑速度很快，能够对低护甲单位造成巨额伤害，但对装甲的穿透能力较弱。对于大多数闪耀世界的士兵而言，黑夜中闪烁的绿光往往意味着死神的降临。</SZ_Melee_PowerSword_P.description>
+
+  <SZ_Melee_EMPHammer_P.label>仿制神铸动力杖</SZ_Melee_EMPHammer_P.label>
+  <SZ_Melee_EMPHammer_P.description>采取神铸天兵锻造技术仿制出的动力杖，它的伤害极高，能够轻易击碎各种建筑和重型盔甲，同样它内置了EMP材料，能够它的攻击还能使得一些机械族设施失灵。它唯一的缺点就是出击速度较慢。</SZ_Melee_EMPHammer_P.description>
+
+  <SZ_Melee_Halberd_P.label>仿制神铸动力戟</SZ_Melee_Halberd_P.label>
+  <SZ_Melee_Halberd_P.description>采取神铸天兵仿制技术锻造而成的破军戟，这种戟在注入神铸合金之后伤害能力得到了极大的增强，它的护甲穿透能力被提升到了一个新的高度。\n\n这把戟能够对成群的敌人造成伤害，同时吸取敌人的鲜血用于治疗自己。</SZ_Melee_Halberd_P.description>
+
+  <SZ_Melee_BreakingArmyHalberd_P.label>仿制神铸破军戟</SZ_Melee_BreakingArmyHalberd_P.label>
+  <SZ_Melee_BreakingArmyHalberd_P.description>采取神铸天兵仿制技术锻造而成的破军戟，这种戟在注入神铸合金之后伤害能力得到了极大的增强，它的护甲穿透能力被提升到了一个新的高度。\n\n这把戟能够对成群的敌人造成伤害，同时吸取敌人的鲜血用于治疗自己。</SZ_Melee_BreakingArmyHalberd_P.description>
+  
+</LanguageData>

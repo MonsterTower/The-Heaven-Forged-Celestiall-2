@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <ThingDef Name="SZ_RangedPlayerBase" ParentName="SZ_RangedBase" Abstract="True">
+    <recipeMaker>
+     <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>SZ_ShenZhuBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>14</Crafting>
+      </skillRequirements>
+	  <researchPrerequisites>
+        <li>SZ_XianBing</li>
+        <li>HighMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+	<comps>
+	  <li>
+        <compClass>CompQuality</compClass>
+      </li>
+    </comps>
+	<smeltable>true</smeltable>
+    <burnableByRecipe>true</burnableByRecipe>
+	<destroyOnDrop>false</destroyOnDrop>
+  </ThingDef>
+
+  <!-- 磁弩-->
+  <ThingDef ParentName="SZ_RangedPlayerBase">
+    <defName>SZ_MagenticCrossbowForged_P</defName>
+    <label>heaven-forged magentic crossbow</label>
+    <description>An imitation weapon tailored for the colonists after data analysis of the mechanoid weapons, this weapon is usually widely equipped by the colonists of the Shining World, and is cost-effective and practical.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/ImitationMagneticCrossbow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.94</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <!-- null -->
+    </weaponTags>
+	<recipeMaker>
+	  <researchPrerequisites Inherit="false">
+        <li>SZ_XianBing</li>
+        <li>StandardMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_MagenticCrossbowForged</defaultProjectile>
+        <warmupTime>2.0</warmupTime>
+        <range>37.9</range>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+
+  <!-- 重弩-->
+
+  <ThingDef ParentName="SZ_RangedPlayerBase">
+    <defName>SZ_HeavyCrossbowForged_P</defName>
+    <label>heaven-forged heavy crossbow</label>
+    <description>An imitation weapon tailored for the colonists after data analysis of Mechanoid weapons, this weapon is usually only qualified to be equipped by the best Snipers, it has a long range, high damage, and is able to penetrate thick defenses.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/ImitationHeavyCrossbow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.32</AccuracyShort>
+      <AccuracyMedium>0.34</AccuracyMedium>
+      <AccuracyLong>0.27</AccuracyLong>
+      <RangedWeapon_Cooldown>3.4</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <!-- null -->
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_HeavyCrossbowForged</defaultProjectile>
+        <warmupTime>4.5</warmupTime>
+        <range>32.9</range>
+        <ticksBetweenBurstShots>24</ticksBetweenBurstShots>
+        <forcedMissRadius>1.6</forcedMissRadius>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+
+  <!-- 连弩-->
+
+  <ThingDef ParentName="SZ_RangedPlayerBase">
+    <defName>SZ_RapidFireCrossbowForged_P</defName>
+    <label>heaven-forged rapid-fire crossbow</label>
+    <description>A replica weapon tailored to the colonists after data analysis of mechanoid weapons, usually widely equipped in fire support units to inflict wide-area fire damage and provide fire suppression.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/ImitationRapidFireCrossbow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.92</AccuracyTouch>
+      <AccuracyShort>0.94</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.79</AccuracyLong>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <!-- null -->
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_RapidFireCrossbowForged</defaultProjectile>
+        <warmupTime>2.5</warmupTime>
+        <range>29.9</range>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <burstShotCount>18</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+
+</Defs>

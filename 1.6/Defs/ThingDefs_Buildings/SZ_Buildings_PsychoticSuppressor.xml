@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <ThingDef ParentName="CrashedShipPartBase">
+    <defName>SZ_PsychoticSuppressor</defName>
+    <!--下落集群用-->
+    <label>Heaven forged beacon</label>
+    <description>A huge instrument that silently sends locator signals out into the universe, streaming with color but feeling vaguely uneasy. \n\nEvery so often it summons new celestiall statues to join the battlefield, and if we decide to remove it, we must do it quickly.</description>
+    <graphicData>
+      <texPath>Buildings/PsychoticSuppressor/PsychoticSuppressor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(8,16)</drawSize>
+      <drawOffset>(0,0,0.2)</drawOffset>
+      <shadowData>
+        <volume>(0.9, 1.0, 0.9)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.5, 0.1, 5, 2.8)</rect>
+      </damageData>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CausesGameCondition_PsychicEmanation">
+        <conditionDef>PsychicDroner</conditionDef>
+        <compClass>CompCauseGameCondition_PsychicEmanation</compClass>
+        <worldRange>1</worldRange>
+        <droneLevelIncreaseInterval>150000</droneLevelIncreaseInterval>
+        <droneLevel>2</droneLevel>
+      </li>
+	  <li Class="CompProperties_AmbientSound">
+        <sound>CrashedShipPart_Ambience</sound>
+      </li>
+    </comps>
+    <building>
+      <!-- <soundAmbient>CrashedShipPart_Ambience</soundAmbient> -->
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="CrashedShipPartBase">
+    <defName>SZ_Flashstorm</defName>
+    <label>Heaven forged beacon</label>
+    <description>A huge instrument that silently sends locator signals out into the universe, streaming with color but feeling vaguely uneasy. \n\nEvery so often it summons new celestiall statues to join the battlefield, and if we decide to remove it, we must do it quickly.</description>
+    <graphicData>
+      <texPath>Buildings/PsychoticSuppressor/PsychoticSuppressor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(8,16)</drawSize>
+      <drawOffset>(0,0,0.2)</drawOffset>
+      <shadowData>
+        <volume>(0.9, 1.0, 0.9)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.5, 0.1, 5, 2.8)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>16000</WorkToBuild>
+      <Mass>25</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_SubMechCluster">
+        <tickTime>70000</tickTime>
+      </li>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_Flashstorm">
+        <conditionDef>Flashstorm</conditionDef><!--闪电定义-->
+        <worldRange>9999</worldRange>
+      </li>
+	  <li Class="CompProperties_AmbientSound">
+        <sound>CrashedShipPart_Ambience</sound>
+      </li>
+    </comps>
+    <building>
+      <!-- <soundAmbient>CrashedShipPart_Ambience</soundAmbient> -->
+    </building>
+  </ThingDef>
+</Defs>

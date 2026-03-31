@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <太昊降落>太昊已到达目的地。</太昊降落>
+  <单位降落>殖民者已到达目的地。</单位降落>
+  <TB.AutoRecovery>每{0}秒回复此单位{1}点部件耐久。</TB.AutoRecovery>
+  <TB.PsyhicRegeneration>每小时恢复{0}点精神力。</TB.PsyhicRegeneration>
+  <SZ.MustNotBePlacedCloseToAnother>同一张地图上最多存在一个仿制神铸信标。</SZ.MustNotBePlacedCloseToAnother>
+</LanguageData>

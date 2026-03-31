@@ -1,0 +1,10 @@
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\Assemblies\RatkinWeapons.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\Source\RatkinWeapons\obj\Debug\RatkinWeapons.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.CopyComplete
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\1.4\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\1.4\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\1.4\Source\RatkinWeapons\obj\Debug\RatkinWeapons.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\1.4\Assemblies\RatkinWeapons.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Weapons+\1.4\Source\RatkinWeapons\obj\Debug\RatkinWeapons.csproj.CopyComplete

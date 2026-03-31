@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase"><!--雕塑(废弃)-->
+	<defName>SZ_MechSculpture</defName>
+	<label>mech sculpture</label>
+	<description>...</description>
+	<graphicData>
+		<graphicClass>Graphic_Random</graphicClass>
+		<texPath>Buildings/MechSculpture</texPath>
+		<damageData>
+		  <cornerTL>Damage/Corner</cornerTL>
+		  <cornerTR>Damage/Corner</cornerTR>
+		  <cornerBL>Damage/Corner</cornerBL>
+		  <cornerBR>Damage/Corner</cornerBR>
+		</damageData>
+	</graphicData>
+	<fillPercent>0.35</fillPercent>
+	<rotatable>false</rotatable>
+	<size>(2,2)</size>
+	<statBases>
+	  <MaxHitPoints>90</MaxHitPoints>
+	  <Mass>300</Mass>
+	  <Beauty>50</Beauty>
+	  <WorkToMake>18000</WorkToMake>
+	</statBases>
+  </ThingDef>
+
+  <!--===== 空雕像 =====-->
+  <!-- base -->
+  <ThingDef Name="SZ_EmptyStatueBase" ParentName="BuildingBase" Abstract="True">
+    <altitudeLayer>Building</altitudeLayer>
+	<defName>SZ_EmptyStatueBase</defName>
+    <passability>PassThroughOnly</passability>
+    <containedPawnsSelectable>true</containedPawnsSelectable>
+    <pathCost>42</pathCost>
+    <blockWind>true</blockWind>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Normal</tickerType>
+    <receivesSignals>true</receivesSignals>
+	<stealable>false</stealable>
+    <building>
+      <deconstructible>true</deconstructible>
+      <!--可拆卸-->
+    </building>
+	<costList>
+		<ShenZhuHeJi>20</ShenZhuHeJi>
+		<Uranium>20</Uranium>
+		<Steel>50</Steel>
+	</costList>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <Mass>300</Mass>
+      <Beauty>50</Beauty>
+      <WorkToBuild>1000</WorkToBuild>
+    </statBases>
+    <fillPercent>0.35</fillPercent>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  
+  <!-- 大雕像 -->
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatueSoldier</defName>
+    <label>Heaven forged Soldier Statue</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/士兵列阵雕像（激活）_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatueOfficer</defName>
+    <label>Heaven forged generals statues</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/将士列阵雕像（已激活）_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatueGeneral</defName>
+    <label>The statue of a general</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/破军雕像（已激活）_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatueTurtle</defName>
+    <label>The statue of a tortoise</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Xuangui_Empty</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <!-- 小雕像 -->
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatue_S</defName>
+    <label>Heaven forged Soldier statue</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/S_Empty</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0)</drawOffset>
+    </graphicData>
+    <size>(1,1)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_EmptyStatueBase">
+    <defName>SZ_EmptyStatue_L</defName>
+    <label>Heaven forged generals statue</label>
+	<description>A statue that has been activated, leaving a base empty. It can be dismantled to recover some of its resources.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/L_Empty</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0.5)</drawOffset>
+    </graphicData>
+    <size>(2,2)</size>
+    <comps>
+      <!-- null -->
+    </comps>
+  </ThingDef>
+  
+  <!--===== 主雕像 =====-->
+  <!-- base -->
+  <ThingDef Name="SZ_StatueBase" ParentName="BuildingBase" Abstract="True">
+    <altitudeLayer>Building</altitudeLayer>
+    <thingClass>SZ.Mech.Building_Statue</thingClass>
+    <passability>PassThroughOnly</passability>
+    <containedPawnsSelectable>true</containedPawnsSelectable>
+    <pathCost>42</pathCost>
+    <blockWind>true</blockWind>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Normal</tickerType>
+    <receivesSignals>true</receivesSignals>
+    <building>
+      <deconstructible>false</deconstructible>
+      <!--可拆卸-->
+      <claimable>false</claimable>
+      <!--可索要-->
+    </building>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <Mass>300</Mass>
+      <Beauty>50</Beauty>
+      <WorkToMake>18000</WorkToMake>
+    </statBases>
+    <fillPercent>0.35</fillPercent>
+    <rotatable>false</rotatable>
+  </ThingDef>
+  
+  <!-- 大雕像 -->
+  <!--士兵雕像A-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueSoldierA</defName>
+    <label>Heaven forged Soldier Statue</label>
+    <description>On this statue platform stood a tall and intimidating statue, and from the looks of it, these statues seemed to be similar to the Heaven forged ranger, and around the statue platform there were some inscriptions of unknown meaning, such as "demanding, anti-client" and so on - it should have been secretly carved by the colonists who were enslaved by the Sky Soldier Mechanical Race. The colonists who were enslaved by the celestiall mechanoids secretly carved them. \n\nBut we still don't know exactly what effect its landing will have on the colony, maybe we should take it apart and have a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/士兵列阵雕像A_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant"><!--唤醒休眠-->
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>2450</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedMarksman</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatueSoldier</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--士兵雕像B-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueSoldierB</defName>
+    <label>Heaven forged Soldier Statue</label>
+    <description>On this statue platform stood a tall and intimidating statue, and from the looks of it, these statues seemed to resemble the celestiall marksman, and around the statue platform there were some unknown inscriptions, such as "slavery", etc. - it should have been secretly carved by the colonizers who were enslaved by the celestiall mechanical race. The colonists who were enslaved by the Sky Soldier Mechanical Clan secretly carved these words. \n\nBut we still don't know exactly what effect its landing will have on the colony, maybe we should take it apart and have a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/士兵列阵雕像B_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>2450</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedRanger</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatueSoldier</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--将士雕像A-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueOfficerA</defName>
+    <label>Heaven forged generals statues</label>
+    <description>On this statue platform stands a tall and intimidating statue, around the statue platform there are some unknown meanings carved, such as "not a penny, urgent" and so on - this should be secretly carved by the colonists who were enslaved by the celestiall mechanoids. \n\nFrom the looks of it, these statues seem to resemble the Heaven forged position destroyer, but we still don't know exactly what kind of impact its landing will have on the colony, maybe we should take it apart and take a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/将士列阵雕像A_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>1650</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedPositionDestroyer</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatueOfficer</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--将士雕像B-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueOfficerB</defName>
+    <label>Heaven forged generals statues</label>
+    <description>On this statue platform stands a tall and intimidating statue, around the statue platform there are some unknown inscriptions, such as "I am the king, obey the will" and so on - this should be secretly carved by the colonists who were enslaved by the celestiall mechanoids. \n\nFrom the looks of it, these statues seem to resemble the Heaven forged Thunderbolt, but we still don't know what kind of impact its landing will have on the colonies, maybe we should take it apart and take a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/将士列阵雕像B_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>1650</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedThunder</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatueOfficer</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--将军雕像-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueGeneral</defName>
+    <label>The statue of a general</label>
+    <description>The statue was surrounded by a thick layer of shield, emitting a strange aura from the inside, making people not dare to get close to it, and there were some unknown inscriptions around the statue platform, such as "Self-centered" and so on - it should have been secretly carved by the colonists who were enslaved by the celestiall's mechanoid race. This should be carved by the colonists who were enslaved by the Sky Soldier Mechanical Clan. \Some of the survivors of the attack on the caravans claimed that such statues should never be approached, while some ancient tribal shamans worshiped such statues as totems. \n\n Generally speaking, there is also a Mechanoid reinforcement beacon near the Battlefield destroyer statue, and if we sit back and ignore it, there will be a steady stream of Mechanoid reinforcements airborne near the colony by the beacon's signal.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/破军雕像_画板 1</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn">
+        <!--集群苏醒-->
+        <pawnSpawnRadius>1</pawnSpawnRadius>
+        <points>2100</points>
+        <!--可使用点-->
+        <spawnablePawnKinds>
+          <li>SZ_HeavenForgedBattlefieldDestroyer</li>
+        </spawnablePawnKinds>
+        <lordJob>LordJob_MechanoidsDefend</lordJob>
+        <spawnSound>CryptosleepCasket_Eject</spawnSound>
+        <shouldJoinParentLord>True</shouldJoinParentLord>
+        <destroyAfterSpawn>true</destroyAfterSpawn>
+		<spawnAfterDestory>SZ_EmptyStatueGeneral</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--乌龟雕像-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueTurtle</defName>
+    <label>The statue of a tortoise</label>
+    <description>...</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Xuangui</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(6,6)</drawSize>
+    </graphicData>
+    <size>(4,4)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn">
+        <!--集群苏醒-->
+        <pawnSpawnRadius>1</pawnSpawnRadius>
+        <points>1600</points>
+        <!--可使用点-->
+        <spawnablePawnKinds>
+          <li>SZ_HeavenForgedTurtle</li>
+        </spawnablePawnKinds>
+        <lordJob>LordJob_MechanoidsDefend</lordJob>
+        <spawnSound>CryptosleepCasket_Eject</spawnSound>
+        <shouldJoinParentLord>True</shouldJoinParentLord>
+        <destroyAfterSpawn>true</destroyAfterSpawn>
+		<spawnAfterDestory>SZ_EmptyStatueTurtle</spawnAfterDestory>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <radius>30</radius>
+        <interceptGroundProjectiles>false</interceptGroundProjectiles>
+        <interceptAirProjectiles>true</interceptAirProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>300</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>0</chargeDurationTicks>
+        <!-- 30s -->
+        <rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!-- 小雕像 -->
+  <!--士兵雕像A-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueSoldierA_S</defName>
+    <label>Heaven forged Soldier Statue</label>
+    <description>On this statue platform stood a tall and intimidating statue, and from the looks of it, these statues seemed to be similar to the Heaven forged ranger, and around the statue platform there were some inscriptions of unknown meaning, such as "demanding, anti-client" and so on - it should have been secretly carved by the colonists who were enslaved by the Sky Soldier Mechanical Race. The colonists who were enslaved by the celestiall mechanoids secretly carved them. \n\nBut we still don't know exactly what effect its landing will have on the colony, maybe we should take it apart and have a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Qingche_S</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0)</drawOffset>
+    </graphicData>
+    <size>(1,1)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant"><!--唤醒休眠-->
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>155</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedMarksman</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatue_S</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--士兵雕像B-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueSoldierB_S</defName>
+    <label>Heaven forged Soldier Statue</label>
+    <description>On this statue platform stood a tall and intimidating statue, and from the looks of it, these statues seemed to resemble the celestiall marksman, and around the statue platform there were some unknown inscriptions, such as "slavery", etc. - it should have been secretly carved by the colonizers who were enslaved by the celestiall mechanical race. The colonists who were enslaved by the Sky Soldier Mechanical Clan secretly carved these words. \n\nBut we still don't know exactly what effect its landing will have on the colony, maybe we should take it apart and have a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Sheshou_S</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0)</drawOffset>
+    </graphicData>
+    <size>(1,1)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>155</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedRanger</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatue_S</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--将士雕像A-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueOfficerA_S</defName>
+    <label>Heaven forged generals statues</label>
+    <description>On this statue platform stands a tall and intimidating statue, around the statue platform there are some unknown meanings carved, such as "not a penny, urgent" and so on - this should be secretly carved by the colonists who were enslaved by the celestiall mechanoids. \n\nFrom the looks of it, these statues seem to resemble the Heaven forged position destroyer, but we still don't know exactly what kind of impact its landing will have on the colony, maybe we should take it apart and take a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Pozhen_S</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0.5)</drawOffset>
+    </graphicData>
+    <size>(2,2)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>450</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedPositionDestroyer</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatue_L</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <!--将士雕像B-->
+  <ThingDef ParentName="SZ_StatueBase">
+    <defName>SZ_StatueOfficerB_S</defName>
+    <label>Heaven forged generals statues</label>
+    <description>On this statue platform stands a tall and intimidating statue, around the statue platform there are some unknown inscriptions, such as "I am the king, obey the will" and so on - this should be secretly carved by the colonists who were enslaved by the celestiall mechanoids. \n\nFrom the looks of it, these statues seem to resemble the Heaven forged Thunderbolt, but we still don't know what kind of impact its landing will have on the colonies, maybe we should take it apart and take a look?</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Buildings/MechSculpture/SZ_Xunlei_S</texPath>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <drawSize>(3.0,3.0)</drawSize>
+	  <drawOffset>(0,0,0.5)</drawOffset>
+    </graphicData>
+    <size>(2,2)</size>
+    <comps>
+      <li Class="CompProperties_CanBeDormant">
+        <startsDormant>true</startsDormant>
+        <canWakeUpFogged>false</canWakeUpFogged>
+      </li>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SZPawnSpawn"><!--集群苏醒-->
+          <pawnSpawnRadius>4</pawnSpawnRadius>
+          <points>450</points><!--可使用点-->
+          <spawnablePawnKinds>
+            <li>SZ_HeavenForgedThunder</li>
+          </spawnablePawnKinds>
+          <lordJob>LordJob_MechanoidsDefend</lordJob>
+          <spawnSound>CryptosleepCasket_Eject</spawnSound>
+          <shouldJoinParentLord>True</shouldJoinParentLord>
+          <destroyAfterSpawn>true</destroyAfterSpawn>
+		  <spawnAfterDestory>SZ_EmptyStatue_L</spawnAfterDestory>
+      </li>
+    </comps>
+  </ThingDef>
+  
+</Defs>

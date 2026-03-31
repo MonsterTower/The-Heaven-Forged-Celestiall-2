@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <RecipeDef Name="SZMechanoidRace" ParentName="MediumMechanoidRecipe" Abstract="True">
+    <researchPrerequisite Inherit="false"></researchPrerequisite>
+	<gestationCycles>2</gestationCycles>
+  </RecipeDef>
+  <!--轻车-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedRangerImitation</defName>
+    <label>Cultivating imitations of heaven forged ranger</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+    <researchPrerequisites Inherit="false">
+      <li>StandardMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedRangerImitation>1</SZ_HeavenForgedRangerImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedRangerImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--射手-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedMarksmanImitation</defName>
+    <label>Cultivation of imitation heaven forged marksman</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+    <researchPrerequisites Inherit="false">
+      <li>StandardMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedMarksmanImitation>1</SZ_HeavenForgedMarksmanImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedMarksmanImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--铁卫-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedIronGuardImitation</defName>
+    <label>Cultivating imitations of heaven forged iron guard</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+    <researchPrerequisites Inherit="false">
+      <li>StandardMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedIronGuardImitation>1</SZ_HeavenForgedIronGuardImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedIronGuardImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--破阵-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedPositionDestroyerImitation</defName>
+    <label>Cultivating imitations of heaven forged position destroyers</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+	<gestationCycles>6</gestationCycles>
+    <researchPrerequisites Inherit="false">
+      <li>HighMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>200</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreHigh</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedPositionDestroyerImitation>1</SZ_HeavenForgedPositionDestroyerImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedPositionDestroyerImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--迅雷-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedThunderImitation</defName>
+    <label>Cultivation of imitation heaven forged thunderbolt</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+	<gestationCycles>6</gestationCycles>
+    <researchPrerequisites Inherit="false">
+      <li>HighMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>200</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreHigh</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedThunderImitation>1</SZ_HeavenForgedThunderImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedThunderImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--勇将-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedValiantGeneralImitation</defName>
+    <label>Cultivating imitations of heaven forged valiant general</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+	<gestationCycles>6</gestationCycles>
+    <researchPrerequisites Inherit="false">
+      <li>HighMechtech</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>200</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreHigh</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedValiantGeneralImitation>1</SZ_HeavenForgedValiantGeneralImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedValiantGeneralImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--破军-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>HeavenForgedBattlefieldDestroyerImitation</defName>
+    <label>Cultivating an imitation of the heaven forged Battlefield destroyer</label>
+    <description>Adopting the design drawings of the celestiall mechanoids to create imitation heaven forged mechanoids, and learning from the barbarians to control the barbarians.</description>
+	<gestationCycles>12</gestationCycles>
+    <researchPrerequisites Inherit="false">
+      <li>UltraMechtech</li>
+      <li>SZ_XianBing2</li>
+    </researchPrerequisites>
+    <ingredients Inherit="false">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>550</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>350</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreHigh</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>TianbingChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_HeavenForgedBattlefieldDestroyerImitation>1</SZ_HeavenForgedBattlefieldDestroyerImitation>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_HeavenForgedBattlefieldDestroyerImitation</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  <!--太昊-->
+  <RecipeDef ParentName="SZMechanoidRace">
+    <defName>SZ_DragonB</defName>
+    <label>Manufacturing imitation Taihao mechanoid</label>
+    <description>Use a large amount of heaven forged alloys and rare materials to assemble a dragon "Taihao" capable of destroying the heavens and destroying the earth at your command.</description>
+	<gestationCycles>28</gestationCycles>
+    <researchPrerequisites Inherit="false">
+      <li>UltraMechtech</li>
+      <li>SZ_XianBing3</li>
+    </researchPrerequisites>
+    <ingredients Inherit="false">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>1000</count>
+      </li>
+	  <!-- 神铸虚空电池与雷劫核心 -->
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>SZ_VanometricPowerCell_Item</li>
+          </thingDefs>
+        </filter>
+        <count>28</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>TaihaoChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <SZ_DragonB>1</SZ_DragonB>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>SZ_DragonB</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+  
+  <!-- 复活天兵 -->
+  <RecipeDef ParentName="BaseMechanoidResurrectionRecipe">
+    <defName>ResurrectSZMech</defName>
+    <label>Repair and restart damaged celestiall mechanoids</label>
+    <description>The use of a quantity of mechanical material to repair damaged mechanoids and enable them to be re-engaged in combat.</description>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Corpses</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_SZ_HeavenForgedRangerImitation</li>
+        <li>Corpse_SZ_HeavenForgedMarksmanImitation</li>
+		<li>Corpse_SZ_HeavenForgedIronGuardImitation</li>
+        <li>Corpse_SZ_HeavenForgedPositionDestroyerImitation</li>
+        <li>Corpse_SZ_HeavenForgedThunderImitation</li>
+		<li>Corpse_SZ_HeavenForgedValiantGeneralImitation</li>
+        <li>Corpse_SZ_HeavenForgedBattlefieldDestroyerImitation</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  
+  <RecipeDef ParentName="BaseMechanoidResurrectionRecipe">
+    <defName>ResurrectSZDragon</defName>
+    <label>Repair and restart damaged Taihao</label>
+    <description>Such a powerful mechanoid could not just fall down! \n Spending a certain amount of heaven forged alloys and other materials, the celestiall technology was used to repair and revitalize the damaged taihao.</description>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Corpses</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ShenZhuHeJi</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_SZ_DragonB</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+</Defs>

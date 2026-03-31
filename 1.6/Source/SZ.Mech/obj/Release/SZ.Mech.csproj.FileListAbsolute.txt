@@ -1,0 +1,41 @@
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\SZ.Mech.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\SZ.Mech.pdb
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\Assembly-CSharp.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.CoreModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\NAudio.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\NVorbis.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.AudioModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.IMGUIModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\Assembly-CSharp-firstpass.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.AssetBundleModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.TextRenderingModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.PhysicsModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\Unity.TextMeshPro.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\ISharpZipLib.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.InputLegacyModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.PerformanceReportingModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.ImageConversionModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.ScreenCaptureModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.UI.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.SharedInternalsModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.TextCoreModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.UIModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.Physics2DModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Release\UnityEngine.AnimationModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Release\SZ.Mech.csproj.AssemblyReference.cache
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Release\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Release\SZ.Mech.csproj.CopyComplete
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Release\SZ.Mech.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Release\SZ.Mech.pdb
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.csproj.AssemblyReference.cache
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.dll
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.pdb
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.dll
+C:\RIMWorld_Debug\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.csproj.AssemblyReference.cache
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.dll
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Release\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.dll
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.pdb

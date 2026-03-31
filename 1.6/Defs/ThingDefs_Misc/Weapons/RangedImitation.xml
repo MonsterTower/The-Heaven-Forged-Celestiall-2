@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <ThingDef Name="SZ_RangedBaseForged" ParentName="SZ_RangedBase" Abstract="True">
+
+  </ThingDef>
+
+  <!-- 磁弩-->
+  <ThingDef ParentName="BaseBullet">
+    <defName>SZ_Bullet_MagenticCrossbowForged</defName>
+    <label>magentic arrow</label>
+    <graphicData>
+      <texPath>Things/Projectile/ImitationEnergyArrow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>35</damageAmountBase>
+      <speed>135</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="SZ_RangedBaseForged">
+    <defName>SZ_MagenticCrossbowForged</defName>
+    <label>heaven-forged magentic crossbow</label>
+    <description>An imitation weapon tailored for the colonists after data analysis of the mechanoid weapons, this weapon is usually widely equipped by the colonists of the Shining World, and is cost-effective and practical.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/仿制神铸磁弩我方机械_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <!-- <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList> -->
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.94</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <li>SZ_RangedSniperImitation</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_MagenticCrossbowForged</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>47.9</range>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+
+  <!-- 重弩-->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>SZ_Bullet_HeavyCrossbowForged</defName>
+    <label>heavy arrow</label>
+    <graphicData>
+      <texPath>Things/Projectile/ImitationExplosiveArrow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>SZ_BombSub</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+	  <armorPenetrationBase>0.65</armorPenetrationBase>
+      <explosionRadius>2.5</explosionRadius>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="SZ_RangedBaseForged">
+    <defName>SZ_HeavyCrossbowForged</defName>
+    <label>heaven-forged heavy crossbow</label>
+    <description>An imitation weapon tailored for the colonists after data analysis of Mechanoid weapons, this weapon is usually only qualified to be equipped by the best Snipers, it has a long range, high damage, and is able to penetrate thick defenses.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/仿制神铸重弩我方机械_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+    <!-- <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList> -->
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.32</AccuracyShort>
+      <AccuracyMedium>0.34</AccuracyMedium>
+      <AccuracyLong>0.27</AccuracyLong>
+      <RangedWeapon_Cooldown>3.4</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <li>SZ_RangedHeavyImitation</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_HeavyCrossbowForged</defaultProjectile>
+        <warmupTime>4.5</warmupTime>
+        <range>32.9</range>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <forcedMissRadius>2.9</forcedMissRadius>
+        <burstShotCount>4</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+
+  <!-- 连弩-->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>SZ_Bullet_RapidFireCrossbowForged</defName>
+    <label>light arrow</label>
+    <graphicData>
+      <texPath>Things/Projectile/ImitationSmallEnergyArrow</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.35</armorPenetrationBase>
+      <speed>78</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="SZ_RangedBaseForged">
+    <defName>SZ_RapidFireCrossbowForged</defName>
+    <label>heaven-forged rapid-fire crossbow</label>
+    <description>A replica weapon tailored to the colonists after data analysis of mechanoid weapons, usually widely equipped in fire support units to inflict wide-area fire damage and provide fire suppression.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Ranged/仿制神铸连弩我方机械_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+    <!-- <costList>
+      <Plasteel>40</Plasteel>
+      <ShenZhuHeJi>20</ShenZhuHeJi>
+      <Uranium>35</Uranium>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList> -->
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>22</Mass>
+      <AccuracyTouch>0.92</AccuracyTouch>
+      <AccuracyShort>0.94</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.79</AccuracyLong>
+      <RangedWeapon_Cooldown>3.4</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags Inherit="false">
+      <li>SZ_RangedHeavyImitation</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_RapidFireCrossbowForged</defaultProjectile>
+        <warmupTime>1.25</warmupTime>
+        <range>29.9</range>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <burstShotCount>36</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>17.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <relicChance>0</relicChance>
+  </ThingDef>
+  
+  <!-- 太昊B -->
+  <ThingDef ParentName="BaseGun">
+    <defName>SZ_DragonCannonB</defName>
+    <label>thunderbolt</label>
+    <description>Instantaneous explosive damage like heavenly thunder, even the strongest defense unit would find it hard to withstand such a lightning strike.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Empty</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <relicChance>0</relicChance>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+      <Mass>20</Mass>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+      <RangedWeapon_Cooldown>13.0</RangedWeapon_Cooldown>
+    </statBases>
+    <weaponTags>
+      <li>SZ_DragonB</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_DragonCannonB</defaultProjectile>
+        <warmupTime>4.5</warmupTime>
+        <range>500</range>
+        <burstShotCount>10</burstShotCount>
+        <soundCast>Shot_HellsphereCannonGun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <ai_AvoidFriendlyFireRadius>8</ai_AvoidFriendlyFireRadius>
+        <ai_RangedAlawaysShootGroundBelowTarget>true</ai_RangedAlawaysShootGroundBelowTarget>
+        <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+        <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+        <ai_TargetHasRangedAttackScoreOffset>50</ai_TargetHasRangedAttackScoreOffset>
+		<forcedMissRadius>5</forcedMissRadius>
+		<isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>11.4</minRange>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>false</canTargetPawns>
+        </targetParams>
+        <!-- <aimingLineMote>Mote_HellsphereCannon_Aim</aimingLineMote>
+		<aimingLineMoteFixedLength>15.9</aimingLineMoteFixedLength> -->
+        <aimingChargeMote>Mote_HellsphereCannon_Charge</aimingChargeMote>
+        <aimingChargeMoteOffset>1.07</aimingChargeMoteOffset>
+        <!--<aimingTargetMote>SZ_Mote_HellsphereCannon_Target</aimingTargetMote>-->
+        <warmupEffecter>DragonAttachedBlue</warmupEffecter>
+        <beamTargetsGround>true</beamTargetsGround>
+        <soundAiming>HellsphereCannon_Aiming</soundAiming>
+        <canGoWild>false</canGoWild>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SZ_Bullet_DragonCannonB</defName>
+    <label>thunderbolt</label>
+    <thingClass>SZ.Mech.SZ_Projectile_Explosive</thingClass><!--龙闪电爆炸-->
+    <graphicData>
+      <texPath>Empty</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>(2.5, 5)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>SZ_ThunderAlly</damageDef>
+      <speed>350</speed>
+      <explosionRadius>5</explosionRadius>
+      <screenShakeFactor>1.5</screenShakeFactor>
+	  <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  
+  <!-- 太昊B副炮塔 -->
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>Gun_DragonTurretB</defName>
+    <label>Crossbow with Dragon Claw</label>
+    <description>Crossbow with Dragon Claw</description>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <graphicData>
+      <texPath>Empty</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>2.6</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_HeavyCrossbowForged</defaultProjectile>
+        <defaultCooldownTime>1.9</defaultCooldownTime>
+		<forcedMissRadius>0.5</forcedMissRadius>
+        <range>29.9</range>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <burstShotCount>6</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+      </li>
+    </verbs>
+  </ThingDef>
+
+</Defs>

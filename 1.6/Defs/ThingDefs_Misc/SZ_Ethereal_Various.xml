@@ -1,0 +1,31 @@
+<Defs>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>PawnKnockback</defName>
+    <thingClass>SZ.Mech.PawnKnockback</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.5</flightDurationMin>
+      <flightSpeed>12</flightSpeed>
+    </pawnFlyer>
+  </ThingDef>
+  
+  <ThingDef ParentName="ActiveDropPod">
+    <defName>ActiveDropPodTB</defName>
+    <soundOpen>DropPod_Open_Mechanoid</soundOpen>
+    <graphicData>
+      <texPath>Buildings/MechSculpture/DropPod_Celestial</texPath>
+    </graphicData>
+  </ThingDef>
+  
+  <ThingDef ParentName="DropPodIncoming">
+    <defName>DropPodIncomingTB</defName>
+    <graphicData>
+      <texPath>Buildings/MechSculpture/DropPod_Celestial</texPath>
+    </graphicData>
+    <skyfaller>
+      <anticipationSound>DropPod_Fall_Mechanoid</anticipationSound>
+      <impactSound>DropPod_Impact</impactSound>
+    </skyfaller>
+  </ThingDef>
+  
+</Defs>

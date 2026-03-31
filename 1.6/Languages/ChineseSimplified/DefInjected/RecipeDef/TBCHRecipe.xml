@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <Make_InediaDan.label>制作辟谷丹</Make_InediaDan.label>
+    <Make_InediaDan.description>使用一定量的药引和大量生食，制作辟谷丹。</Make_InediaDan.description>
+    <Make_InediaDan.jobString>正在制作辟谷丹</Make_InediaDan.jobString>
+
+    <Make_InediaDanPack.label>制作辟谷丹 x4</Make_InediaDanPack.label>
+    <Make_InediaDanPack.description>使用一定量的药引和大量生食，制作辟谷丹。</Make_InediaDanPack.description>
+    <Make_InediaDanPack.jobString>正在制作辟谷丹</Make_InediaDanPack.jobString>
+
+    <Make_ShenZhuHeJi.label>锻造神铸合金</Make_ShenZhuHeJi.label>
+    <Make_ShenZhuHeJi.description>采用先进的天兵锻造工艺制作神铸合金，需要耗费翡翠和大量玻璃钢。</Make_ShenZhuHeJi.description>
+    <Make_ShenZhuHeJi.jobString>正在锻造神铸合金</Make_ShenZhuHeJi.jobString>
+    
+    <HeavenForgedRangerImitation.label>制造仿制神铸轻车</HeavenForgedRangerImitation.label>
+    <HeavenForgedRangerImitation.description>采用天兵机械族的设计图制造仿制神铸轻车，师夷之技以制夷。</HeavenForgedRangerImitation.description>
+
+    <HeavenForgedMarksmanImitation.label>制造仿制神铸射手</HeavenForgedMarksmanImitation.label>
+    <HeavenForgedMarksmanImitation.description>采用天兵机械族的设计图制造仿制神铸射手，师夷之技以制夷。</HeavenForgedMarksmanImitation.description>
+
+    <HeavenForgedPositionDestroyerImitation.label>制造仿制神铸破阵</HeavenForgedPositionDestroyerImitation.label>
+    <HeavenForgedPositionDestroyerImitation.description>采用天兵机械族的设计图制造仿制神铸破阵，师夷之技以制夷。</HeavenForgedPositionDestroyerImitation.description>
+
+    <HeavenForgedBattlefieldDestroyerImitation.label>制造仿制神铸破军</HeavenForgedBattlefieldDestroyerImitation.label>
+    <HeavenForgedBattlefieldDestroyerImitation.description>采用天兵机械族的设计图制造仿制神铸破军，师夷之技以制夷。</HeavenForgedBattlefieldDestroyerImitation.description>
+
+    <HeavenForgedThunderImitation.label>制造仿制神铸迅雷</HeavenForgedThunderImitation.label>
+    <HeavenForgedThunderImitation.description>采用天兵机械族的设计图制造培育仿制神铸迅雷，师夷之技以制夷。</HeavenForgedThunderImitation.description>
+
+    <SZ_DragonB.label>制造仿制“太昊”</SZ_DragonB.label>
+    <SZ_DragonB.description>使用大量神铸合金与先进部件组装出威力足以撼天动地的巨龙“太昊”。</SZ_DragonB.description>
+
+    <ResurrectSZMech.label>修复并重启受损天兵机械体</ResurrectSZMech.label>
+    <ResurrectSZMech.description>使用一定量机械材料对受损机械体进行修补并使其能够重新投入到战斗中。</ResurrectSZMech.description>
+
+    <ResurrectSZDragon.label>修复并重启受损的太昊</ResurrectSZDragon.label>
+    <ResurrectSZDragon.description>花费一定量神铸合金和其他材料，采用天兵科技对受损太昊进行修补并使其焕发新生。</ResurrectSZDragon.description>
+
+</LanguageData>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <TerrainDef ParentName="FloorBase">
+    <defName>ImitationTianbingTile</defName>
+    <label>Imitation heaven forged floor tiles (A)</label>
+    <renderPrecedence>243</renderPrecedence>
+    <description>The heaven forged floor tiles imitated according to the design of the celestiall's mechanoid base highlight the exclusive design concept of the mechanoids, giving a unique technological outlook.</description>
+    <texturePath>Terrain/TB_Ply_Floor</texturePath>
+    <uiIconPath>Terrain/TB_FloorUI</uiIconPath>
+    <color>(1, 1, 1)</color>
+    <pollutionTintColor>(0.95, 0.95, 0.93, 1)</pollutionTintColor><!--染着颜色-->
+    <extraNonDraftedPerceivedPathCost>3</extraNonDraftedPerceivedPathCost>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>1600</WorkToBuild>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList><!--费用-->
+      <Steel>12</Steel>
+      <Silver>12</Silver>
+    </costList>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc4</designationHotKey>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <uiOrder>2050</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>ImitationTianbingTileB</defName>
+    <label>Imitation heaven forged floor tiles (B)</label>
+    <renderPrecedence>243</renderPrecedence>
+    <description>The heaven forged floor tiles imitated according to the design of the celestiall's mechanoid base highlight the exclusive design concept of the mechanoids, giving a unique technological outlook.</description>
+    <texturePath>Terrain/TB_Ply_FloorB</texturePath>
+    <uiIconPath>Terrain/TB_FloorBUI</uiIconPath>
+    <color>(1, 1, 1)</color>
+    <pollutionTintColor>(0.95, 0.95, 0.93, 1)</pollutionTintColor>
+    <!--染着颜色-->
+    <extraNonDraftedPerceivedPathCost>3</extraNonDraftedPerceivedPathCost>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>1600</WorkToBuild>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <!--费用-->
+      <Steel>12</Steel>
+      <Silver>12</Silver>
+    </costList>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc4</designationHotKey>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <uiOrder>2050</uiOrder>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>TianbingTile</defName>
+    <label>heaven forged floor tiles</label>
+    <renderPrecedence>243</renderPrecedence>
+    <description>heaven forged floor tiles</description>
+    <texturePath>Terrain/TB_Floor</texturePath>
+    <color>(1, 1, 1)</color>
+    <pollutionTintColor>(0.95, 0.95, 0.93, 1)</pollutionTintColor>
+    <!--染着颜色-->
+    <extraNonDraftedPerceivedPathCost>3</extraNonDraftedPerceivedPathCost>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>1600</WorkToBuild>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+      <Beauty>6</Beauty>
+    </statBases>
+    <!--<costList>
+      --><!--费用--><!--
+      <Steel>0.5</Steel>
+      <Silver>12</Silver>
+    </costList>-->
+	<designationCategory />
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc4</designationHotKey>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <uiOrder>2050</uiOrder>
+  </TerrainDef>
+  <TerrainDef ParentName="FloorBase">
+    <defName>TianbingTileB</defName>
+    <label>heaven forged floor tiles</label>
+    <renderPrecedence>243</renderPrecedence>
+    <description>heaven forged floor tiles</description>
+    <texturePath>Terrain/TB_FloorB</texturePath>
+    <color>(1, 1, 1)</color>
+    <pollutionTintColor>(0.95, 0.95, 0.93, 1)</pollutionTintColor>
+    <!--染着颜色-->
+    <extraNonDraftedPerceivedPathCost>3</extraNonDraftedPerceivedPathCost>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>1600</WorkToBuild>
+      <Cleanliness>0.6</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+      <Beauty>6</Beauty>
+    </statBases>
+	<designationCategory />
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc4</designationHotKey>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <uiOrder>2050</uiOrder>
+  </TerrainDef>
+  
+</Defs>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    
+<SZ_Shields.label>天兵机械族护盾</SZ_Shields.label>
+
+<SZ_Imitation_Shields.label>仿制天兵护盾</SZ_Imitation_Shields.label>
+
+<SZ_Imitation_Future_Melee.label>仿制天兵近战武器</SZ_Imitation_Future_Melee.label>
+
+<SZ_Imitation_Future_Ranged.label>仿制天兵远程武器</SZ_Imitation_Future_Ranged.label>
+
+<SZ_Future_Melee.label>天兵机械族近战武器</SZ_Future_Melee.label>
+
+<SZ_Future_Ranged.label>天兵机械族远程武器</SZ_Future_Ranged.label>
+
+<SZ_Boss_Melee.label>天兵机械族终极武器</SZ_Boss_Melee.label>
+
+<SZ_Imitation_Boss_Melee.label>仿制天兵终极武器</SZ_Imitation_Boss_Melee.label>
+
+</LanguageData>

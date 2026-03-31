@@ -1,0 +1,37 @@
+<LanguageData>
+  <DanBase.label>丹引</DanBase.label>
+  <DanBase.description>通过对天兵机械族炼丹炉进行破解后制得，是制作丹药的必备材料。没有丹引，再强的炼丹师也不可能制作出丹药来，正所谓“巧妇难为无米之炊”。</DanBase.description>
+
+  <HumanFleshDan.label>人肉丹</HumanFleshDan.label>
+  <HumanFleshDan.description>用人肉制作而成的丹药，殖民者在服用后便对进食不再有任何的要求。\n但相应地，人肉丹有着极强的副作用，殖民者会在食用丹药的七天内受到极强的心情惩罚。\n\n&lt;color=#b0e0e6&gt;7天内：饥饿度-100％，心情-45。满足噬人丹需求。&lt;/color&gt;</HumanFleshDan.description>
+
+  <FastQuicklyDan.label>风行丹</FastQuicklyDan.label>
+  <FastQuicklyDan.description>通过缩骨轻肌，殖民者在食用该丹药后风驰电掣，如疾风一般，使其行动效率和先进的货运机器不相上下（一共可以使用10次）。然而这也会导致其受到的伤害较常人更加严重。\n\n&lt;color=#b0e0e6&gt;移动能力+10％，承伤系数+5％。服用十次圆满。&lt;/color&gt;</FastQuicklyDan.description>
+
+  <InediaDan.label>辟谷丹</InediaDan.label>
+  <InediaDan.description>需要用有机食物制作，富有大量的有机营养质。殖民者在食用此丹后，进食需求降低，只需要少量食物便可以维持生理需求，无欲无求，飘飘欲仙（一共可以使用10次）。\n\n&lt;color=#b0e0e6&gt;饥饿度-10％，污物产生量x0％。服用十次圆满。&lt;/color&gt;</InediaDan.description>
+
+  <BonesettingDan.label>正骨丹</BonesettingDan.label>
+  <BonesettingDan.description>正骨丹，顾名思义就是强筋健骨，殖民者在使用该丹药后可以提高承伤能力和携带能力（一共可以使用10次）。但如果在短时间重复使用会导致殖民者因骨骼的剧烈变化感受到疼痛难忍。\n\n&lt;color=#b0e0e6&gt;承伤系数-5％，搬运能力+10，钝器护甲+10％。服用十次圆满。3天内：疼痛+60％。&lt;/color&gt;</BonesettingDan.description>
+
+  <FoundationDan.label>筑基丹</FoundationDan.label>
+  <FoundationDan.description>这种丹药是基因工程和天兵炼丹科技相融合的产物。\n殖民者的各种有机代谢能力和人体机能在食用此丹后会得到大幅增长，就像一个新型基因战士，但是此丹由于会大幅修改人体的代谢系统，因此殖民者的部分能力会在一段时间内因适应身体变化而减弱。\n\n&lt;color=#b0e0e6&gt;魅力+3，利器护甲+75％，自然治愈系数+200％，免疫系数+25％，疼痛休克阈值+200％。7天内：污物产生量+500％。&lt;/color&gt;</FoundationDan.description>
+
+  <RedFireDan.label>赤火丹</RedFireDan.label>
+  <RedFireDan.description>殖民者在食用此丹后会变得水火不侵，环境适应能力大幅提升。但同样也会对火焰产生一种痴迷的情感。\n\n&lt;color=#b0e0e6&gt;易燃性-100％，热能护甲+200％，耐寒+5℃，耐热+10℃。赋予纵火狂特性。&lt;/color&gt;</RedFireDan.description>
+
+  <ForgetEmotionsDan.label>太上忘情丹</ForgetEmotionsDan.label>
+  <ForgetEmotionsDan.description>殖民者在食用此丹后会摒弃凡人的七情六欲，心无杂念，同时会永远保持一种超凡入圣的心态。\n\n&lt;color=#b0e0e6&gt;心灵敏感度清零，锁定心情。&lt;/color&gt;</ForgetEmotionsDan.description>
+
+  <ScientificResearchDan.label>谋天算地丹</ScientificResearchDan.label>
+  <ScientificResearchDan.description>此丹能够通过手动连结殖民者大脑中的突触实现短时间内大幅提高记忆与运算能力的效果。然而为了保护神经系统不受损害，这种强化措施只能每七天进行一次。\n\n&lt;color=#b0e0e6&gt;每7天一次轮回，第一天内研究速度翻25倍，随后6天内无法研究。&lt;/color&gt;。</ScientificResearchDan.description>
+
+  <CannibalismDan.label>噬人丹</CannibalismDan.label>
+  <CannibalismDan.description>这种据说来自“罗刹地狱”的产物在边缘世界得到了嗜血好杀之徒广泛的追捧。殖民者在食用此丹后会变成一个喋血狂徒，作战能力大幅提升，精神永久亢奋，但同时会对人肉产生一种强烈的渴求。\n\n在摄入噬人丹后，使用者便会失去其它所有丹药的效果，就算再行吞服更大剂量也无济于事。\n\n某种意义上，这对使用者来说也是一种无法摆脱的痛苦折磨，既已踏上邪路便再无回头的可能。\n\n&lt;color=#e3170d&gt;极大幅度提升几乎所有战斗能力。赋予嗜血、心理变态特性，对人肉丹成瘾。无法搭配其它任何丹药使用。&lt;/color&gt;</CannibalismDan.description>
+
+  <GenuineElixirDan.label>真仙丹</GenuineElixirDan.label>
+  <GenuineElixirDan.description>殖民者食用此丹后会变得长生不老，和神州神话中的仙人相差无几，同时其还会对毒性产生特殊的抗性。\n\n&lt;color=#b0e0e6&gt;免疫所有毒素，不死。&lt;/color&gt;</GenuineElixirDan.description>
+
+  <Qingdan.label>九转离玉清丹</Qingdan.label>
+  <Qingdan.description>殖民者食用此丹后身体组织会永久再生，手指，手掌这些人体部件会奇迹般地在失去后长出来。另外，他们的精神力增长速度也会得到提升。\n\n&lt;color=#b0e0e6&gt;自动恢复精神力，自动修复伤口。&lt;/color&gt;</Qingdan.description>
+</LanguageData>

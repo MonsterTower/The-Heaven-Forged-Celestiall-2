@@ -1,0 +1,42 @@
+<LanguageData>
+  <HediffScourge.label>天谴</HediffScourge.label>
+  <HediffScourge.description>“万物都有报应，不是不报，时候未到”</HediffScourge.description>
+
+  <FastQuickly.label>风行丹</FastQuickly.label>
+  <FastQuickly.description>殖民者的行动能力在服用丹药后得到了强化。</FastQuickly.description>
+
+  <Inedia.label>辟谷丹</Inedia.label>
+  <Inedia.description>殖民者在服用丹药后对进食的需求减少。</Inedia.description>
+
+  <Bonesetting.label>正骨丹</Bonesetting.label>
+  <Bonesetting.description>殖民者的携带能力和承伤能力在服用丹药后得到提升。</Bonesetting.description>
+  <BrokenBone.label>断骨重铸</BrokenBone.label>
+  <BrokenBone.description>殖民者因为在短时间内重复食用正骨丹受到了其副作用影响，疼痛感强烈。</BrokenBone.description>
+
+  <SZ_Foundation.label>筑基丹</SZ_Foundation.label>
+  <SZ_Foundation.description>殖民者的有机代谢能力和生物技能得到了大幅强化。</SZ_Foundation.description>
+  <SZ_Washing.label>伐经洗髓</SZ_Washing.label>
+  <SZ_Washing.description>由于殖民者的代谢能力被大幅修改，因此食用者需要花一段时间来适应这种丹药带来的副作用和身体上的变化。</SZ_Washing.description>
+
+  <RedFire.label>赤火丹</RedFire.label>
+  <RedFire.description>殖民者食用丹药后对环境适应能力大幅提升，但产生了纵火行为。</RedFire.description>
+  
+  <ForgetEmotions.label>太上忘情丹</ForgetEmotions.label>
+  <ForgetEmotions.description>殖民者在食用此丹后将凡人的七情六欲抛之脑后。</ForgetEmotions.description>
+
+  <ScientificResearch.label>谋天算地丹</ScientificResearch.label>
+  <ScientificResearch.description>殖民者受到丹药的作用，研究能力和智能大幅提升。</ScientificResearch.description>
+  <ScientificResearch.stages.0.label>开摆</ScientificResearch.stages.0.label>
+  <ScientificResearch.stages.1.label>开算</ScientificResearch.stages.1.label>
+
+  <Cannibalism_High.label>噬人丹</Cannibalism_High.label>
+  <Cannibalism_High.description>殖民者在食用此丹后保持着狂暴喋血的亢奋状态。</Cannibalism_High.description>
+  <CannibalismAddiction.label>噬人丹渴求</CannibalismAddiction.label>
+  <CannibalismAddiction.description>殖民者在食用了相应丹药后对人肉产生了强烈的渴望，和食人魔一般。</CannibalismAddiction.description>
+
+  <GenuineElixir.label>真仙丹</GenuineElixir.label>
+  <GenuineElixir.description>殖民者食用此丹后变得长生不老。</GenuineElixir.description>
+
+  <Qing.label>九转离玉清丹</Qing.label>
+  <Qing.description>殖民者在食用丹药后再生能力和精神力得到提升。</Qing.description>
+</LanguageData>

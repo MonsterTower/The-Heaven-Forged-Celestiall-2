@@ -1,0 +1,427 @@
+<Defs>
+  <ThingDef ParentName="PawnFlyerBase" MayRequireAnyOf="Ludeon.RimWorld.Royalty,Ludeon.RimWorld.Biotech">
+    <defName>PawnJumperMech</defName>
+    <!--单位跳跃-->
+    <!-- <thingClass>PawnJumper</thingClass> -->
+        <thingClass>PawnFlyer</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.5</flightDurationMin>
+      <flightSpeed>12</flightSpeed>
+    </pawnFlyer>
+    <modExtensions>
+      <li Class="SZ.Mech.JumpExplosionExtension">
+        <damage>SZ_PoJunBomb</damage>
+        <damageAmount>50</damageAmount>
+        <range>3.9</range>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="PawnFlyerBase" MayRequireAnyOf="Ludeon.RimWorld.Royalty,Ludeon.RimWorld.Biotech">
+    <defName>PawnJumperMechImitation</defName>
+    <!--单位跳跃-->
+        <!-- <thingClass>PawnJumper</thingClass> -->
+    <thingClass>PawnFlyer</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.5</flightDurationMin>
+      <flightSpeed>12</flightSpeed>
+    </pawnFlyer>
+    <modExtensions>
+      <li Class="SZ.Mech.JumpExplosionExtension">
+        <damage>SZ_PoJunBombSub</damage>
+        <damageAmount>50</damageAmount>
+        <range>3.9</range>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>SZ_DragonFlyA</defName>
+    <!--活动中的空投仓-->
+    <label>飞龙</label>
+    <category>Item</category>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <thingClass>ActiveTransporter</thingClass>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <!--<texPath>Things/Pawn/HeavenForged/Dragon_AB</texPath>
+      <drawSize>(28.8,7.2)</drawSize>-->
+      <texPath>Things/Pawn/HeavenForged/Dragon_AA</texPath>
+      <drawSize>(7.2,7.2)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.8, 0.6, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>SZ_DragonFlyAB</defName>
+    <!--活动中的空投仓-->
+    <label>飞龙</label>
+    <category>Item</category>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <thingClass>ActiveTransporter</thingClass>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Pawn/HeavenForged/Dragon_AC</texPath>
+      <drawSize>(7.2,7.2)</drawSize>
+      <!--<texPath>Things/Pawn/HeavenForged/Dragon_AD</texPath>
+      <drawSize>(28.8,7.2)</drawSize>-->
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.8, 0.6, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+  </ThingDef>
+
+  <ThingDef>
+    <defName>SZ_DragonFlyB</defName>
+    <!--活动中的空投仓-->
+    <label>飞龙</label>
+    <category>Item</category>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <thingClass>ActiveTransporter</thingClass>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Pawn/ImitationHeavenForged/Dragon_BA</texPath>
+      <drawSize>(7.2,7.2)</drawSize>
+      <!--<texPath>Things/Pawn/ImitationHeavenForged/Dragon_BB</texPath>
+      <drawSize>(28.8,7.2)</drawSize>-->
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.8, 0.6, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase"><!--进场-->
+    <defName>DropPodIncomingDragonFlyA</defName>
+    <label>flying dragon</label>
+    <thingClass>DropPodIncoming</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/HeavenForged/Dragon_AB</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Fall</anticipationSound>
+      <anticipationSoundTicks>100</anticipationSoundTicks>
+      <impactSound>DropPod_Impact</impactSound>
+      <speed>2</speed>
+      <motesPerCell>0</motesPerCell>
+      <explosionRadius>5</explosionRadius>
+      <explosionDamage>SZ_Bomb</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>
+       <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase">
+    <!--进场-->
+    <defName>DropPodIncomingDragonFlyAB</defName>
+    <label>flying dragon</label>
+    <thingClass>DropPodIncoming</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/HeavenForged/Dragon_AD</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Fall</anticipationSound>
+      <anticipationSoundTicks>100</anticipationSoundTicks>
+      <impactSound>DropPod_Impact</impactSound>
+      <speed>2</speed>
+      <motesPerCell>0</motesPerCell>
+      <explosionRadius>5</explosionRadius>
+      <explosionDamage>SZ_Bomb</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>
+          <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase">
+    <!--进场-->
+    <defName>DropPodIncomingDragonFlyB</defName>
+    <label>flying dragon</label>
+    <thingClass>DropPodIncoming</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/ImitationHeavenForged/Dragon_BB</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Fall</anticipationSound>
+      <anticipationSoundTicks>100</anticipationSoundTicks>
+      <impactSound>DropPod_Impact</impactSound>
+      <speed>2</speed>
+      <motesPerCell>0</motesPerCell>
+      <explosionRadius>5</explosionRadius>
+      <explosionDamage>SZ_BombSub</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>
+      <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+  
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>DropPodLeavingDragonFlyA</defName><!--出场-->
+    <label>flying dragon</label>
+    <thingClass>FlyShipLeaving</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/HeavenForged/Dragon_AB</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <reversed>true</reversed>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Leaving</anticipationSound>
+      <anticipationSoundTicks>-10</anticipationSoundTicks>
+      <explosionRadius>5</explosionRadius>
+      <explosionDamage>SZ_Bomb</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>
+      <ticksToImpactRange><!--滴答影响范围？-->
+        <min>-40</min>
+        <max>-15</max>
+      </ticksToImpactRange>
+          <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,-90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>DropPodLeavingDragonFlyAB</defName>
+    <!--出场-->
+    <label>flying dragon</label>
+    <thingClass>FlyShipLeaving</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/HeavenForged/Dragon_AD</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <reversed>true</reversed>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Leaving</anticipationSound>
+      <anticipationSoundTicks>-10</anticipationSoundTicks>
+      <ticksToImpactRange>
+        <!--滴答影响范围？-->
+        <min>-40</min>
+        <max>-15</max>
+      </ticksToImpactRange>
+          <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,-90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>DropPodLeavingDragonFlyB</defName>
+    <!--出场-->
+    <label>flying dragon</label>
+    <thingClass>FlyShipLeaving</thingClass>
+    <graphicData>
+      <texPath>Things/Pawn/ImitationHeavenForged/Dragon_BB</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(28.8,7.2)</drawSize>
+    </graphicData>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <reversed>true</reversed>
+      <shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>
+      <anticipationSound>DropPod_Leaving</anticipationSound>
+      <anticipationSoundTicks>-10</anticipationSoundTicks>
+      <angleCurve>
+        <points>
+       <li>-90,0</li><!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+         <points>
+        <li>0,-90</li>
+        </points>
+      </rotationCurve>
+      <ticksToImpactRange><!--滴答影响范围？-->
+        <min>-40</min>
+        <max>-15</max>
+      </ticksToImpactRange>
+    </skyfaller>
+  </ThingDef>
+
+  
+  
+  
+  <!--装备版-->
+  <ThingDef>
+    <defName>SZ_Fly</defName>
+    <!--活动中的空投仓-->
+    <label>着陆中</label>
+    <category>Item</category>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <thingClass>ActiveDropPodFast</thingClass>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <tickerType>Normal</tickerType>
+    <soundOpen>DropPod_Open</soundOpen>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+  </ThingDef>
+  <ThingDef ParentName="SkyfallerBase">
+    <!--进场-->
+    <defName>DropPodIncomingFlyA</defName>
+    <label>flying dragon</label>
+    <thingClass>DropPodIncomingPawnDraw</thingClass>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <!--<shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>-->
+      <anticipationSound>DropPod_Fall</anticipationSound>
+      <anticipationSoundTicks>100</anticipationSoundTicks>
+      <impactSound>DropPod_Impact</impactSound>
+      <speed>2</speed>
+      <motesPerCell>0</motesPerCell>
+      <!--<explosionRadius>5</explosionRadius>去除伤害
+      <explosionDamage>SZ_Bomb</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>-->
+      <angleCurve>
+        <points>
+          <li>-90,0</li>
+          <!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+        <points>
+          <li>0,90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+   
+  <ThingDef ParentName="SkyfallerBase">
+    <defName>DropPodLeavingFlyA</defName>
+    <!--出场-->
+    <label>flying dragon</label>
+    <thingClass>FlyShipLeavingPawnDraw</thingClass>
+    <skyfaller>
+      <movementType>Decelerate</movementType>
+      <reversed>true</reversed>
+      <!--<shadow>Things/Skyfaller/SkyfallerShadowDropPod</shadow>
+      <shadowSize>(28.8,7.2)</shadowSize>-->
+      <anticipationSound>DropPod_Leaving</anticipationSound>
+      <anticipationSoundTicks>-10</anticipationSoundTicks>
+      <!--<explosionRadius>5</explosionRadius>
+      <explosionDamage>SZ_Bomb</explosionDamage>
+      <explosionDamageFactor>2</explosionDamageFactor>-->
+      <ticksToImpactRange>
+        <!--滴答影响范围？-->
+        <min>-40</min>
+        <max>-15</max>
+      </ticksToImpactRange>
+      <angleCurve>
+        <points>
+          <li>-90,0</li>
+          <!--垂直飞升-->
+        </points>
+      </angleCurve>
+      <rotationCurve>
+        <points>
+          <li>0,-90</li>
+        </points>
+      </rotationCurve>
+    </skyfaller>
+  </ThingDef>
+</Defs>

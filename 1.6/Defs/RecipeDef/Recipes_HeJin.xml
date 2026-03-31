@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  <RecipeDef>
+    <defName>Make_ShenZhuHeJi</defName>
+    <label>Forge heaven forged alloys</label>
+    <description>The advanced celestiall forging process is used to create the heaven forged alloy, which requires the use of jade and a large amount of plasteel.</description>
+    <jobString>Forging heaven forged alloys.</jobString>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+    <workAmount>18000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+	<researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+	<unfinishedThingDef>UnfinishedHeJi</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>400</count>
+      </li>
+	  <li>
+        <filter>
+          <thingDefs>
+            <li>Jade</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+    </ingredients>
+	<fixedIngredientFilter>
+	  <thingDefs>
+        <li>Plasteel</li>
+		<li>Jade</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <ShenZhuHeJi>100</ShenZhuHeJi>
+    </products>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,31 @@
+<LanguageData>
+  <PJArmorL.label>仿制破军盔甲（大）</PJArmorL.label> 
+  <PJArmorL.description>重型规格的仿制破军盔甲，提供厚重的防护。穿戴者可以借助有力的腿部机械结构发起与神铸破军相似的跃地猛击。</PJArmorL.description>
+  <PJArmorL.verbs.0.label>跃地猛击</PJArmorL.verbs.0.label> 
+
+  <PJArmorM.label>仿制破军盔甲（中）</PJArmorM.label>
+  <PJArmorM.description>中型规格的仿制破军盔甲，兼顾防御性能和机动性。穿戴者可以借助有力的腿部机械结构发起与神铸破军相似的跃地猛击。</PJArmorM.description>
+  <PJArmorM.verbs.0.label>跃地猛击</PJArmorM.verbs.0.label> 
+
+  <PJArmorS.label>仿制破军盔甲（小）</PJArmorS.label>
+  <PJArmorS.description>小型规格的仿制破军盔甲，适合机械体用于机动作战中。穿戴者可以借助有力的腿部机械结构发起与神铸破军相似的跃地猛击。</PJArmorS.description>
+  <PJArmorS.verbs.0.label>跃地猛击</PJArmorS.verbs.0.label> 
+
+  <THArmorL.label>仿制青鸾鳞甲（大）</THArmorL.label>
+  <THArmorL.description>仿制太昊鳞片的结构制作出的战衣，在提供强大防护的同时又不失轻便与美观性。借助背部展开的巨大翅翼，穿戴者能够与“太昊”一同在天空中遨游。</THArmorL.description>
+  <THArmorL.verbs.0.label>腾跃（世界）</THArmorL.verbs.0.label>
+  <THArmorL.verbs.1.label>腾跃（地图）</THArmorL.verbs.1.label>
+  
+  <THArmorS.label>仿制青鸾鳞甲（小）</THArmorS.label>
+  <THArmorS.description>仿制太昊鳞片的结构制作出的战衣，在提供强大防护的同时又不失轻便与美观性。借助背部展开的巨大翅翼，穿戴者能够与“太昊”一同在天空中遨游。</THArmorS.description>
+  <THArmorS.verbs.0.label>腾跃（世界）</THArmorS.verbs.0.label>
+  <THArmorS.verbs.1.label>腾跃（地图）</THArmorS.verbs.1.label>
+
+  <THHelmet.label>仿制青鸾头冠（甲）</THHelmet.label>
+  <THHelmet.description>闪烁着翠绿异彩的头冠，能够通过神经电活动协助佩戴者与其麾下的机械部队建立联系。璀璨的光辉静静述说着其主人击败神铸天兵的伟大事迹。</THHelmet.description>
+
+  <THHelmetB.label>仿制青鸾头冠（乙）</THHelmetB.label>
+  <THHelmetB.description>闪烁着翠绿异彩的头冠，能够通过神经电活动协助佩戴者与其麾下的机械部队建立联系。璀璨的光辉静静述说着其主人击败神铸天兵的伟大事迹。</THHelmetB.description>
+  
+  
+</LanguageData>

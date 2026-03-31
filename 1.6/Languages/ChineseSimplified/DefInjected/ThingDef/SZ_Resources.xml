@@ -1,0 +1,16 @@
+<LanguageData>
+
+  <ShenZhuHeJi.label>神铸合金</ShenZhuHeJi.label>
+  <ShenZhuHeJi.description>硬度和属性最好的合金材料之一，其制造工艺被牢牢掌握在天兵机械族手中。这种合金通常由天兵机械族残骸分解得到，另外一些神秘的商船也会出售这种材料。\n\n神铸合金适用于制作任何东西，不管作为建筑材料或者是武器装备材料，它既可以被削成锋利的矛，也能够被锻造成坚固的盾。\n\n神铸合金在被重新铸造成天兵系列武器后会褪去原本的红色，散发出绿色幽光，这也是仿制神铸武器与原型颜色不同的原因。</ShenZhuHeJi.description>
+  <ShenZhuHeJi.stuffProps.stuffAdjective>神铸合金</ShenZhuHeJi.stuffProps.stuffAdjective>
+  
+  <MineableShenZhuHeJi.label>压埋的神铸合金</MineableShenZhuHeJi.label>
+  <MineableShenZhuHeJi.description>压埋的矿石，可以开采出神铸合金。</MineableShenZhuHeJi.description>
+  
+  <TianbingChip.label>摇光芯片</TianbingChip.label>
+  <TianbingChip.description>从神铸破军喉中取出的芯片，轻盈但又出乎意料地坚韧。\n\n摇光，北斗第七星，又名“破军”。冲锋陷阵，破而后立；然而损兵折将，亦在所不免。</TianbingChip.description>
+  
+  <TaihaoChip.label>雷劫核心</TaihaoChip.label>
+  <TaihaoChip.description>从巨龙口中取出的核心，晶莹剔透而且仍在散发着高热。\n\n太昊，伏羲氏，源于“混沌”，其原型也是太始之初的混沌之气。天地初开，天雷轰鸣而下，开辟了一切的同时又毁灭着一切。潮涨潮落，变化不止。</TaihaoChip.description>
+  
+</LanguageData>

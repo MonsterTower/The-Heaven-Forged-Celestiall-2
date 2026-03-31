@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName ="LargeMechGestator"]/recipes</xpath>
+    <value>
+      <li>HeavenForgedRangerImitation</li>
+      <li>HeavenForgedMarksmanImitation</li>
+	  <li>HeavenForgedIronGuardImitation</li>
+      <li>HeavenForgedPositionDestroyerImitation</li>
+      <li>HeavenForgedThunderImitation</li>
+	  <li>HeavenForgedValiantGeneralImitation</li>
+      <li>HeavenForgedBattlefieldDestroyerImitation</li>
+      <li>SZ_DragonB</li>
+      <li>ResurrectSZMech</li>
+      <li>ResurrectSZDragon</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorkGiverDef[defName ="DoBillsMachiningTable"]/fixedBillGiverDefs</xpath>
+    <value>
+      <li>SZ_ShenZhuBench</li>
+    </value>
+  </Operation>
+</Patch>

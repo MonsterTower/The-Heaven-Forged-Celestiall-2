@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: dragon armor -->
+  <TB_ArmorPiece.label>巨龙装甲</TB_ArmorPiece.label>
+  
+  <!-- EN: celestiall head -->
+  <TB_ArtificialBrain.label>神铸脑</TB_ArtificialBrain.label>
+  
+  <!-- EN: dragon beacon -->
+  <TB_Beacon.label>巨龙信标</TB_Beacon.label>
+  
+  <!-- EN: thunderbolt core -->
+  <TB_DragonCore.label>雷劫核心</TB_DragonCore.label>
+  
+  <!-- EN: dragon head -->
+  <TB_DragonHead.label>龙首</TB_DragonHead.label>
+  
+  <!-- EN: dragon body -->
+  <TB_DragonPiece.label>巨龙体节</TB_DragonPiece.label>
+  
+  <!-- EN: dragon tail -->
+  <TB_DragonTail.label>龙尾</TB_DragonTail.label>
+  
+  <!-- EN: celestiall hearing sensor -->
+  <TB_HearingSensor.label>神铸听觉传感器</TB_HearingSensor.label>
+  
+  <!-- EN: celestiall arm -->
+  <TB_MechanicalArm.label>神铸机械臂</TB_MechanicalArm.label>
+  
+  <!-- EN: celestiall head -->
+  <TB_MechanicalHead.label>神铸头颅</TB_MechanicalHead.label>
+  
+  <!-- EN: celestiall leg -->
+  <TB_MechanicalLeg.label>神铸机械腿</TB_MechanicalLeg.label>
+  
+  <!-- EN: celestiall neck -->
+  <TB_MechanicalNeck.label>神铸颈</TB_MechanicalNeck.label>
+  
+  <!-- EN: celestiall shoulder -->
+  <TB_MechanicalShoulder.label>神铸肩部</TB_MechanicalShoulder.label>
+  
+  <!-- EN: celestiall sight sensor -->
+  <TB_SightSensor.label>神铸视觉传感器</TB_SightSensor.label>
+  
+  <!-- EN: celestiall smell sensor -->
+  <TB_SmellSensor.label>神铸嗅觉传感器</TB_SmellSensor.label>
+  
+  <!-- EN: spine -->
+  <TB_Spine.label>机械脊柱</TB_Spine.label>
+  
+  <!-- EN: tail -->
+  <TB_Tail.label>机械尾</TB_Tail.label>
+  
+  <!-- EN: celestiall thorax -->
+  <TB_Thorax.label>神铸核心躯干</TB_Thorax.label>
+  
+</LanguageData>

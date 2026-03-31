@@ -1,0 +1,219 @@
+<Defs>
+  <!--========================= Walls =============================-->
+
+  <ThingDef  Name="SZWallBase" ParentName="Wall"  Abstract="true">
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <graphicData>
+      <texPath>Buildings/Wall/神铸墙_画板</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>CornerFiller</linkType>
+      <linkFlags>
+        <li>Wall</li>
+        <li>Rock</li>
+      </linkFlags>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+        <edgeTop>Damage/Edge</edgeTop>
+        <edgeBot>Damage/Edge</edgeBot>
+        <edgeLeft>Damage/Edge</edgeLeft>
+        <edgeRight>Damage/Edge</edgeRight>
+      </damageData>
+    </graphicData>
+    <costList>
+      <ShenZhuHeJi>2</ShenZhuHeJi>
+    </costList>
+    <uiIconPath>Buildings/Wall/仿造神铸墙UI_画板</uiIconPath>
+	<designationCategory IsNull="true" />
+    <statBases>
+      <MaxHitPoints>2500</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Flammability>0</Flammability>
+      <MeditationFocusStrength>0.22</MeditationFocusStrength>
+    </statBases>
+	<useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+	<stuffCategories IsNull="true" />
+	<costStuffCount IsNull="true" />
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <!--被杀时留下资源-->
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <castEdgeShadows>true</castEdgeShadows>
+    <fillPercent>1</fillPercent>
+    <coversFloor>true</coversFloor>
+    <tickerType>Long</tickerType>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <!-- Best affordance needed for stone 石材所需的最佳启示 -->
+    <holdsRoof>true</holdsRoof>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <blockLight>true</blockLight>
+    <canOverlapZones>false</canOverlapZones>
+    <fertility>0</fertility>
+    <building>
+      <isStuffableAirtight>false</isStuffableAirtight>
+	  <isAirtight>true</isAirtight>
+    </building>
+    <comps>
+      <li Class="CompProperties_MeditationFocus">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes>
+          <li>Minimal</li>
+        </focusTypes>
+      </li>
+      <li Class="SZ.Mech.CompProperties_SelfRepair" />
+    </comps>
+    <damageMultipliers Inherit="false">
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>1.5</multiplier>
+      </li>
+    </damageMultipliers>
+    <designationHotKey>Misc3</designationHotKey>
+  </ThingDef>
+
+  <ThingDef ParentName="SZWallBase">
+    <defName>SZ_ImitationWall</defName>
+	<label>Imitation Heaven forged wall</label>
+    <description>Strong and aesthetically pleasing walls, designed with the aesthetics of a celestiall mechanoid ship. Possesses a degree of self-repairing ability.</description>
+	<designationCategory>SZ_Furniture</designationCategory>
+    <graphicData>
+      <texPath>Buildings/Wall/仿造神铸墙_画板</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <linkType>CornerFiller</linkType>
+    </graphicData>
+    <researchPrerequisites>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+
+  <ThingDef ParentName="SZWallBase">
+    <label>Heaven forged wall</label>
+    <description>Strong and aesthetically pleasing walls, designed with the aesthetics of a celestiall mechanoid ship. Possesses a degree of self-repairing ability.</description>
+    <defName>SZ_Wall</defName>
+      <graphicData>
+        <texPath>Buildings/Wall/神铸墙_画板</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <linkType>CornerFiller</linkType>
+      </graphicData>
+  </ThingDef>
+  <!--AutoDoor-->
+  <ThingDef ParentName="BuildingBase" Name="SZ_DoorBase" Abstract="True">
+    <thingClass>Building_Door</thingClass>
+    <category>Building</category>
+    <altitudeLayer>DoorMoveable</altitudeLayer>
+    <fillPercent>1</fillPercent>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>1800</MaxHitPoints>
+      <WorkToBuild>1100</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <selectable>true</selectable>
+    <tickerType>Normal</tickerType>
+    <rotatable>false</rotatable>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <uiOrder>2010</uiOrder>
+    <holdsRoof>true</holdsRoof>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <blockLight>true</blockLight>
+    <drawerType>RealtimeOnly</drawerType>
+    <building>
+      <isInert>true</isInert>
+      <canPlaceOverWall>true</canPlaceOverWall>
+      <soundDoorOpenPowered>Door_OpenPowered</soundDoorOpenPowered>
+      <soundDoorClosePowered>Door_ClosePowered</soundDoorClosePowered>
+      <soundDoorOpenManual>Door_OpenManual</soundDoorOpenManual>
+      <soundDoorCloseManual>Door_CloseManual</soundDoorCloseManual>
+      <blueprintClass>Blueprint_Door</blueprintClass>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Door/Door_Blueprint</texPath>
+      </blueprintGraphicData>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<comps>
+	  <li Class="CompProperties_Forbiddable">
+        <allowNonPlayer>true</allowNonPlayer>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+    <designationHotKey>Misc2</designationHotKey>
+    <placeWorkers>
+      <li>PlaceWorker_DoorLearnOpeningSpeed</li>
+    </placeWorkers>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_DoorBase">
+    <defName>SZ_ImitationDoor</defName>
+	<designationCategory>SZ_Furniture</designationCategory>
+    <label>Imitation heaven forged auto-door</label>
+    <description>Sturdy automatic doors that possess a degree of self-repairing ability.</description>
+    <graphicData>
+      <texPath>Buildings/Door/仿制神铸自动门打开_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <!--  no damage marks because they don't move with the door
+        <rect>(0,0.12,1,0.76)</rect>-->
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Buildings/Door/仿制神铸自动门_画板 1</uiIconPath>
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <blueprintGraphicData>
+        <!--蓝图图形数据-->
+        <texPath>Buildings/Door/神铸自动门蓝图_画板 1</texPath>
+      </blueprintGraphicData>
+    </building>
+    <costList>
+      <ShenZhuHeJi>5</ShenZhuHeJi>
+    </costList>
+    <researchPrerequisites>
+      <li>Autodoors</li>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+  </ThingDef>
+
+  <ThingDef ParentName="SZ_DoorBase">
+    <defName>SZ_Door</defName>
+    <label>heaven forged auto-door</label>
+    <description>Sturdy automatic doors that possess a degree of self-repairing ability.</description>
+    <graphicData>
+      <texPath>Buildings/Door/神铸自动门打开_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <!--  no damage marks because they don't move with the door
+        <rect>(0,0.12,1,0.76)</rect>-->
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Buildings/Door/神铸自动门_画板 1</uiIconPath>
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <blueprintGraphicData>
+        <!--蓝图图形数据-->
+        <texPath>Buildings/Door/神铸自动门蓝图_画板 1</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  
+  
+</Defs>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- <SZ_ShipChunkDrop.label>天兵飞船残骸掉落</SZ_ShipChunkDrop.label>
+  <SZ_ShipChunkDrop.letterLabel>天兵飞船残骸掉落</SZ_ShipChunkDrop.letterLabel>
+  <SZ_ShipChunkDrop.letterText>天兵机械族的飞船残骸掉落到了殖民地附近，这是一次可以帮助殖民地进一步发掘机械族秘密的机会。</SZ_ShipChunkDrop.letterText> -->
+  
+  <SZ_PsychoticSuppressor.label>神铸信标</SZ_PsychoticSuppressor.label>
+  <SZ_PsychoticSuppressor.description>一台向宇宙中默默发送着定位信号的巨大仪器，流光溢彩却令人感觉到隐隐的不安。\n\n每隔一段时间它便会召唤新的天兵雕像加入战场，如果我们决定将它清除，必须速战速决。</SZ_PsychoticSuppressor.description>
+  
+  <SZ_Flashstorm.label>神铸信标</SZ_Flashstorm.label>
+  <SZ_Flashstorm.description>一台向宇宙中默默发送着定位信号的巨大仪器，流光溢彩却令人感觉到隐隐的不安。\n\n每隔一段时间它便会召唤新的天兵雕像加入战场，如果我们决定将它清除，必须速战速决。</SZ_Flashstorm.description>
+
+  <SZ_Call.label>仿制神铸信标</SZ_Call.label>
+  <SZ_Call.description>采用最新天兵机械族交流信号频率使用的仿制神铸信标。通过模拟天兵机械族内部的交流信号，这台信标可以将强大的头领级别机械体——神铸破军吸引至殖民地，这将是一场恶战。\n\n在消灭神铸破军后可以对其残骸进行研究并解锁新的科技，由于其能量过于强大，信标将在使用一次后启动自毁。</SZ_Call.description>
+
+  <SZ_CallDragon.label>赋能仿制神铸信标</SZ_CallDragon.label>
+  <SZ_CallDragon.description>采用最新天兵机械族交流信号频率使用的仿制神铸信标。经过改装赋能后这座信标足以将信号输送至广袤星系的尽头，如此巨大的动静将足以促使整支神铸天兵舰队作出反应——被称作“太昊”的巨型战略兵器将会降落在你殖民地的土地上，驱使着天雷的力量准备将任何冒犯者抹杀在此。\n\n这将会是足以载入史册的一次大胆挑战。如果成功，整个边缘世界都会将你们的壮举铭记。\n由于其能量过于强大，信标将在使用一次后启动自毁。</SZ_CallDragon.description>
+  
+  <SZ_ShipChunk.label>天兵飞船残骸</SZ_ShipChunk.label>
+  <SZ_ShipChunk.description>尽管已经破损不堪，这块属于神铸天兵的飞船残骸依旧流动着美丽的光彩。可以被拆除以回收零部件和神铸合金。</SZ_ShipChunk.description>
+
+  <SZ_ShenZhuBench.label>神铸装配台</SZ_ShenZhuBench.label>
+  <SZ_ShenZhuBench.description>经过神铸科技改进设计后的神铸先进装配台，它的占地面积更小，工作速度更快，殖民者不仅能够在它上面加工零部件，还能够制作仿制神铸装备，是非常实用的先进制造设施。\n\n神铸装配台采用白银-玻璃钢涂层设计，能够达到防火和防水的效果，同时还给人一种来自未来科技的独特观感。</SZ_ShenZhuBench.description>
+
+  <SZ_DanFurnace.label>仿制丹药炉</SZ_DanFurnace.label>
+  <SZ_DanFurnace.description>通过神铸科技进行破解后按照最新建造方式打造的丹药炉，虽然它的外观和道士的炼丹炉没有任何区别，但是它能够帮助殖民者利用药引等材料打造最强力的闪耀时代丹药。\n\n在仿制炼丹炉作用下，任何疯狂的幻想都有可能被转变为现实。</SZ_DanFurnace.description>
+
+  <SZ_TianbingDanFurnace.label>天兵丹药炉</SZ_TianbingDanFurnace.label>
+  <SZ_TianbingDanFurnace.description>位于天兵废墟中的丹药炉，散发着诡异的红色光芒，而根据一些神州商船提供的信息，这个丹药炉里面蕴藏着大量有关丹药配方的秘密，如果能花点时间破解它，相信制造出先进的丹药也不是问题。\n\n在破解它的时候会引来周围机械族的袭击，请做好迎战准备！</SZ_TianbingDanFurnace.description>
+
+  <SZ_VanometricPowerCell.label>神铸虚空电池</SZ_VanometricPowerCell.label>
+  <SZ_VanometricPowerCell.description>采用天兵最古老的蓄电技术打造的虚空电池，能储存大量的电，由于其独特的材质，虚空电池免疫太阳耀斑所带来的影响，如果其处于受损状态时，电池内的修复机器人会自动启动并对受损位置进行修复。</SZ_VanometricPowerCell.description>
+  
+  <SZ_VanometricPowerCell_Item.label>神铸虚空电池</SZ_VanometricPowerCell_Item.label>
+  <SZ_VanometricPowerCell_Item.description>采用天兵最古老的蓄电技术打造的虚空电池，能储存大量的电，由于其独特的材质，虚空电池免疫太阳耀斑所带来的影响，如果其处于受损状态时，电池内的修复机器人会自动启动并对受损位置进行修复。\n\n虚空电池也是仿制“太昊”的必要材料之一。</SZ_VanometricPowerCell_Item.description>
+  
+  <SZ_EmptyStatueSoldier.description>已经被激活的雕像，空留一个底座。可以被拆除以回收部分资源。</SZ_EmptyStatueSoldier.description>
+  
+  <SZ_EmptyStatueOfficer.description>已经被激活的雕像，空留一个底座。可以被拆除以回收部分资源。</SZ_EmptyStatueOfficer.description>
+  
+  <SZ_EmptyStatueGeneral.description>已经被激活的雕像，空留一个底座。可以被拆除以回收部分资源。</SZ_EmptyStatueGeneral.description>
+  
+  <SZ_EmptyStatueSoldier.label>神铸士兵雕像</SZ_EmptyStatueSoldier.label>
+  
+  <SZ_EmptyStatueOfficer.label>神铸将士雕像</SZ_EmptyStatueOfficer.label>
+  
+  <SZ_EmptyStatueGeneral.label>神铸将军雕像</SZ_EmptyStatueGeneral.label>
+
+  <SZ_StatueSoldierA.label>神铸士兵雕像</SZ_StatueSoldierA.label>
+  <SZ_StatueSoldierA.description>这座雕像台上矗立着一尊尊高大的雕像，令人望而生畏，从外观上来看，这些雕像似乎和神铸轻车很像，雕像台的周围刻有一些不明其意的字迹，诸如“苛求，反客为主”等——这应该是被天兵机械族奴役的殖民者偷偷刻下的。\n\n但我们仍不知道它的降落到底会对殖民地产生什么样的影响，也许应该将它拆开看看？</SZ_StatueSoldierA.description>
+
+  <SZ_StatueSoldierB.label>神铸士兵雕像</SZ_StatueSoldierB.label>
+  <SZ_StatueSoldierB.description>这座雕像台上矗立着一尊尊高大的雕像，令人望而生畏，从外观上来看，这些雕像似乎和神铸射手很像，雕像台的周围刻有一些不明其意的字迹，诸如“奴役”等——这应该是被天兵机械族奴役的殖民者偷偷刻下的。\n\n但我们仍不知道它的降落到底会对殖民地产生什么样的影响，也许应该将它拆开看看？</SZ_StatueSoldierB.description>
+
+  <SZ_StatueOfficerA.label>神铸将士雕像</SZ_StatueOfficerA.label>
+  <SZ_StatueOfficerA.description>这座雕像台上矗立着一尊尊高大的雕像，令人望而生畏，雕像台的周围刻有一些不明其意的字迹，诸如“分文不取，迫切”等——这应该是被天兵机械族奴役的殖民者偷偷刻下的。\n\n从外观上来看，这些雕像似乎和神铸破阵很像，但我们仍不知道它的降落到底会对殖民地产生什么样的影响，也许应该将它拆开看看？</SZ_StatueOfficerA.description>
+
+  <SZ_StatueOfficerB.label>神铸将士雕像</SZ_StatueOfficerB.label>
+  <SZ_StatueOfficerB.description>这座雕像台上矗立着一尊尊高大的雕像，令人望而生畏，雕像台的周围刻有一些不明其意的字迹，诸如“唯我为王，服从意志”等——这应该是被天兵机械族奴役的殖民者偷偷刻下的。\n\n从外观上来看，这些雕像似乎和神铸迅雷很像，但我们仍不知道它的降落到底会对殖民地产生什么样的影响，也许应该将它拆开看看？</SZ_StatueOfficerB.description>
+
+  <SZ_StatueGeneral.label>神铸将军雕像</SZ_StatueGeneral.label>
+  <SZ_StatueGeneral.description>这个雕像周围被一层厚厚的护盾所围绕，从内而外散发着一股诡异的气息，让人不敢靠近，雕像台的周围刻有一些不明其意的字迹，诸如“皆决于我，虽远必诛”等——这应该是被天兵机械族奴役的殖民者偷偷刻下的。\n\n一些遭到袭击的商队幸存者声称，这样的雕像万万不能靠近，而一些古老的部落萨满却将这样的雕像奉为图腾崇拜。\n\n一般来说，破军雕像附近还有着一个机械族援军信标，如果坐视其不管的话，将会有源源不断的机械族援军受到信标的信号空降到殖民地附近。</SZ_StatueGeneral.description>
+
+  <SZ_TurretGunMagneticCrossbow.label>神铸磁弩炮塔</SZ_TurretGunMagneticCrossbow.label>
+  <SZ_TurretGunMagneticCrossbow.description>天兵机械族以人类根据地中的狙击炮台为原型，利用神铸天兵科技改造并使用先进神铸材料铸造的磁弩炮塔，射程远，且单发子弹威力极大。</SZ_TurretGunMagneticCrossbow.description>
+
+  <SZ_TurretMagneticCrossbow.label>神铸磁弩炮塔</SZ_TurretMagneticCrossbow.label>
+  <SZ_TurretMagneticCrossbow.description>天兵机械族以人类根据地中的狙击炮台为原型，利用神铸天兵科技改造并使用先进神铸材料铸造的磁弩炮塔，射程远，且单发子弹威力极大。</SZ_TurretMagneticCrossbow.description>
+
+  <SZ_ForgedTurretGunMagneticCrossbow.label>仿制神铸磁弩炮塔</SZ_ForgedTurretGunMagneticCrossbow.label>
+  <SZ_ForgedTurretGunMagneticCrossbow.description>通过对天兵科技进行破解后制造的磁弩炮塔，需要用神铸合金打造，它继承了磁弩炮塔射程远，伤害高的特点，从特性上来看更像狙击类型的炮台，尽管它的射程不如磁弩炮塔。</SZ_ForgedTurretGunMagneticCrossbow.description>
+  
+  <SZ_ForgedTurretBaseMagneticCrossbow.label>仿制神铸磁弩炮塔</SZ_ForgedTurretBaseMagneticCrossbow.label>
+  <SZ_ForgedTurretBaseMagneticCrossbow.description>通过对天兵科技进行破解后制造的磁弩炮塔，需要用神铸合金打造，它继承了磁弩炮塔射程远，伤害高的特点，从特性上来看更像狙击类型的炮台，尽管它的射程不如磁弩炮塔。</SZ_ForgedTurretBaseMagneticCrossbow.description>
+
+
+  <SZ_TurretHeavyCrossbow.label>神铸重弩炮塔</SZ_TurretHeavyCrossbow.label>
+  <SZ_TurretHeavyCrossbow.description>天兵机械族在闪耀世界的长期战斗中对人类使用的武器进行了统计和分析，采用先进的神铸天兵科技对其进行了学习与改造，制造成了威力更强大的神铸重弩。这样的炮台可不是什么善茬。</SZ_TurretHeavyCrossbow.description>
+
+
+  <SZ_TurretGunHeavyCrossbow.label>神铸重弩炮塔</SZ_TurretGunHeavyCrossbow.label>
+  <SZ_TurretGunHeavyCrossbow.description>天兵机械族在闪耀世界的长期战斗中对人类使用的武器进行了统计和分析，采用先进的神铸天兵科技对其进行了学习与改造，制造成了威力更强大的神铸重弩。这样的炮台可不是什么善茬。</SZ_TurretGunHeavyCrossbow.description>
+
+
+  <SZ_ForgedTurretBaseHeavyCrossbow.label>仿制神铸重弩炮塔</SZ_ForgedTurretBaseHeavyCrossbow.label>
+  <SZ_ForgedTurretBaseHeavyCrossbow.description>通过对天兵神铸重弩的分析研究后设计出来的仿制神铸重弩，和原件相比，它的射速更慢，装弹量也只有原件的二分之一，但是和普通的火箭炮台相比，它仍然有着很大的伤害优势，一些低防护的装甲将会被它的炮弹轻松炸开。</SZ_ForgedTurretBaseHeavyCrossbow.description>
+
+  <SZ_ForgedTurretGunHeavyCrossbow.label>仿制神铸重弩炮塔</SZ_ForgedTurretGunHeavyCrossbow.label>
+  <SZ_ForgedTurretGunHeavyCrossbow.description>通过对天兵神铸重弩的分析研究后设计出来的仿制神铸重弩，和原件相比，它的射速更慢，装弹量也只有原件的二分之一，但是和普通的火箭炮台相比，它仍然有着很大的伤害优势，一些低防护的装甲将会被它的炮弹轻松炸开。</SZ_ForgedTurretGunHeavyCrossbow.description>
+
+  <SZ_TurretGunRapidFireCrossbow.label>神铸连弩炮塔</SZ_TurretGunRapidFireCrossbow.label>
+  <SZ_TurretGunRapidFireCrossbow.description>顾名思义，连弩的射速极快，如同人类的重机枪。除非拥有足够的重型防护，否则很难有人能突破它的火力压制。</SZ_TurretGunRapidFireCrossbow.description>
+
+  <SZ_Bullet_RapidFireCrossbow_Turret.label>神铸连弩炮塔</SZ_Bullet_RapidFireCrossbow_Turret.label>
+  <SZ_Bullet_RapidFireCrossbow_Turret.description>顾名思义，连弩的射速极快，如同人类的重机枪。除非拥有足够的重型防护，否则很难有人能突破它的火力压制。</SZ_Bullet_RapidFireCrossbow_Turret.description>
+
+
+  <SZ_ForgedTurretBaseRapidFireCrossbow.label>仿制神铸连弩炮塔</SZ_ForgedTurretBaseRapidFireCrossbow.label>
+  <SZ_ForgedTurretBaseRapidFireCrossbow.description>你的殖民者们根据天兵的设计图和破解出的神铸天兵科技信息仿造出了连弩炮塔，虽然和天兵的连弩相比，仿制连弩的射速和子弹量少了一半，但其威力仍不容小觑。</SZ_ForgedTurretBaseRapidFireCrossbow.description>
+
+  <SZ_ForgedTurretGunRapidFireCrossbow.label>仿制神铸连弩炮塔</SZ_ForgedTurretGunRapidFireCrossbow.label>
+  <SZ_ForgedTurretGunRapidFireCrossbow.description>你的殖民者们根据天兵的设计图和破解出的神铸天兵科技信息仿造出了连弩炮塔，虽然和天兵的连弩相比，仿制连弩的射速和子弹量少了一半，但其威力仍不容小觑。</SZ_ForgedTurretGunRapidFireCrossbow.description>
+  
+  <SZ_ImitationWall.label>仿制神铸墙</SZ_ImitationWall.label>
+  <SZ_ImitationWall.description>坚固而美观的墙体，设计上颇具天兵机械族飞船的美感。拥有一定程度的自修复能力。</SZ_ImitationWall.description>
+  
+  <SZ_Wall.label>神铸墙</SZ_Wall.label>
+  <SZ_Wall.description>坚固而美观的墙体，设计上颇具天兵机械族飞船的美感。拥有一定程度的自修复能力。</SZ_Wall.description>
+  
+  <SZ_ImitationDoor.label>仿制神铸自动门</SZ_ImitationDoor.label>
+  <SZ_ImitationDoor.description>坚固的自动门，拥有一定程度的自修复能力。</SZ_ImitationDoor.description>
+  
+  <SZ_Door.label>神铸自动门</SZ_Door.label>
+  <SZ_Door.description>坚固的自动门，拥有一定程度的自修复能力。</SZ_Door.description>
+
+  <SZ_MechSculpture.label>机械雕塑</SZ_MechSculpture.label>
+  <SZ_MechSculpture.description>...</SZ_MechSculpture.description>
+
+</LanguageData>

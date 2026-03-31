@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RaidStrategyDef Abstract="True" Name="TBRaidBase">
+    <pointsFactorCurve>
+      <points>
+        <li>100,  1.0</li>
+        <li>1000, 0.7</li>
+        <li>5000, 0.5</li>
+      </points>
+    </pointsFactorCurve>
+    <selectionWeightPerPointsCurve>
+      <points>
+        <li>(0, 0)</li>
+        <li>(10000, 0)</li>
+      </points>
+    </selectionWeightPerPointsCurve>
+    <selectionWeightCurvesPerFaction>
+      <li>
+        <faction>SZ_HeavenForgedCelestiall</faction>
+        <selectionWeightPerPointsCurve>
+          <points>
+            <li>(0, 1)</li>
+            <li>(10000, 1)</li>
+          </points>
+        </selectionWeightPerPointsCurve>
+      </li>
+    </selectionWeightCurvesPerFaction>
+    <arriveModes>
+      <li>EdgeWalkIn</li>
+    </arriveModes>
+    <letterLabelEnemy>Raid</letterLabelEnemy>
+  </RaidStrategyDef>
+
+  <RaidStrategyDef ParentName="TBRaidBase">
+    <defName>SZ_Raid_WithTurtle</defName>
+    <workerClass>RaidStrategyWorker_ImmediateAttackBreaching</workerClass>
+    <arrivalTextEnemy>...</arrivalTextEnemy>
+  </RaidStrategyDef>
+
+</Defs>

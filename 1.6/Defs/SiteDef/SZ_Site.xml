@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+  <SitePartDef>
+    <workerClass>SZ.Mech.SitePartWorker_DanFurnaceRoom</workerClass>
+    <!--启动项目-->
+    <defName>DanFurnaceRoom</defName>
+    <label>celestial army alchemy room</label>
+    <description>The veil is being lifted from the celestiall elixir room and it's time to discover the secrets of celestiall elixir!</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>UI/先古天兵LOGO</expandingIconTexture>
+    <!--<expandingIconTexture>World/WorldObjects/Expanding/Sites/Ambush</expandingIconTexture>--><!--展开图片纹理-->
+    <applyFactionColorToSiteTexture>false</applyFactionColorToSiteTexture><!--应用事实颜色到站点纹理-->
+    <showFactionInInspectString>false</showFactionInInspectString>
+    <requiresFaction>true</requiresFaction><!--需要派系-->
+    <!--<minFactionTechLevel>Archotech</minFactionTechLevel>--><!--超凡的-->
+    <arrivedLetter>Arrive at the furnace room.</arrivedLetter>
+    <arrivedLetterDef>NeutralEvent</arrivedLetterDef><!--到达定义-->
+    <wantsThreatPoints>True</wantsThreatPoints>
+  	<tags>
+			<li>DanFurnaceRoomTag</li>
+		</tags>
+  </SitePartDef>
+	<GenStepDef>
+    <defName>DanFurnaceRoom</defName>
+    <linkWithSite>DanFurnaceRoom</linkWithSite><!--链接的site-->
+     <order>450</order>
+	  	<!--<genStep Class="SZ.Mech.GenStep_DanRoom"/>-->
+      <genStep Class="KCSG.GenStep_CustomStructureGen">
+      <!--<genStep Class="SZ.Mech.GenStep_CustomStructureGenMech">-->
+      <structureLayoutDefs>
+        <li>DanRoom</li>
+      </structureLayoutDefs>
+      <symbolResolvers>
+        <!--<li>randomMechanoidGroup</li>-->
+        <!--<li>kcsg_randomdamage</li>
+        <li>kcsg_randomfilth</li>
+        <li>kcsg_randomterrainremoval</li>
+        <li>kcsg_randomroofremoval</li>
+        <li>kcsg_randomitemremoval</li>
+        <li>kcsg_removeperishable</li>
+        <li>kcsg_destroyrefuelablelightsource</li>
+        <li>kcsg_scatterstuffaround</li>-->
+      </symbolResolvers>
+    </genStep>
+    	</GenStepDef>
+</Defs>

@@ -1,0 +1,41 @@
+<Defs>
+  <ThingSetMakerDef>
+    <defName>MapGen_Danyao</defName>
+    <root Class="ThingSetMaker_RandomOption">
+      <options>
+        <!-- Survival meal -->
+        <li>
+          <weight>1</weight>
+          <thingSetMaker Class="ThingSetMaker_StackCount">
+            <fixedParams>
+              <filter>
+                <thingDefs>
+                  <li>DanBase</li>
+                </thingDefs>
+              </filter>
+              <countRange>8~12</countRange>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+
+        <!-- Medicine -->
+        <li>
+          <weight>1</weight>
+          <thingSetMaker Class="ThingSetMaker_StackCount">
+            <fixedParams>
+              <filter>
+                <thingDefs>
+                  <li>DanBase</li>
+                  <li>HumanFleshDan</li>
+                  <li>FastQuicklyDan</li>
+                  <li>BonesettingDan</li>
+                </thingDefs>
+              </filter>
+              <countRange>8~12</countRange>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+      </options>
+    </root>
+  </ThingSetMakerDef>
+</Defs>

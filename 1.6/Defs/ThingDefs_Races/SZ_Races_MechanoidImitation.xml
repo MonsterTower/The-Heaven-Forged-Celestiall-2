@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <ThingDef ParentName="SZ_BaseHeavenForged" Name="SZ_BaseHeavenForgedImitation" Abstract="True">
+	<race>
+      <mechFixedSkillLevel>14</mechFixedSkillLevel>
+    </race>
+	<modExtensions Inherit="false">
+      <li Class="SZ.Mech.IsCelestial">
+		<isImitation>true</isImitation>
+	  </li>
+    </modExtensions>
+  </ThingDef>
+	
+  <PawnKindDef Name="SZ_BaseHeavenForgedKindImitation" Abstract="True">
+    <allowInMechClusters>false</allowInMechClusters>
+    <defaultFactionType>SZ_HeavenForgedCelestiall</defaultFactionType>
+    <aiAvoidCover>true</aiAvoidCover>
+    <destroyGearOnDrop>true</destroyGearOnDrop>
+  </PawnKindDef>
+  <!-- Imitation轻车-->
+  <ThingDef ParentName="SZ_BaseHeavenForged">
+    <defName>SZ_HeavenForgedRangerImitation</defName>
+    <label>Imitation heaven forged ranger</label>
+    <description>Imitated through the decryption of celestiall mechanoid data, it better inherits the skills and attributes of the former celestiall mechanoid units for the use of the colonizers, and such mechanoids are generally activated for use when the colony is under threat. Hands that were originally used to operate precision weapons can also be used to engage in productive activities, fully promoting the farming spirit of the children of colonists.</description>
+    <statBases>
+      <MoveSpeed>5.8</MoveSpeed>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+	  <BandwidthCost>3</BandwidthCost>
+	  <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	  <ControlTakingTime>10</ControlTakingTime>
+    </statBases>
+    <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.5</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.2</chanceFactor>
+      </li>
+    </tools>
+    <race>
+	  <mechEnabledWorkTypes>
+		<li>Construction</li>
+		<li>Hauling</li>
+		<li>Cleaning</li>
+      </mechEnabledWorkTypes>
+      <body>TB_BaseRobot</body>
+      <baseHealthScale>1</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+    </race>
+  	<butcherProducts>
+       <Uranium>10</Uranium>
+	   <ShenZhuHeJi>1</ShenZhuHeJi>
+    </butcherProducts>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_ChangeWeapon">
+        <toggleLabelKey>Toggle Weapon</toggleLabelKey>
+        <toggleDescKey>Switching weapon types</toggleDescKey>
+        <ChangeWeaponA>SZ_Melee_PowerSword</ChangeWeaponA>
+        <ChangeWeaponB>SZ_Melee_EMPHammer</ChangeWeaponB>
+        <iconPath>Things/Weapons/近战武器切换_画板 1</iconPath>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+    <defName>SZ_HeavenForgedRangerImitation</defName>
+    <label>Imitation heaven forged ranger</label>
+    <race>SZ_HeavenForgedRangerImitation</race>
+    <combatPower>150</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedRanger</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>SZ_MeleeSwordImitation</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- Imitation射手-->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+    <defName>SZ_HeavenForgedMarksmanImitation</defName>
+    <label>Imitation Heaven forged marksman</label>
+    <description>Imitated through the decryption of celestiall mechanoid data, it better inherits the skills and attributes of the former celestiall mechanoid units for the use of the colonizers, and such mechanoids are generally activated for use when the colony is under threat. Hands that were originally used to operate precision weapons can also be used to engage in productive activities, fully promoting the farming spirit of the children of colonists.</description>
+    <statBases>
+      <MoveSpeed>4.7</MoveSpeed>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <BandwidthCost>3</BandwidthCost>
+	  <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	  <ControlTakingTime>10</ControlTakingTime>
+    </statBases>
+    <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.5</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.2</chanceFactor>
+      </li>
+    </tools>
+    <race>
+	  <mechEnabledWorkTypes>
+		<li>Doctor</li>
+		<li>Growing</li>
+		<li>PlantCutting</li>
+      </mechEnabledWorkTypes>
+      <body>TB_BaseRobot</body>
+      <baseHealthScale>1</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+    </race>
+	<butcherProducts>
+       <Uranium>10</Uranium>
+	   <ShenZhuHeJi>1</ShenZhuHeJi>
+    </butcherProducts>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+    <defName>SZ_HeavenForgedMarksmanImitation</defName>
+    <label>Imitation Heaven forged marksman</label>
+    <race>SZ_HeavenForgedMarksmanImitation</race>
+    <combatPower>150</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedMarksman</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>SZ_RangedSniperImitation</li>
+    </weaponTags>
+  </PawnKindDef>
+  
+  <!-- Imitation铁卫 -->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+  	<defName>SZ_HeavenForgedIronGuardImitation</defName>
+  	<label>Imitation heaven forged iron guard</label>
+  	<description>...</description>
+  	<statBases>
+  	  <MoveSpeed>4.0</MoveSpeed>
+  	  <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+  	  <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+  	  <StaggerDurationFactor>0.2</StaggerDurationFactor>
+	  <BandwidthCost>3</BandwidthCost>
+	  <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	  <ControlTakingTime>10</ControlTakingTime>
+  	</statBases>
+  	<tools>
+  	  <li>
+  		<label>left fist</label>
+  		<capacities>
+  		  <li>Blunt</li>
+  		</capacities>
+  		<power>12.0</power>
+  		<cooldownTime>2</cooldownTime>
+  		<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+  		<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+  	  </li>
+  	  <li>
+  		<label>right fist</label>
+  		<capacities>
+  		  <li>Blunt</li>
+  		</capacities>
+  		<power>12.0</power>
+  		<cooldownTime>2</cooldownTime>
+  		<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+  		<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+  	  </li>
+  	  <li>
+  		<label>head</label>
+  		<capacities>
+  		  <li>Blunt</li>
+  		</capacities>
+  		<power>8.5</power>
+  		<cooldownTime>2</cooldownTime>
+  		<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+  		<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+  		<chanceFactor>0.2</chanceFactor>
+  	  </li>
+  	</tools>
+  	<butcherProducts>
+  	   <Uranium>10</Uranium>
+  	   <ShenZhuHeJi>5</ShenZhuHeJi>
+  	</butcherProducts>
+  	<race>
+	  <mechEnabledWorkTypes>
+		<li>Mining</li>
+		<li>Crafting</li>
+        <li>Smithing</li>
+      </mechEnabledWorkTypes>
+  	  <body>TB_BaseRobot</body>
+  	  <baseHealthScale>1</baseHealthScale>
+  	  <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+  	  <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+  	  <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+  	</race>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+  	<defName>SZ_HeavenForgedIronGuardImitation</defName>
+  	<label>Imitation heaven forged iron guard</label>
+  	<race>SZ_HeavenForgedIronGuardImitation</race>
+  	<combatPower>150</combatPower>
+  	<lifeStages>
+  	  <li>
+  		<bodyGraphicData>
+  		  <texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedIronGuard</texPath>
+  		  <graphicClass>Graphic_Multi</graphicClass>
+  		  <drawSize>1.5</drawSize>
+  		  <shadowData>
+  			<volume>(0.4, 0.8, 0.4)</volume>
+  		  </shadowData>
+  		</bodyGraphicData>
+  	  </li>
+  	</lifeStages>
+  	<weaponMoney>9999~9999</weaponMoney>
+  	<weaponTags>
+  	  <li>SZ_MeleeStickImitation</li>
+  	</weaponTags>
+  </PawnKindDef>
+    
+  <!-- Imitation破阵-->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+    <defName>SZ_HeavenForgedPositionDestroyerImitation</defName>
+    <label>Imitation Heaven forged position destroyer</label>
+    <description>Imitated through the decryption of celestiall mechanoid data, it better inherited the skills and attributes of the former celestiall mechanoid units, such a behemoth has a strong combat ability, which plays an important role in the colonial battles.</description>
+    <statBases>
+		<MoveSpeed>5.2</MoveSpeed>
+		<ArmorRating_Blunt>0.85</ArmorRating_Blunt>
+		<ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+	    <BandwidthCost>6</BandwidthCost>
+	    <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	    <ControlTakingTime>10</ControlTakingTime>
+    </statBases>
+    <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.5</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.2</chanceFactor>
+      </li>
+    </tools>
+    <race>
+      <body>TB_BaseRobot</body>
+      <baseBodySize>1.7</baseBodySize>
+      <baseHealthScale>2.1</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+	    <mechWeightClass>Heavy</mechWeightClass>
+    </race>
+	  <butcherProducts>
+       <Uranium>30</Uranium>
+	     <ShenZhuHeJi>5</ShenZhuHeJi>
+    </butcherProducts>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_SZ_Shield" >
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+        <imitation>true</imitation>
+        <energyLossPerDamage>0.02</energyLossPerDamage>
+		    <minDrawSize>1.55</minDrawSize>
+		    <maxDrawSize>2.80</maxDrawSize>
+      </li>
+	    <li Class="HitAct.CompProperties_HitAct" >
+        <hediffToAdd>SZ_PoZhenHitAct</hediffToAdd>
+        <severity>0.001</severity>
+        <severityToAdd>0.2</severityToAdd>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+    <defName>SZ_HeavenForgedPositionDestroyerImitation</defName>
+    <label>Imitation Heaven forged position destroyer</label>
+    <race>SZ_HeavenForgedPositionDestroyerImitation</race>
+    <combatPower>400</combatPower>
+    <lifeStages>
+      <!--一个生命阶段-->
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedPositionDestroyer</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>SZ_MeleeHeavyImitation</li>
+    </weaponTags>
+    <apparelTags>
+      <li>SZ_Shields</li>
+    </apparelTags>
+  </PawnKindDef>
+
+  <!-- Imitation迅雷 -->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+    <defName>SZ_HeavenForgedThunderImitation</defName>
+    <label>Imitation heaven forged thunderbolt</label>
+    <description>Imitated through the decryption of celestiall mechanoid data, it better inherited the skills and attributes of the former celestiall mechanoid units, such a behemoth has a strong combat ability, which plays an important role in the colonial battles.</description>
+    <statBases>
+      <MoveSpeed>4.75</MoveSpeed>
+      <ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+	  <BandwidthCost>7</BandwidthCost>
+	  <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	  <ControlTakingTime>10</ControlTakingTime>
+    </statBases>
+    <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>1</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>1</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8.5</power>
+        <cooldownTime>1</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.2</chanceFactor>
+      </li>
+    </tools>
+    <race>
+      <body>TB_BaseRobot</body>
+      <baseBodySize>1.7</baseBodySize>
+      <baseHealthScale>2.1</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+	  <mechWeightClass>Heavy</mechWeightClass>
+    </race>
+	<butcherProducts>
+       <Uranium>30</Uranium>
+	   <ShenZhuHeJi>5</ShenZhuHeJi>
+    </butcherProducts>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_SZ_Shield" >
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+        <imitation>true</imitation>
+        <energyLossPerDamage>0.02</energyLossPerDamage>
+        <minDrawSize>1.55</minDrawSize>
+        <maxDrawSize>2.80</maxDrawSize>
+      </li>
+        <li Class="SZ.Mech.CompProperties_ChangeWeapon">
+          <toggleLabelKey>Toggle Weapon</toggleLabelKey>
+          <toggleDescKey>Switching weapon types</toggleDescKey>
+          <ChangeWeaponA>SZ_HeavyCrossbowForged</ChangeWeaponA>
+          <ChangeWeaponB>SZ_RapidFireCrossbowForged</ChangeWeaponB>
+          <iconPath>Things/Weapons/远程武器切换_画板 1</iconPath>
+        </li>
+      </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+    <defName>SZ_HeavenForgedThunderImitation</defName>
+    <label>Imitation heaven forged thunderbolt</label>
+    <race>SZ_HeavenForgedThunderImitation</race>
+    <combatPower>400</combatPower>
+    <lifeStages>
+      <!--一个生命阶段-->
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/ImitationHeavenForged/Thunder</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>SZ_RangedHeavyImitation</li>
+    </weaponTags>
+    <apparelTags>
+      <li>SZ_Shields</li>
+    </apparelTags>
+  </PawnKindDef>
+  
+  <!-- Imitaiton勇将-->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+  	<defName>SZ_HeavenForgedValiantGeneralImitation</defName>
+  	<label>Imitation heaven forged Valiant General</label>
+     <description>...</description>
+  	<statBases>
+  		<MoveSpeed>4.35</MoveSpeed>
+  		<ArmorRating_Blunt>0.95</ArmorRating_Blunt>
+  		<ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+		<StaggerDurationFactor>0.2</StaggerDurationFactor>
+		<BandwidthCost>6</BandwidthCost>
+		<MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+		<ControlTakingTime>10</ControlTakingTime>
+  	</statBases>
+  	<tools>
+  		<li>
+  			<label>left fist</label>
+  			<capacities>
+  				<li>Blunt</li>
+  			</capacities>
+  			<power>12.0</power>
+  			<cooldownTime>2</cooldownTime>
+  			<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+  			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+  		</li>
+  		<li>
+  			<label>right fist</label>
+  			<capacities>
+  				<li>Blunt</li>
+  			</capacities>
+  			<power>12.0</power>
+  			<cooldownTime>2</cooldownTime>
+  			<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+  			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+  		</li>
+  		<li>
+  			<label>head</label>
+  			<capacities>
+  				<li>Blunt</li>
+  			</capacities>
+  			<power>8.5</power>
+  			<cooldownTime>2</cooldownTime>
+  			<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+  			<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+  			<chanceFactor>0.2</chanceFactor>
+  		</li>
+  	</tools>
+  	<race>
+  		<body>TB_BaseRobot</body>
+  		<baseBodySize>2</baseBodySize>
+  		<baseHealthScale>2.1</baseHealthScale>
+  		<soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+  		<soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+  		<soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+  		<mechWeightClass>Heavy</mechWeightClass>
+  	</race>
+  	<butcherProducts>
+  	  <Uranium>30</Uranium>
+  	  <ShenZhuHeJi>10</ShenZhuHeJi>
+  	</butcherProducts>
+  	<comps>
+  	  <!-- null -->
+  	</comps>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+  	<defName>SZ_HeavenForgedValiantGeneralImitation</defName>
+  	<label>Imitation heaven forged Valiant General</label>
+  	<race>SZ_HeavenForgedValiantGeneralImitation</race>
+  	<combatPower>400</combatPower>
+  	<lifeStages><!--一个生命阶段-->
+  		<li>
+  			<bodyGraphicData>
+  				<texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedValiantGeneral</texPath>
+  				<graphicClass>Graphic_Multi</graphicClass>
+  				<drawSize>3.2</drawSize>
+  				<shadowData>
+  					<volume>(0.4, 0.8, 0.4)</volume>
+  				</shadowData>
+  			</bodyGraphicData>
+  		</li>
+  	</lifeStages>
+  	<weaponMoney>9999~9999</weaponMoney>
+  	<weaponTags>
+  		<li>SZ_MeleeHarmerImitation</li>
+  	</weaponTags>
+  </PawnKindDef>
+  
+  <!-- Imitation破军是个boss-->
+  <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+    <defName>SZ_HeavenForgedBattlefieldDestroyerImitation</defName>
+    <label>Imitation Heaven Forged Battlefield Destroyer</label>
+	<description>Imitated through the decryption of Celestiall's Mechanoid data, the Mechanoid General, like the original Mechanoid, can use unique skills in order to repel incoming enemies and defend the colony. His intelligence, on the other hand, is temporarily sealed away, and may be activated at some point in the future when it is needed.</description>
+	<thingClass>SZ.Mech.BattlefieldDestroyer</thingClass>
+    <statBases>
+      <MoveSpeed>5.2</MoveSpeed>
+      <ArmorRating_Blunt>0.85</ArmorRating_Blunt>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+	  <BandwidthCost>30</BandwidthCost>
+	  <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+	  <ControlTakingTime>10</ControlTakingTime>
+	  <EnergyShieldEnergyMax>6.00</EnergyShieldEnergyMax>
+	  <EnergyShieldRechargeRate>0.75</EnergyShieldRechargeRate>
+    </statBases>
+    <tools>
+      <li>
+        <label>left fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>18.0</power>
+        <cooldownTime>1.8</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+      </li>
+      <li>
+        <label>right fist</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12.0</power>
+        <cooldownTime>1.2</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+      </li>
+    </tools>
+    <race>
+      <body>TB_BaseRobot</body>
+      <baseBodySize>5</baseBodySize>
+      <baseHealthScale>6.6</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+	  <mechWeightClass>UltraHeavy</mechWeightClass>
+    </race>
+	<butcherProducts>
+      <Uranium>200</Uranium>
+	  <ShenZhuHeJi>85</ShenZhuHeJi>
+      <TianbingChip>1</TianbingChip>
+    </butcherProducts>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_SZ_Shield" >
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+        <imitation>true</imitation>
+        <energyLossPerDamage>0.02</energyLossPerDamage>
+        <minDrawSize>4.45</minDrawSize>
+        <maxDrawSize>5.40</maxDrawSize>
+		<drawOffset>(0,0,0.2)</drawOffset>
+	  </li>
+	  <li Class="HitAct.CompProperties_PoJunColony" />
+    </comps>
+    <modExtensions>
+      <li  Class="SZ.Mech.CapacityIgnoreExtension"></li>
+      <li Class="SZ.Mech.JumpExplosionExtension">
+        <damage>SZ_PoJunBombSub</damage>
+        <damageAmount>30</damageAmount>
+        <range>4.9</range>
+      </li>
+	  <li Class="SZ.Mech.PoJunDamageExt">
+        <damage>25</damage>
+        <penetration>1.05</penetration>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+    <defName>SZ_HeavenForgedBattlefieldDestroyerImitation</defName>
+    <label>Imitation Heaven Forged Battlefield Destroyer</label>
+    <race>SZ_HeavenForgedBattlefieldDestroyerImitation</race>
+    <combatPower>2000</combatPower>
+	<isBoss>true</isBoss>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/ImitationHeavenForged/HeavenForgedBattlefieldDestroyer</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>6.4</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>99999~99999</weaponMoney>
+    <weaponTags>
+      <!--可携带武器-->
+      <li>SZ_Imitation_Boss_Melee</li>
+    </weaponTags>
+    <apparelTags>
+      <li>SZ_Shields</li>
+    </apparelTags>
+    <abilities>
+      <li>SZJump</li>
+    </abilities>
+  </PawnKindDef>
+  
+    <!-- 仿制太昊 -->
+    <ThingDef ParentName="SZ_BaseHeavenForgedImitation">
+        <defName>SZ_DragonB</defName>
+        <label>“Taihao”</label>
+		<description>Even the imitated Tahoe is a nuke level killing weapon, it can use skills like the former, prancing around and eliminating all tagged enemies without any effort. \n\nIf you're curious you can also touch its head or horns, it'll be very submissive.</description>
+        <statBases>
+            <MoveSpeed>1.0</MoveSpeed>
+            <ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+            <ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+			<IncomingDamageFactor>0.5</IncomingDamageFactor>
+			<PsychicSensitivity>0</PsychicSensitivity>
+			<BandwidthCost>280</BandwidthCost>
+			<MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+			<EnergyShieldRechargeRate>1</EnergyShieldRechargeRate>
+			<EnergyShieldEnergyMax>5</EnergyShieldEnergyMax>
+			<WastepacksPerRecharge>0</WastepacksPerRecharge>
+        </statBases>
+        <tools>
+            <li>
+				<!-- 待编辑的近战攻击 -->
+                <label>dragon tail</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>25.0</power>
+                <cooldownTime>1.2</cooldownTime>
+                <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+        </tools>
+        <race>
+            <body>TB_DragonAB</body>
+            <baseBodySize>97.2</baseBodySize>
+            <baseHealthScale>15</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+		    <mechWeightClass>UltraHeavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+		   <Uranium>650</Uranium>
+		   <ShenZhuHeJi>350</ShenZhuHeJi>
+      <TaihaoChip>1</TaihaoChip>
+		</butcherProducts>
+      <comps>
+        <li Class="SZ.Mech.CompProperties_DragonShield">
+          <radius>20</radius>
+          <interceptGroundProjectiles>true</interceptGroundProjectiles>
+		  <interceptAirProjectiles>true</interceptAirProjectiles>
+          <color>(0.36, 0.83, 0.69)</color>
+          <reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+          <activeSound>BulletShield_Ambience</activeSound>
+          <drawWithNoSelection>True</drawWithNoSelection>
+          <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+          <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+        </li>
+        <li Class="CompProperties_TurretGun">
+          <turretDef>Gun_DragonTurretB</turretDef>
+          <angleOffset>-90</angleOffset>
+        </li>
+        <li Class="SZ.Mech.CompProperties_GnomonGroup"></li><!--后日光环-->
+        <li Class="SZ.Mech.CompProperties_AddMechHediff"></li><!--自动恢复-->
+        <li Class="SZ.Mech.CompProperties_AddCommandRanage"></li><!--控制范围添加-->
+      </comps>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKindImitation">
+        <defName>SZ_DragonB</defName>
+        <label>“Taihao”</label>
+        <race>SZ_DragonB</race>
+        <combatPower>10000</combatPower>
+		<isBoss>true</isBoss>
+        <lifeStages>
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/ImitationHeavenForged/Dragon_BA</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>7.2</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>99999~99999</weaponMoney>
+        <weaponTags><!--可携带武器-->
+            <li>SZ_DragonB</li>
+        </weaponTags>
+      <abilities>
+        <li>DragonWeather</li>
+        <li>DragonFly3</li>
+        <li>DragonFlyMap3</li>
+      </abilities>
+    </PawnKindDef>
+	
+</Defs>

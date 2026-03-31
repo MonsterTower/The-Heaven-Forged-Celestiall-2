@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<SZJump.label>跃地猛击</SZJump.label>
+<SZJump.description>利用强有力的腿部机械结构飞跃一段距离，并在落地时造成伤害。</SZJump.description>
+
+<DragonFly3.label>太昊-长腾跃</DragonFly3.label>
+<DragonFly3.description>太昊舒展身体，飞出殖民地并部署在空中，然后在指定位置降落。</DragonFly3.description>
+
+<DragonFlyMap3.label>太昊-短腾跃</DragonFlyMap3.label>
+<DragonFlyMap3.description>己方太昊快速地冲向空中并装载好弹药，然后在指定位置降落。</DragonFlyMap3.description>
+
+<DragonWeather.label>蛟龙得水</DragonWeather.label>
+<DragonWeather.description>太昊发射一道范围极大的冲击波，对所有受影响的敌人造成附带EMP和灼烧效果的重击伤害，另外，它通过其独特的天气控制装置，吸收空气中的稀有气体并改变大气成分，使得当前区域处于闪电风暴和太阳耀斑的双重控制下（！不要在自己的殖民地中使用）。</DragonWeather.description>
+
+<MechDie.label>死劫</MechDie.label>
+<MechDie.description>疯狂的龙吼调动着空气中的每一台纳米机械，它们会在太昊的号召下吸附并入侵敌人的身体，最后将其四分五裂。</MechDie.description>
+
+
+
+
+</LanguageData>

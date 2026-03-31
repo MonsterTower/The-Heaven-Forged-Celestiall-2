@@ -1,0 +1,70 @@
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\SZ.Mech.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\SZ.Mech.pdb
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\Assembly-CSharp.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.CoreModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\NAudio.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\NVorbis.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.AudioModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.IMGUIModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\Assembly-CSharp-firstpass.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.AssetBundleModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.TextRenderingModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.PhysicsModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\Unity.TextMeshPro.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\ISharpZipLib.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.InputLegacyModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.PerformanceReportingModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.ImageConversionModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.ScreenCaptureModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.UI.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.SharedInternalsModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.TextCoreModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.UIModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.Physics2DModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\bin\Debug\UnityEngine.AnimationModule.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Debug\SZ.Mech.csproj.CopyComplete
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Debug\SZ.Mech.dll
+C:\Users\IssacZhuang\source\repos\SZ.Mech\obj\Debug\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\bin\Debug\SZ.Mech.dll
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\bin\Debug\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.dll
+C:\RIMWorld_Debug_1.4\Mods\The Ancient Celestiall\Assemblies\SZ.Mech.pdb
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\1.5\Assemblies\SZ.Mech.dll
+C:\Rimworld_Debug1.5\Mods\The Ancient Celestiall\1.5\Assemblies\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\1.5\Assemblies\SZ.Mech.dll
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\1.5\Assemblies\SZ.Mech.pdb
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+C:\RIMWorld_Debug_1.5\Mods\The-Ancient-Celestiall\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\1.5\Assemblies\SZ.Mech.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\1.5\Assemblies\SZ.Mech.pdb
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Assemblies\SZ.Mech.dll
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Assemblies\SZ.Mech.pdb
+E:\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.5\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CopyComplete
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Assemblies\SZ.Mech.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Assemblies\SZ.Mech.pdb
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Assemblies\SZ.Mech.dll
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Assemblies\SZ.Mech.pdb
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.AssemblyReference.cache
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.csproj.CoreCompileInputs.cache
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.dll
+C:\Game\Steam\steamapps\common\RimWorld\Mods\The Heaven Forged Celestiall 2\1.6\Source\SZ.Mech\obj\Debug\SZ.Mech.pdb

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<SZ_Blunt.label>轻车-杖击</SZ_Blunt.label>
+<SZ_Blunt.deathMessage>{0}已经因为受到致命杖击伤害而死。</SZ_Blunt.deathMessage>
+
+<SZ_Thunder.label>一阶段-雷击</SZ_Thunder.label>
+<SZ_Thunder.deathMessage>{0}被太昊制造的雷击击中而化为灰烬。</SZ_Thunder.deathMessage>
+
+<SZ_ThunderSec.label>二阶段-雷劫</SZ_ThunderSec.label>
+<SZ_ThunderSec.deathMessage>{0}被太昊制造的雷劫击中而化为灰烬。</SZ_ThunderSec.deathMessage>
+
+
+<SZ_ThunderAlly.label>己方太昊-雷劫</SZ_ThunderAlly.label>
+<SZ_ThunderAlly.deathMessage>{0}被太昊所制造的雷劫击中，化为灰烬。</SZ_ThunderAlly.deathMessage>
+
+
+</LanguageData>

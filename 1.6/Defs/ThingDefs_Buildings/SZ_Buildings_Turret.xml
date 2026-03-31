@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <!-- base基类参数 -->
+  <ThingDef ParentName="BuildingBase" Name="HeavenForgedTurretBase" Abstract="true">
+        <graphicData>
+            <texPath>Buildings/Turret/HeavenForgedTurretBase</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+            <shadowData>
+                <volume>(0.27,0.25,0.27)</volume>
+                <offset>(0,0,0)</offset>
+            </shadowData>
+        </graphicData>
+		<costList>
+		  <ShenZhuHeJi>50</ShenZhuHeJi>
+		  <Uranium>200</Uranium>
+		  <ComponentSpacer>5</ComponentSpacer>
+		</costList>
+        <castEdgeShadows>false</castEdgeShadows>
+        <thingClass>Building_TurretGun</thingClass>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <size>(2,2)</size>
+        <altitudeLayer>Building</altitudeLayer>
+        <stealable>false</stealable>
+        <rotatable>false</rotatable>
+        <statBases>
+            <Flammability>0</Flammability>
+        </statBases>
+        <tickerType>Normal</tickerType>
+        <techLevel>Ultra</techLevel>
+        <passability>PassThroughOnly</passability>
+        <pathCost>50</pathCost>
+        <fillPercent>0.85</fillPercent>
+        <hasTooltip>true</hasTooltip>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    </ThingDef>
+ <!--仿照底盘参数,仅供参考-->
+    <ThingDef ParentName="HeavenForgedTurretBase" Name="ImitationHeavenForgedTurretBase" Abstract="true">
+		<graphicData>
+            <texPath>Buildings/Turret/ImitationHeavenForgedTurretBase</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+            <shadowData>
+                <volume>(0.27,0.25,0.27)</volume>
+                <offset>(0,0,0)</offset>
+            </shadowData>
+        </graphicData>
+        <thingCategories>
+            <li>BuildingsSecurity</li>
+        </thingCategories>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+        </comps>
+        <placeWorkers>
+            <li>PlaceWorker_TurretTop</li>
+            <li>PlaceWorker_ShowTurretRadius</li>
+            <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+        </placeWorkers>
+		<researchPrerequisites>
+		  <li>SZ_XianBing2</li>
+		</researchPrerequisites>
+		<designationCategory>SZ_Furniture</designationCategory>
+    </ThingDef>
+
+  <!--神铸重弩炮塔-->
+  <ThingDef ParentName="HeavenForgedTurretBase">
+    <defName>SZ_TurretHeavyCrossbow</defName>
+    <label>Heaven forged heavy crossbow turret</label>
+    <description>The Celestial Soldier Mechanoid Clan conducted a statistic and analysis of the weapons used by the Divine State colonists during the long battle in the Divine State Colony, and found that the rocket launcher was a weapon that the Divine State colonists liked to use very much, so the Celestial Soldier Mechanoid Clan adopted the advanced Ancient Celestial Soldier Technology to remodel it, and manufactured it into a more powerful Divine Cast Heavy Crossbow, and this kind of artillery was not a kindly thing to deal with.</description>
+    <uiIconPath>Buildings/Turret/神铸重弩UI_画板 1</uiIconPath>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>41.5</Mass>
+    </statBases>
+    <comps></comps>
+    <building>
+      <turretGunDef>SZ_TurretGunHeavyCrossbow</turretGunDef>
+      <turretTopDrawSize>3.5</turretTopDrawSize>
+      <turretBurstCooldownTime>1.95</turretBurstCooldownTime>
+      <turretBurstWarmupTime>1</turretBurstWarmupTime>
+    </building>
+    
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SZ_TurretGunHeavyCrossbow</defName>
+    <label>Heaven forged heavy crossbow turret</label>
+    <description>The Celestial Soldier Mechanoid Clan conducted a statistic and analysis of the weapons used by the Divine State colonists during the long battle in the Divine State Colony, and found that the rocket launcher was a weapon that the Divine State colonists liked to use very much, so the Celestial Soldier Mechanoid Clan adopted the advanced Ancient Celestial Soldier Technology to remodel it, and manufactured it into a more powerful Divine Cast Heavy Crossbow, and this kind of artillery was not a kindly thing to deal with.</description>
+    <graphicData>
+      <texPath>Buildings/Turret/神铸重弩_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>0.66</RangedWeapon_Cooldown>
+      <Mass>18.6</Mass>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_HeavyCrossbow</defaultProjectile>
+        <forcedMissRadius>1.5</forcedMissRadius>
+        <warmupTime>1.5</warmupTime>
+        <range>50</range>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <!--仿制神铸重弩炮塔-->
+  <ThingDef ParentName="ImitationHeavenForgedTurretBase">
+    <defName>SZ_ForgedTurretBaseHeavyCrossbow</defName>
+    <label>Imitation Heaven forged heavy crossbow turret</label>
+    <description>The imitation celestiall heavy crossbow designed after analyzing and researching the celestiall divine forged heavy crossbow, compared to the original, its rate of fire is slower, and the loading capacity is only one-half of that of the original, but it still has a great damage advantage compared to ordinary rocket batteries, and some low-protection armors will be easily blown apart by its cannonballs.</description>
+    <uiIconPath>Buildings/Turret/仿制神铸重弩UI_画板 1</uiIconPath>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>41.5</Mass>
+    </statBases>
+	<costList>
+      <Uranium>300</Uranium>
+	  <ShenZhuHeJi>50</ShenZhuHeJi>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+    </comps>
+    <building>
+      <turretGunDef>SZ_ForgedTurretGunHeavyCrossbow</turretGunDef>
+      <turretTopDrawSize>3.5</turretTopDrawSize>
+      <turretBurstCooldownTime>1.95</turretBurstCooldownTime>
+      <turretBurstWarmupTime>1</turretBurstWarmupTime>
+    </building>
+    <researchPrerequisites>
+      <li>SZ_XianBing2</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SZ_ForgedTurretGunHeavyCrossbow</defName>
+    <label>Imitation Heaven forged heavy crossbow turret</label>
+    <description>The imitation celestiall heavy crossbow designed after analyzing and researching the celestiall divine forged heavy crossbow, compared to the original, its rate of fire is slower, and the loading capacity is only one-half of that of the original, but it still has a great damage advantage compared to ordinary rocket batteries, and some low-protection armors will be easily blown apart by its cannonballs.</description>
+    <graphicData>
+      <texPath>Buildings/Turret/仿制神铸重弩_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <Mass>18.6</Mass>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_HeavyCrossbowForged</defaultProjectile>
+        <forcedMissRadius>1.5</forcedMissRadius>
+        <warmupTime>1.8</warmupTime>
+        <range>40</range>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  
+  <!--神铸磁弩炮塔-->
+    <ThingDef ParentName="HeavenForgedTurretBase">
+        <defName>SZ_TurretMagneticCrossbow</defName>
+        <label>Heaven forged Magnetic Crossbow Turret</label>
+        <description>The celestiall mechanoids used the sniper battery in the Divine State colony as a prototype, and utilized ancient technology to transform and use advanced heaven forged materials to cast the magnetic crossbow turret, which is also known as the "Hell Sniper" because of its long range and the great power of a single bullet.</description>
+        <uiIconPath>Buildings/Turret/Icon_TurretMagneticCrossbow</uiIconPath>
+        <statBases>
+            <MaxHitPoints>450</MaxHitPoints>
+            <WorkToBuild>8000</WorkToBuild>
+            <Mass>41.5</Mass>
+        </statBases>
+        <comps>
+        </comps>
+        <building>
+            <turretGunDef>SZ_TurretGunMagneticCrossbow</turretGunDef>
+            <turretTopDrawSize>3.5</turretTopDrawSize>
+            <turretBurstCooldownTime>1.95</turretBurstCooldownTime>
+            <turretBurstWarmupTime>1</turretBurstWarmupTime>
+        </building>
+    </ThingDef>
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>SZ_TurretGunMagneticCrossbow</defName>
+        <label>Heaven forged Magnetic Crossbow Turret</label>
+        <description>The celestiall mechanoids used the sniper battery in the Divine State colony as a prototype, and utilized ancient technology to transform and use advanced heaven forged materials to cast the magnetic crossbow turret, which is also known as the "Hell Sniper" because of its long range and the great power of a single bullet.</description>
+        <graphicData>
+            <texPath>Buildings/Turret/TurretMagneticCrossbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+        </graphicData>
+        <statBases>
+            <AccuracyTouch>0.65</AccuracyTouch>
+            <AccuracyShort>0.84</AccuracyShort>
+            <AccuracyMedium>0.96</AccuracyMedium>
+            <AccuracyLong>0.99</AccuracyLong>
+            <RangedWeapon_Cooldown>0.66</RangedWeapon_Cooldown>
+            <Mass>18.6</Mass>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>SZ_Bullet_MagenticCrossbow</defaultProjectile>
+                <warmupTime>1.5</warmupTime>
+                <range>40</range>
+                <soundCast>ChargeLance_Fire</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>13</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+
+  <!--仿制神铸磁弩炮塔-->
+  <ThingDef ParentName="ImitationHeavenForgedTurretBase">
+    <defName>SZ_ForgedTurretBaseMagneticCrossbow</defName>
+    <label>Imitation heaven forged magnetic crossbow turret</label>
+    <description>The Magnetic Crossbow Turret, created by hacking the Celestiall technology, needs to be built with the Heaven forged alloy, which inherits the Magnetic Crossbow Turret's long range and high damage, and is more like a sniper-type turret in terms of its characteristics, even though it doesn't have the same range as the Magnetic Crossbow Turret.</description>
+    <uiIconPath>Buildings/Turret/仿制神铸磁弩炮UI_画板 1</uiIconPath>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>41.5</Mass>
+    </statBases>
+	<costList>
+      <Uranium>300</Uranium>
+	  <ShenZhuHeJi>50</ShenZhuHeJi>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+    </comps>
+    <building>
+      <turretGunDef>SZ_ForgedTurretGunMagneticCrossbow</turretGunDef>
+      <turretTopDrawSize>3.5</turretTopDrawSize>
+      <turretBurstCooldownTime>1.95</turretBurstCooldownTime>
+      <turretBurstWarmupTime>1</turretBurstWarmupTime>
+    </building>
+    <researchPrerequisites>
+      <li>SZ_XianBing2</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SZ_ForgedTurretGunMagneticCrossbow</defName>
+    <label>Imitation heaven forged magnetic crossbow turret</label>
+    <description>The Magnetic Crossbow Turret, created by hacking the Celestiall technology, needs to be built with the Heaven forged alloy, which inherits the Magnetic Crossbow Turret's long range and high damage, and is more like a sniper-type turret in terms of its characteristics, even though it doesn't have the same range as the Magnetic Crossbow Turret.</description>
+    <graphicData>
+      <texPath>Buildings/Turret/仿制神铸磁弩炮_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <Mass>18.6</Mass>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_MagenticCrossbowForged</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>50</range>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  
+  <!--神铸连弩炮塔-->
+    <ThingDef ParentName="BaseBullet">
+      <defName>SZ_Bullet_RapidFireCrossbow_Turret</defName>
+      <label>light arrow</label>
+      <graphicData>
+        <texPath>Things/Projectile/SmallEnergyArrow</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <shaderType>TransparentPostLight</shaderType>
+      </graphicData>
+      <projectile>
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>4</damageAmountBase>
+        <armorPenetrationBase>0.55</armorPenetrationBase>
+        <speed>78</speed>
+      </projectile>
+    </ThingDef>
+    <ThingDef ParentName="HeavenForgedTurretBase">
+        <defName>SZ_TurretRapidFireCrossbow</defName>
+        <label>Heaven forged crossbow turret</label>
+        <description>There was a famous weapon in the history of the Divine State: the "Zhuge Crossbow", and the celestiall mechanoids created a new turret-killing weapon based on its design-the heaven forged continuous crossbow. As the name suggests, the continuous crossbow's rate of fire is very fast, just like a heavy machine gun, and it is very difficult for anyone to break through its firepower suppression unless they have sufficient heavy protection.</description>
+        <uiIconPath>Buildings/Turret/Icon_TurretMagneticCrossbow</uiIconPath>
+        <statBases>
+            <MaxHitPoints>450</MaxHitPoints>
+            <WorkToBuild>8000</WorkToBuild>
+            <Mass>41.5</Mass>
+        </statBases>
+        <comps></comps>
+        <building>
+            <turretGunDef>SZ_TurretGunRapidFireCrossbow</turretGunDef>
+            <turretTopDrawSize>3.5</turretTopDrawSize>
+            <turretBurstCooldownTime>0</turretBurstCooldownTime>
+            <turretBurstWarmupTime>0</turretBurstWarmupTime>
+        </building>
+    </ThingDef>
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>SZ_TurretGunRapidFireCrossbow</defName>
+        <label>Heaven forged crossbow turret</label>
+        <description>There was a famous weapon in the history of the Divine State: the "Zhuge Crossbow", and the celestiall mechanoids created a new turret-killing weapon based on its design-the heaven forged continuous crossbow. As the name suggests, the continuous crossbow's rate of fire is very fast, just like a heavy machine gun, and it is very difficult for anyone to break through its firepower suppression unless they have sufficient heavy protection.</description>
+        <graphicData>
+            <texPath>Buildings/Turret/TurretRapidFireCrossbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+        </graphicData>
+        <statBases>
+            <AccuracyTouch>0.65</AccuracyTouch>
+            <AccuracyShort>0.84</AccuracyShort>
+            <AccuracyMedium>0.93</AccuracyMedium>
+            <AccuracyLong>0.89</AccuracyLong>
+            <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+            <Mass>18.6</Mass>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>SZ_Bullet_RapidFireCrossbow_Turret</defaultProjectile>
+                <warmupTime>0.1</warmupTime>
+                <range>34</range>
+                <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>Shot_ChargeBlaster</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>13</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+
+  <!--仿制神铸连弩炮塔-->
+  <ThingDef ParentName="BaseBullet">
+      <defName>SZ_Bullet_RapidFireCrossbowForged_Turret</defName>
+      <label>light arrow</label>
+      <graphicData>
+        <texPath>Things/Projectile/ImitationSmallEnergyArrow</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <shaderType>TransparentPostLight</shaderType>
+      </graphicData>
+      <projectile>
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>7</damageAmountBase>
+        <armorPenetrationBase>0.45</armorPenetrationBase>
+        <speed>78</speed>
+      </projectile>
+    </ThingDef>
+  <ThingDef ParentName="ImitationHeavenForgedTurretBase">
+    <defName>SZ_ForgedTurretBaseRapidFireCrossbow</defName>
+    <label>Imitation heaven forged crossbow turret</label>
+    <description>According to the design drawings of the celestiall and the cracked information of the ancient technology, the designers of the Divine State imitated the crossbow turret, although compared with the celestiall's crossbow, the imitation crossbow's rate of fire and the amount of bullets is less than half, but its power should not be underestimated, after all, the imitation crossbow in the front of the interstellar pirates who have a lower level of protection, but it is called the "Desert Grim Reaper".</description>
+    <uiIconPath>Buildings/Turret/仿制神铸连弩炮UI_画板 1</uiIconPath>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>41.5</Mass>
+    </statBases>
+	<costList>
+      <Uranium>300</Uranium>
+	  <ShenZhuHeJi>50</ShenZhuHeJi>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+    </comps>
+    <building>
+      <turretGunDef>SZ_ForgedTurretGunRapidFireCrossbow</turretGunDef>
+      <turretTopDrawSize>3.5</turretTopDrawSize>
+      <turretBurstCooldownTime>0</turretBurstCooldownTime>
+      <turretBurstWarmupTime>0</turretBurstWarmupTime>
+    </building>
+    <researchPrerequisites>
+      <li>SZ_XianBing2</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SZ_ForgedTurretGunRapidFireCrossbow</defName>
+    <label>Imitation heaven forged crossbow turret</label>
+    <description>According to the design drawings of the celestiall and the cracked information of the ancient technology, the designers of the Divine State imitated the crossbow turret, although compared with the celestiall's crossbow, the imitation crossbow's rate of fire and the amount of bullets is less than half, but its power should not be underestimated, after all, the imitation crossbow in the front of the interstellar pirates who have a lower level of protection, but it is called the "Desert Grim Reaper".</description>
+    <graphicData>
+      <texPath>Buildings/Turret/仿制神铸连弩炮_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.84</AccuracyShort>
+      <AccuracyMedium>0.93</AccuracyMedium>
+      <AccuracyLong>0.89</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+      <Mass>18.6</Mass>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SZ_Bullet_RapidFireCrossbowForged_Turret</defaultProjectile>
+        <warmupTime>0.1</warmupTime>
+        <range>34</range>
+        <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>13</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+
+
+</Defs>

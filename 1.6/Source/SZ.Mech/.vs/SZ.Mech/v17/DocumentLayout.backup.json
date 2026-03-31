@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\the heaven forged celestiall 2\\1.6\\source\\sz.mech\\verb\\sz_projectile_explosive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|solutionrelative:verb\\sz_projectile_explosive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\the heaven forged celestiall 2\\1.6\\source\\sz.mech\\szdefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|solutionrelative:szdefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\58303\\Desktop\\Assembly\\Verse\\HediffDef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\the heaven forged celestiall 2\\1.6\\source\\sz.mech\\harmony\\pawn_agetracker_agetick_patch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0066E665-2A34-4C18-BEAB-7C6315F79A49}|SZ.Mech.csproj|solutionrelative:harmony\\pawn_agetracker_agetick_patch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SZ_Projectile_Explosive.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\Verb\\SZ_Projectile_Explosive.cs",
+              "RelativeDocumentMoniker": "Verb\\SZ_Projectile_Explosive.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\Verb\\SZ_Projectile_Explosive.cs*",
+              "RelativeToolTip": "Verb\\SZ_Projectile_Explosive.cs*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAgwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:43:38.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SZDefOf.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\SZDefOf.cs",
+              "RelativeDocumentMoniker": "SZDefOf.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\SZDefOf.cs*",
+              "RelativeToolTip": "SZDefOf.cs*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAYwGYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:25:54.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HediffDef.cs",
+              "DocumentMoniker": "C:\\Users\\58303\\Desktop\\Assembly\\Verse\\HediffDef.cs",
+              "ToolTip": "C:\\Users\\58303\\Desktop\\Assembly\\Verse\\HediffDef.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAArwC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:22:21.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pawn_AgeTracker_AgeTick_Patch.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\Harmony\\Pawn_AgeTracker_AgeTick_Patch.cs",
+              "RelativeDocumentMoniker": "Harmony\\Pawn_AgeTracker_AgeTick_Patch.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\The Heaven Forged Celestiall 2\\1.6\\Source\\SZ.Mech\\Harmony\\Pawn_AgeTracker_AgeTick_Patch.cs*",
+              "RelativeToolTip": "Harmony\\Pawn_AgeTracker_AgeTick_Patch.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:11:55.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

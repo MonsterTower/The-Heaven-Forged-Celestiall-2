@@ -1,0 +1,22 @@
+<Defs>
+  <WorkGiverDef>
+    <defName>DoBillsProduceDanyao</defName>
+    <!--制作成瘾品-->
+    <label>炼丹</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <workTags>
+      <li>Intellectual</li>
+    </workTags>
+    <priorityInType>95</priorityInType>
+    <fixedBillGiverDefs>
+      <li>SZ_DanFurnace</li>
+    </fixedBillGiverDefs>
+    <verb>produce drugs</verb>
+    <gerund>producing drugs at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+</Defs>

@@ -1,0 +1,1386 @@
+<Defs>
+
+  <ThingDef Name="MakeableDanyaoBase" ParentName="MakeableDrugPillBase" Abstract="True">
+	<rotatable>false</rotatable>
+	<statBases>
+      <WorkToMake>9000</WorkToMake>
+      <MarketValue>1800</MarketValue>
+      <Mass>0.005</Mass>
+	</statBases>
+	<techLevel>Archotech</techLevel>
+	<recipeMaker>
+      <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+      <recipeUsers>
+		<li>SZ_DanFurnace</li>
+      </recipeUsers>
+	</recipeMaker>
+	<tradeTags Inherit="false">
+	</tradeTags>
+	<tradeability>None</tradeability>
+  </ThingDef>
+
+  <ThingDef Name="MakeableDanyaoBaseHight" ParentName="MakeableDanyaoBase" Abstract="True">
+    <statBases>
+	  <MarketValue>2800</MarketValue>
+	</statBases>
+	<recipeMaker Inherit="false">
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Intellectual</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_CookMeal</soundWorking>
+	    <researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+	    <recipeUsers>
+		    <li>SZ_DanFurnace</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+  
+  <ThingDef Name="MakeableInediaBase" ParentName="DrugBase" Abstract="True">
+    <ingestible>
+      <foodType>Processed</foodType>
+      <baseIngestTicks>100</baseIngestTicks>
+      <chairSearchRadius>0</chairSearchRadius>
+      <ingestSound>Ingest_Pill</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <ingestCommandString>Take {0}</ingestCommandString>
+      <ingestReportString>Taking {0}.</ingestReportString>
+    </ingestible>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MarketValue>350</MarketValue>
+      <Mass>0.005</Mass>
+    </statBases>
+    <techLevel>Archotech</techLevel>
+	<tradeTags Inherit="false">
+  </tradeTags>
+  <tradeability>None</tradeability>
+  </ThingDef>
+  
+  <!-- 丹引 -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>DanBase</defName>
+    <label>cinnabar</label>
+    <description>Through the celestiall mechanical group alchemy furnace after cracking made, is the production of special pills of the divine state of the necessary materials, without the dan guide, even stronger alchemist is impossible to produce pills, as the saying goes "the clever woman is difficult to cook without rice".</description>
+    <graphicData>
+      <texPath>Things/Item/dan</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.90</drawSize>
+    </graphicData>
+    <stackLimit>150</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>6</MarketValue>
+      <Mass>0.02</Mass>
+      <Flammability>0.7</Flammability>
+      <DeteriorationRate>1.0</DeteriorationRate>
+    </statBases>
+    <costList>
+      <ShenZhuHeJi>10</ShenZhuHeJi>
+	  <MedicineUltratech>1</MedicineUltratech>
+    </costList>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <recipeMaker>
+      <researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+      <recipeUsers>
+        <li>SZ_DanFurnace</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!--人肉丹-->
+  <ThingDef ParentName="MakeableDanyaoBase">
+    <defName>HumanFleshDan</defName>
+    <label>Human flesh Dan</label>
+    <description>An elixir made from human flesh, the colonist no longer has any requirement for eating after taking it. \n But accordingly, the Human Flesh Elixir has extremely strong side effects, and colonists will be punished by extremely strong moods within seven days of consuming the elixir.\n\n&lt;color=#b0e0e6&gt;Within 7 days: Hunger level -100%, mood -45. Meet the demand for phagocytosis Dan.&lt;/color&gt;</description>
+    <descriptionHyperlinks>
+      <HediffDef>HediffScourge</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/肉丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MarketValue>350</MarketValue>
+      <Mass>0.005</Mass>
+    </statBases>
+    <techLevel>Archotech</techLevel>
+    <ingestible>
+      <joyKind>Chemical</joyKind><!--快乐方式-->
+      <joy>0.40</joy><!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>HediffScourge</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <recipeMaker>
+      <!--<researchPrerequisite>WakeUpProduction</researchPrerequisite>-->
+      <recipeUsers>
+        <!--<li>DrugLab</li>-->
+        <li>SZ_DanFurnace</li>
+      </recipeUsers>
+    </recipeMaker>
+    <costList>
+      <Meat_Human>100</Meat_Human>
+      <DanBase>1</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Cannibalism</chemical>
+        <addictiveness>0.001</addictiveness><!--成瘾概率-->
+        <!--<existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>-->
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>2100</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>HediffScourge</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>God's wrath</label>
+    <description>"Everything has its retribution. It's not unrewarded, it's yet to come."</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.14</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <hungerRateFactorOffset>-1</hungerRateFactorOffset>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThoughtDef><!--想法定义-->
+    <defName>Scourge</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>HediffScourge</hediff><!--导致想法的hediff-->
+    <validWhileDespawned>true</validWhileDespawned>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>God's wrath</label>
+        <description>"Everything has its retribution. It's not unrewarded, it's yet to come."</description>
+        <baseMoodEffect>-45</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  
+  <!--风行丹-->
+  <ThingDef ParentName="MakeableDanyaoBase">
+    <defName>FastQuicklyDan</defName>
+    <label>Streaking Dan</label>
+    <description>By shrinking the bones and lightening the muscles, the colonist winds up like a swift wind after consuming the elixir, and his or her efficiency of movement is on par with that of the cargo machines of the Shining World (it can be used a total of 10 times). However this can also cause them to take more severe damage than normal.\n\n&lt;color=#b0e0e6&gt;Mobility + 10%, incoming damage factor + 5%. Take ten full doses.&lt;/color&gt;</description>
+    <descriptionHyperlinks>
+      <HediffDef>FastQuickly</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/风行丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MarketValue>350</MarketValue>
+      <Mass>0.005</Mass>
+    </statBases>
+    <techLevel>Archotech</techLevel>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>FastQuickly</hediffDef>
+          <severity>0.1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <recipeMaker>
+      <recipeUsers>
+        <li>SZ_DanFurnace</li>
+      </recipeUsers>
+    </recipeMaker>
+    <costList>
+      <DanBase>3</DanBase>
+      <PsychoidLeaves>100</PsychoidLeaves>
+      <Chocolate>100</Chocolate>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>FastQuickly</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Streaking Dan</label>
+    <description>The colonists' mobility was enhanced by taking the elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>lv1</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.05</IncomingDamageFactor><!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.10</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.2</minSeverity>
+        <label>lv2</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.1</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.20</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.3</minSeverity>
+        <label>lv3</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.15</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.30</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.4</minSeverity>
+        <label>lv4</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.20</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.40</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>lv5</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.25</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.50</offset>
+          </li>
+        </capMods>
+      </li>
+	  <li>
+        <minSeverity>0.6</minSeverity>
+        <label>lv6</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.30</IncomingDamageFactor><!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.60</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.7</minSeverity>
+        <label>lv7</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.35</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.70</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.8</minSeverity>
+        <label>lv8</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.40</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.80</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.9</minSeverity>
+        <label>lv9</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.45</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.90</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>1</minSeverity>
+        <label>lv10</label>
+        <statOffsets>
+          <IncomingDamageFactor>0.50</IncomingDamageFactor>
+          <!--承伤系数-->
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>1.00</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  
+  <!--辟谷丹-->
+  <ThingDef ParentName="MakeableInediaBase">
+    <defName>InediaDan</defName>
+    <label>Inedia Dan</label>
+    <description>It needs to be made from organic food and is rich in tons of organic nutrients. After consuming this elixir, the colonist's need to eat is reduced, and only a small amount of food is needed to maintain physiological needs, with no desire to drift away (can be used a total of 10 times).\n\n&lt;color=#b0e0e6&gt;Hunger rate - 10%, waste production x0%. Take ten full doses.&lt;/color&gt;</description>
+    <descriptionHyperlinks>
+      <HediffDef>Inedia</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/辟谷丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MarketValue>350</MarketValue>
+      <Mass>0.005</Mass>
+    </statBases>
+    <techLevel>Archotech</techLevel>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>Inedia</hediffDef>
+          <severity>0.1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>Inedia</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Inedia</label>
+    <description>Colonists have a reduced need to eat after taking the elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>lv1</label>
+        <hungerRateFactorOffset>-0.50</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.5</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.2</minSeverity>
+        <label>lv2</label>
+        <hungerRateFactorOffset>-0.55</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.45</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.3</minSeverity>
+        <label>lv3</label>
+        <hungerRateFactorOffset>-0.60</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.4</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.4</minSeverity>
+        <label>lv4</label>
+        <hungerRateFactorOffset>-0.65</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.35</FilthRate>
+        </statFactors>
+      </li>
+	  <li>
+        <minSeverity>0.5</minSeverity>
+        <label>lv5</label>
+        <hungerRateFactorOffset>-0.70</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.3</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.6</minSeverity>
+        <label>lv6</label>
+        <hungerRateFactorOffset>-0.75</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.25</FilthRate>
+        </statFactors>
+      </li>
+	  <li>
+        <minSeverity>0.7</minSeverity>
+        <label>lv7</label>
+        <hungerRateFactorOffset>-0.80</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.2</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.8</minSeverity>
+        <label>lv8</label>
+        <hungerRateFactorOffset>-0.85</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.15</FilthRate>
+        </statFactors>
+      </li>
+	  <li>
+        <minSeverity>0.9</minSeverity>
+        <label>lv9</label>
+        <hungerRateFactorOffset>-0.90</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0.1</FilthRate>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>1.0</minSeverity>
+        <label>lv10</label>
+        <hungerRateFactorOffset>-1</hungerRateFactorOffset>
+        <statFactors>
+          <FilthRate>0</FilthRate>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="MakeableDanyaoBase">
+    <defName>BonesettingDan</defName>
+    <label>bone-setting Dan</label>
+    <description>The "Bone Strengthening Elixir", as the name suggests, is a potion that strengthens the bones and strengthens the muscles, and after using it, the colonists can increase their wound-bearing capacity and carrying capacity (it can be used a total of 10 times). However, if it is used repeatedly for a short period of time, the colonist will feel severe pain.\n\n&lt;color=#b0e0e6&gt;Incoming damage factor -5%, carrying capacity +10, blunt armor + 10%. Take ten full doses. Within 3 days: Pain + 60%.&lt;/color&gt;</description>
+    <descriptionHyperlinks>
+      <HediffDef>Bonesetting</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/正骨丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>Bonesetting</hediffDef>
+          <severity>0.1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>BrokenBone</hediffDef>
+          <severity>1</severity>
+          <!--<toleranceChemical>Psychite</toleranceChemical>-->
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <MedicineUltratech>5</MedicineUltratech>
+      <DanBase>1</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>Bonesetting</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>bone-setting</label>
+    <description>The colonist's carrying capacity and ability to sustain injuries is enhanced by taking the elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>lv1</label>
+        <statFactors>
+          <IncomingDamageFactor>0.95</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <CarryingCapacity>10</CarryingCapacity>
+          <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.2</minSeverity>
+        <label>lv2</label>
+        <statFactors>
+          <IncomingDamageFactor>0.9</IncomingDamageFactor><!--承伤系数-->
+		</statFactors>
+        <statOffsets>
+            <CarryingCapacity>20</CarryingCapacity>
+            <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.3</minSeverity>
+        <label>lv3</label>
+        <statFactors>
+          <IncomingDamageFactor>0.85</IncomingDamageFactor><!--承伤系数-->
+        </statFactors>
+        <statOffsets>
+            <CarryingCapacity>30</CarryingCapacity>
+            <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.4</minSeverity>
+        <label>lv4</label>
+      <statFactors>
+        <IncomingDamageFactor>0.8</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>40</CarryingCapacity>
+            <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.5</minSeverity>
+        <label>lv5</label>
+      <statFactors>
+        <IncomingDamageFactor>0.75</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>50</CarryingCapacity>
+            <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.6</minSeverity>
+        <label>lv6</label>
+      <statFactors>
+        <IncomingDamageFactor>0.7</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>60</CarryingCapacity>
+            <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.7</minSeverity>
+        <label>lv7</label>
+      <statFactors>
+        <IncomingDamageFactor>0.65</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>70</CarryingCapacity>
+            <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.8</minSeverity>
+        <label>lv8</label>
+      <statFactors>
+        <IncomingDamageFactor>0.6</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>80</CarryingCapacity>
+            <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+            <!--承伤系数-->
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>0.9</minSeverity>
+        <label>lv9</label>
+        <statFactors>
+        <IncomingDamageFactor>0.55</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>90</CarryingCapacity>
+            <ArmorRating_Blunt>0.9</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+	  <li>
+        <minSeverity>1</minSeverity>
+        <label>lv10</label>
+      <statFactors>
+        <IncomingDamageFactor>0.5</IncomingDamageFactor>
+        <!--承伤系数-->
+      </statFactors>
+        <statOffsets>
+            <CarryingCapacity>100</CarryingCapacity>
+            <ArmorRating_Blunt>1</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>BrokenBone</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>restoration of broken bones</label>
+    <description>The colonists were affected by the side effects of Orthodontic Pills because they were repeatedly consumed within a short period of time, and the pain was intense.</description>
+    <defaultLabelColor>(220,220,220)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>10</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.33</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+    </comps>
+    <stages>
+      <li>
+        <painOffset>0.6</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>1</minSeverity>
+        <painOffset>1.2</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>2</minSeverity>
+        <painOffset>1.8</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>3</minSeverity>
+        <painOffset>2.4</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>4</minSeverity>
+        <painOffset>3</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>5</minSeverity>
+        <painOffset>3.6</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>6</minSeverity>
+        <painOffset>4.2</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>7</minSeverity>
+        <painOffset>4.8</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>8</minSeverity>
+        <painOffset>5.4</painOffset>
+      </li>
+	  <li>
+	    <minSeverity>9</minSeverity>
+        <painOffset>6</painOffset>
+      </li>
+    </stages>
+  </HediffDef>
+  
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>FoundationDan</defName>
+    <label>Foundation Dan</label>
+    <description>This elixir is a product of the fusion of genetic engineering and celestiall alchemy technology. The various organic metabolic abilities and human functions of the colonists will increase dramatically after consuming this elixir, just like a new type of genetic warrior, but this elixir, since it will drastically modify the metabolic system of the human body, some of the abilities of the colonists will be weakened for a period of time due to the adaptation to the changes in the body.\n\n&lt;color=#b0e0e6&gt;Beauty +3, Sharp armor + 75%, Natural healing factor + 200%, immunity factor + 25%, pain shock threshold + 200%. Within 7 days: Waste production + 500%.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/筑基丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<descriptionHyperlinks>
+      <HediffDef>SZ_Foundation</HediffDef>
+    </descriptionHyperlinks>
+	<recipeMaker>
+	  <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+    </recipeMaker>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>SZ_Foundation</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>SZ_Washing</hediffDef>
+          <severity>1</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <MedicineHerbal>150</MedicineHerbal>
+      <DanBase>10</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>SZ_Foundation</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Foundation</label>
+    <description>The colonists' organic metabolism and biological skills have been substantially enhanced.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <statOffsets>
+          <PawnBeauty>3</PawnBeauty>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <InjuryHealingFactor>2</InjuryHealingFactor>
+          <ImmunityGainSpeed>0.25</ImmunityGainSpeed>
+          <PainShockThreshold>2</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>SZ_Washing</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>washing the marrow</label>
+    <description>Since the metabolism of the colonists has been drastically modified, it will take a while for those who consume it to get used to the side effects and physical changes brought about by this elixir.</description>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.14</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <FilthRate>5</FilthRate>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>RedFireDan</defName>
+    <label>red-fire Dan</label>
+    <description>In Shenzhou merchants claimed it was the creation of the Fire God. \n colonists will become invulnerable to fire and water after consuming this elixir, and their ability to adapt to the environment will increase dramatically. But likewise will develop an obsessive emotion towards flames.\n\n&lt;color=#b0e0e6&gt;Flammability - 100%, thermal armor + 200%, cold resistance +5℃, heat resistance +10℃. Give pyromaniac characteristics.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/赤火丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<descriptionHyperlinks>
+      <HediffDef>RedFire</HediffDef>
+    </descriptionHyperlinks>
+	<recipeMaker>
+	  <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+    </recipeMaker>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>RedFire</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Chemfuel>500</Chemfuel>
+      <DanBase>10</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>RedFire</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>red-fire</label>
+    <description>The colonists consumed the elixir and adapted dramatically to their environment, but developed arson.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+      <li Class="HitAct.HediffCompProperties_Fire"/>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <Flammability>-1</Flammability>
+          <ArmorRating_Heat>2</ArmorRating_Heat>
+          <Insulation_Cold>5</Insulation_Cold>
+          <Insulation_Heat>10</Insulation_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>ForgetEmotionsDan</defName>
+    <label>Oblivion Dan</label>
+    <description>After consuming this elixir, the colonizer will abandon the seven passions and six desires of mortals and be free of distractions, while maintaining a transcendental state of mind forever.\n\n&lt;color=#b0e0e6&gt;Clear the psychic sensitivity, lock the mood.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/太上忘情丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<recipeMaker>
+	  <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+    </recipeMaker>
+	<descriptionHyperlinks>
+      <HediffDef>ForgetEmotions</HediffDef>
+    </descriptionHyperlinks>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>ForgetEmotions</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Ambrosia>500</Ambrosia>
+      <DanBase>10</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>ForgetEmotions</defName>
+    <hediffClass>HediffWithComps</hediffClass><!--这里写个心情控制的Comp-->
+    <label>Oblivion</label>
+    <description>The colonists leave the seven passions and desires of mortals behind after consuming this elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<!-- <disablesNeeds>
+      <li>Joy</li>
+    </disablesNeeds> -->
+    <stages>
+      <li>
+        <minSeverity>1</minSeverity>
+        <statOffsets>
+          <PsychicSensitivity>-100</PsychicSensitivity>
+          <MentalBreakThreshold>-100</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="SZ.Mech.HediffCompProperties_FreezeJoy"></li>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+  </HediffDef>
+  <ThoughtDef>
+    <!--想法定义-->
+    <defName>ForgetEmotions</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>ForgetEmotions</hediff>
+    <!--导致想法的hediff-->
+    <validWhileDespawned>true</validWhileDespawned>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <stages>
+      <li>
+        <label>supreme oblivion</label>
+        <description>Too much oblivion, no joy, no sorrow.</description>
+        <baseMoodEffect>2000</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>ScientificResearchDan</defName>
+    <label>brilliant calculations Dan</label>
+    <description>This elixir is capable of manually connecting the synapses in the colonists' brains to achieve a dramatic increase in memory and arithmetic skills in a short period of time. However, in order to protect the nervous system from damage, this enhancement can only be done once every seven days.\n\n&lt;color=#b0e0e6&gt;Once every 7 days, the research speed is increased by 25 times in the first day, and the research cannot be conducted for the next 6 days.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/谋天算地丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<descriptionHyperlinks>
+      <HediffDef>ScientificResearch</HediffDef>
+    </descriptionHyperlinks>
+	<recipeMaker>
+	  <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+    </recipeMaker>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>ScientificResearch</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <TechprofSubpersonaCore>1</TechprofSubpersonaCore>
+      <DanBase>10</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>ScientificResearch</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>brilliant calculations</label>
+    <description>The colonists were subjected to the effects of the elixir, and their research capabilities and intelligence increased dramatically.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <label>whatever</label>
+        <statFactors>
+          <ResearchSpeedFactor>0</ResearchSpeedFactor>
+        </statFactors>
+      </li>
+      <li>
+        <minSeverity>0.85</minSeverity>
+        <label>calculate</label>
+        <statFactors>
+          <ResearchSpeedFactor>25</ResearchSpeedFactor>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.14</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+      <li Class="SZ.Mech.HediffCompProperties_Loop">
+        <LoopSeverity>0.01</LoopSeverity>
+      </li>
+    </comps>
+  </HediffDef>
+
+
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>CannibalismDan</defName>
+    <label>phagocytosis Dan</label>
+    <description>This product, which is said to come from the "Rakshasa Hell", is widely sought after by bloodthirsty killers in the fringe worlds. After consuming this elixir, the colonizer will become a bloodthirsty maniac, with greatly increased combat ability and permanent mental stimulation, but at the same time, he will develop an intense craving for human flesh. \n\nAfter ingesting the phagocytosis Dan, the user would lose the effects of all other elixirs, and even if a larger dose was swallowed again, it would not help.\n\nSomehow, this is also a kind of pain and suffering for the user that cannot be gotten rid of, and there is no turning back after having set foot on the evil path.\n\n&lt;color=#e3170d&gt;Greatly improves almost all combat abilities. Gives blood lust, psychopathic traits, addiction to human flesh Dan. Cannot be used with any other elixir.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/噬人丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	  <descriptionHyperlinks>
+      <HediffDef>Cannibalism_High</HediffDef>
+    </descriptionHyperlinks>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>Cannibalism_High</hediffDef>
+          <severity>1</severity>
+          <doToGeneratedPawnIfAddicted>true</doToGeneratedPawnIfAddicted>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <recipeMaker>
+	    <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+    </recipeMaker>
+    <costList>
+      <Luciferium>35</Luciferium>
+      <DanBase>15</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug"><!--成瘾设置-->
+        <chemical>Cannibalism</chemical><!--噬人-->
+        <addictiveness>1</addictiveness>
+        <needLevelOffset>0.1</needLevelOffset>
+        <listOrder>2100</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>Cannibalism_High</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>phagocytosis</label>
+    <description>Colonists remain in a hyperactive state of berserk chatter after consuming this elixir.</description>
+    <defaultLabelColor>(205,85,85)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+      <li Class="HitAct.HediffCompProperties_ShiRen"/>
+	  <li Class="HitAct.HediffCompProperties_BadDan"/>
+    </comps>
+    <stages>
+      <li>
+        <restFallFactor>0</restFallFactor>
+        <painFactor>0</painFactor>
+        <statFactors>
+          <MeleeDamageFactor>2</MeleeDamageFactor>
+          <RangedCooldownFactor>0.5</RangedCooldownFactor>
+          <AimingDelayFactor>0.5</AimingDelayFactor>
+          <IncomingDamageFactor>0.75</IncomingDamageFactor>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+        <statOffsets>
+          <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>1</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>1</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <!-- Cannibalism addiction 噬人添加-->
+  <ChemicalDef>
+    <defName>Cannibalism</defName>
+    <label>Human flesh Dan</label>
+    <addictionHediff>CannibalismAddiction</addictionHediff>
+    <canBinge>false</canBinge><!--暴饮暴食-->
+    <generateAddictionGenes>false</generateAddictionGenes><!--成瘾基因-->
+  </ChemicalDef>
+  <NeedDef ParentName="DrugAddictionNeedBase">
+    <defName>Chemical_Cannibalism</defName>
+    <needClass>Need_Chemical</needClass>
+    <label>Human flesh Dan</label>
+    <description>The colonists developed a strong craving for human flesh after consuming the corresponding elixir, much like ogres.</description>
+    <listPriority>45</listPriority>
+    <fallPerDay>0.05</fallPerDay>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+  </NeedDef>
+  <HediffDef ParentName="AddictionBase">
+    <defName>CannibalismAddiction</defName>
+    <label>Human flesh Dan Dan Addiction</label>
+    <description>The colonists developed a strong craving for human flesh after consuming the corresponding elixir, much like ogres.</description>
+    <hediffClass>Hediff_Addiction</hediffClass>
+    <chemicalNeed>Chemical_Cannibalism</chemicalNeed>
+    <everCurableByItem>false</everCurableByItem>
+	<defaultLabelColor>(205,85,85)</defaultLabelColor>
+    <stages>
+      <li>
+      </li>
+      <li>
+        <label>unmet</label>
+        <painOffset>0.4</painOffset>
+        <lifeThreatening>true</lifeThreatening>
+        <deathMtbDays>10</deathMtbDays><!--死亡日期-->
+        <mtbDeathDestroysBrain>true</mtbDeathDestroysBrain>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.8</setMax>
+          </li>
+        </capMods>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>0.4</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>GenuineElixirDan</defName>
+    <label>immortality Dan</label>
+    <description>Colonists who consume this elixir will become immortal, and at the same time, they will also develop a special resistance to toxicity.\n\n&lt;color=#b0e0e6&gt;Immune to all toxins, immortal.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/真仙丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<descriptionHyperlinks>
+      <HediffDef>GenuineElixir</HediffDef>
+    </descriptionHyperlinks>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>GenuineElixir</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <MechSerumResurrector>1</MechSerumResurrector>
+      <DanBase>50</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>GenuineElixir</defName>
+    <hediffClass>HediffForever</hediffClass>
+    <label>immortality</label>
+    <description>Colonists became immortal after consuming this elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+	<comps>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+	</comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+          <ToxicResistance>1</ToxicResistance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="MakeableDanyaoBaseHight">
+    <defName>Qingdan</defName>
+    <label>Qing Dan</label>
+    <description>Colonists will be permanently regenerated after consuming this elixir, and fingers, palms, and other human parts will miraculously grow back after being lost. In addition, the growth rate of their spiritual power will also be enhanced.\n\n&lt;color=#b0e0e6&gt;Automatically restore psychic powers, automatically repair wounds.&lt;/color&gt;</description>
+    <graphicData>
+      <texPath>Things/Item/九转离玉清丹_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<descriptionHyperlinks>
+      <HediffDef>Qing</HediffDef>
+    </descriptionHyperlinks>
+    <ingestible>
+      <joyKind>Chemical</joyKind>
+      <!--快乐方式-->
+      <joy>0.40</joy>
+      <!--快乐度-->
+      <drugCategory>Hard</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <!--摄入获得的hediff-->
+          <hediffDef>Qing</hediffDef>
+          <severity>1</severity>
+          <toleranceChemical>Psychite</toleranceChemical>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <MechSerumHealer>2</MechSerumHealer>
+      <DanBase>50</DanBase>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <!--精神的-->
+        <addictiveness>0</addictiveness>
+        <!--成瘾概率-->
+        <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>210</listOrder>
+        <largeOverdoseChance>0.005</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+  <HediffDef>
+    <defName>Qing</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>Qing</label>
+    <description>Colonists' regenerative abilities and mental powers are enhanced after consuming the elixir.</description>
+    <defaultLabelColor>(152,245,255)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="SZ.Mech.HediffCompProperties_Qing">
+        <tickMultiflier>120</tickMultiflier>
+        <healPoint>1</healPoint>
+      </li>
+      <li Class="SZ.Mech.HediffCompProperties_PsychicRegeneration">
+        <psychicRegeneration>0.0250</psychicRegeneration>
+      </li>
+	  <li Class="HitAct.HediffCompProperties_GoodDan" />
+    </comps>
+  </HediffDef>
+</Defs>

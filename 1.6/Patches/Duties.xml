@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+  <!-- 死劫 -->
+  <Operation Class="PatchOperationInsert">
+    <xpath>/Defs/DutyDef[defName = "AssaultColony" or defName = "Defend" or defName="Escort" or defName="HuntEnemiesIndividual" or defName="PrisonerEscape" or defName="AssaultThing"]/thinkNode[@Class="ThinkNode_Priority"]/subNodes/li[@Class="JobGiver_TakeCombatEnhancingDrug"]</xpath>
+    <value>
+      <li Class="HitAct.JobGiver_DragonDie">
+      </li>
+    </value>
+  </Operation>
+  
+  <!-- 甩枪兵 -->
+  <Operation Class="PatchOperationInsert">
+    <xpath>/Defs/DutyDef[defName = "AssaultColony" or defName = "Defend" or defName="Escort" or defName="HuntEnemiesIndividual" or defName="PrisonerEscape" or defName="AssaultThing"]/thinkNode[@Class="ThinkNode_Priority"]/subNodes/li[@Class="JobGiver_AIFightEnemies"]</xpath>
+    <value>
+      <li Class="SZ.Mech.JobGiver_KeepDistance" />
+    </value>
+  </Operation>
+  
+  <!-- 龟缩 -->
+  <Operation Class="PatchOperationInsert">
+    <xpath>/Defs/ThinkTreeDef[defName = "Mechanoid"]/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalMentalState"]</xpath>
+    <value>
+      <li Class="SZ.Mech.ThinkNode_ConditionalHasHediff">
+	    <subNodes>
+		  <li Class="SZ.Mech.JobGiver_Wait" />
+	    </subNodes>
+      </li>
+    </value>
+  </Operation>
+</Patch>

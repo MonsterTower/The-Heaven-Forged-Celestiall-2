@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <BossIncidentWorker_Taihao.label>“太昊”就位</BossIncidentWorker_Taihao.label>
+    <BossIncidentWorker_Taihao.letterLabel>“太昊”就位</BossIncidentWorker_Taihao.letterLabel>
+    <BossIncidentWorker_Taihao.letterText>殖民者们听到了从遥远的深空中传来的龙吟——这预示着神铸天兵的终极兵器已经到来了。\n\n所有的天兵机械族都将响应巨龙的号召前来围剿你的殖民地，每个殖民者都必须做好与家园共存亡的决心——就像曾经无数被神铸天兵毁灭的勇敢的战士们那样。</BossIncidentWorker_Taihao.letterText>
+
+    <BossIncidentWorker_SZ.label>神铸破军就位</BossIncidentWorker_SZ.label>
+    <BossIncidentWorker_SZ.letterLabel>神铸破军就位</BossIncidentWorker_SZ.letterLabel>
+    <BossIncidentWorker_SZ.letterText>神铸破军与他的随从部队已经降落到了殖民地附近。一台发信器将持续为他征集部队，为了阻止形势升级，应当速战速决。</BossIncidentWorker_SZ.letterText>
+
+    <SubIncidentWorker_SZ.label>天兵机械族雕像支援</SubIncidentWorker_SZ.label>
+    <SubIncidentWorker_SZ.letterLabel>天兵机械族雕像支援</SubIncidentWorker_SZ.letterLabel>
+    <SubIncidentWorker_SZ.letterText>更多的天兵雕像降落到了殖民地。如果放任自流，这些威胁恐怕会很快膨胀到一个难以收拾的水平。</SubIncidentWorker_SZ.letterText>
+
+    <IncidentWorker_SZ.label>天兵机械族雕像降落</IncidentWorker_SZ.label>
+    <IncidentWorker_SZ.letterLabel>天兵机械族雕像降落</IncidentWorker_SZ.letterLabel>
+    <IncidentWorker_SZ.letterText>随着一声声巨响，若干天兵雕像已经降落到了殖民地附近，无论如何，我们都不能对这群“不速之客”坐视不管。</IncidentWorker_SZ.letterText>
+	
+	<SZ_ShipChunkDrop.label>天兵飞船残骸掉落</SZ_ShipChunkDrop.label>
+    <SZ_ShipChunkDrop.letterLabel>天兵飞船残骸掉落</SZ_ShipChunkDrop.letterLabel>
+    <SZ_ShipChunkDrop.letterText>天兵机械族的飞船残骸掉落到了殖民地附近，这是一次可以帮助殖民地进一步发掘天兵机械族秘密的机会。</SZ_ShipChunkDrop.letterText>
+
+
+</LanguageData>

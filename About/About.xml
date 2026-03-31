@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>The Heaven Forged Celestial 2</name>
+  <author>Frolg,FengXinZi</author>
+  <packageId>Create.HeavenForgedCelestial</packageId>
+  <description>
+    ...
+  </description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+      <downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>Royalty</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+  </modDependencies>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+
+  <!-- 
+  版权声明：本版本模组所有代码（xml、dll）与贴图是著作权人独立完成的原创作品，未曾以其它任何形式在国内外公开发表过。 任何未经著作权人书面许可发布、修改、散播、窃取代码或贴图及以任何形式使用该mod之行为均系侵犯我著作权人之合法权利，我著作权人保留追究其法律责任的权利。
+  著作权人：Frolg, FengXinZi（无辜的刌民）,Issac Zhuang, 快乐柠檬茶
+  作品名：The Heaven Forged Celestial 2
+  2023年12月26日
+  -->
+</ModMetaData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName ="Corpse_SZ_DragonA"]/statBases/MaxHitPoints</xpath>
+    <value>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </value>
+  </Operation>
+  
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName ="Corpse_SZ_DragonAB"]/statBases/MaxHitPoints</xpath>
+    <value>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </value>
+  </Operation> -->
+</Patch>

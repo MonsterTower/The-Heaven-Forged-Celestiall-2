@@ -1,0 +1,24 @@
+<Defs>
+<ThingDef ParentName="MoteBase">
+  <defName>SZ_Mote_HellsphereCannon_Target</defName><!--效果方面如何实现未知，先跳过-->
+  <thingClass>MoteAttached</thingClass>
+  <altitudeLayer>MoteOverhead</altitudeLayer>
+  <mote>
+    <fadeInTime>0.5</fadeInTime>
+    <fadeOutTime>0.3</fadeOutTime>
+    <solidTime>999999</solidTime>
+    <needsMaintenance>True</needsMaintenance>
+  </mote>
+  <graphicData>
+    <texPath>Things/Mote/BeamGlow</texPath><!--稍微挑了个没多少特效聚集的，他取暗部透明-->
+    <!--<texPath>Things/Mote/MoteHellfireCannon_Target_Scan</texPath>-->
+    <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+    <shaderType>MoteHellfireCannon_Target</shaderType>
+    <shaderParameters>
+      <_ScanTex>/Things/Mote/MoteHellfireCannon_Target_Scan</_ScanTex>
+      <_ScanMask>/Things/Mote/MoteHellfireCannon_Target_Scan_Mask</_ScanMask>
+    </shaderParameters>
+    <drawSize>(8, 8)</drawSize>
+  </graphicData>
+</ThingDef>
+</Defs>

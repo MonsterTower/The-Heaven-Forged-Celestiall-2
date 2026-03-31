@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <AbilityDef>
+    <defName>SZJump</defName>
+    <label>Leap smash</label>
+    <description>Utilizes powerful leg mechanics to leap a distance and deal damage upon landing.</description>
+    <iconPath>UI/Abilities/SZ_JumpUI</iconPath>
+    <aiCanUse>false</aiCanUse>
+    <cooldownTicksRange>600</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>HitAct.Verb_CastAbilityJump_SZ</verbClass>
+      <label>jump</label>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>0.5</warmupTime>
+      <range>30</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <warmupEffecter>JumpWarmupEffect</warmupEffecter>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class= "HitAct.CompProperties_AutoJump">
+      </li>
+    </comps>
+  </AbilityDef>
+  
+  <!-- 龟缩 -->
+  <AbilityDef>
+    <defName>SZ_HuddleUp</defName>
+    <label>Huddle up</label>
+    <description>...</description>
+    <iconPath>UI/Abilities/SZ_BlackTortoiseDefend</iconPath>
+    <cooldownTicksRange>0</cooldownTicksRange>
+	<aiCanUse>true</aiCanUse>
+    <hostile>false</hostile>
+	<stunTargetWhileCasting>True</stunTargetWhileCasting>
+    <targetRequired>true</targetRequired>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <showCastingProgressBar>true</showCastingProgressBar>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupEffecter>ConstructMetal</warmupEffecter>
+      <warmupTime>3</warmupTime>
+      <requireLineOfSight>false</requireLineOfSight>
+      <range>-1</range>   
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+		<canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetAnimals>false</canTargetAnimals>
+        <canTargetHumans>false</canTargetHumans>
+        <canTargetMechs>false</canTargetMechs>
+      </targetParams>
+	  <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+    </verbProperties>
+    <comps>
+      <li><compClass>SZ.Mech.CompAbilityEffect_HuddleUp</compClass></li>
+    </comps>
+  </AbilityDef>
+  
+  <!-- 龙飞行 -->
+  <AbilityDef>
+    <defName>DragonFly</defName>
+    <label>short jump</label>
+    <description>Your side's Taihao quickly rushes into the air and loads up its ammunition, then rushes to a designated spot in the colony in a lightning fast manner and fires its missiles, dealing high ranged damage.</description>
+    <iconPath>UI/Abilities/Fly</iconPath>
+    <cooldownTicksRange>6000</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <!--<ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>-->
+    <targetRequired>false</targetRequired><!--所需目标-->
+    <verbProperties>
+      <verbClass>SZ.Mech.Verb_CastAbilityDragonFly</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>50</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <modExtensions>
+      <li  Class="SZ.Mech.DragonFlyExtension">
+        <activeDropPodFly>SZ_DragonFlyA</activeDropPodFly>
+          <dropPodIncomingFly>DropPodIncomingDragonFlyA</dropPodIncomingFly>
+            <dropPodLeavingFly>DropPodLeavingDragonFlyA</dropPodLeavingFly>
+      </li>
+    </modExtensions>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>DragonFlyMap</defName>
+    <label>long jump</label>
+    <description>Taihao stretches his body, flies out of the colony and deploys in the air, then land in the designated position.</description>
+    <iconPath>UI/Abilities/Fly</iconPath>
+    <cooldownTicksRange>30000</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <targetRequired>false</targetRequired><!--所需目标-->
+    <verbProperties>
+      <verbClass>SZ.Mech.Verb_CastAbilityDragonFlyMap</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>2000</range>
+      <targetParams>
+      <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <modExtensions>
+      <li  Class="SZ.Mech.DragonFlyExtension">
+        <activeDropPodFly>SZ_DragonFlyA</activeDropPodFly>
+          <dropPodIncomingFly>DropPodIncomingDragonFlyA</dropPodIncomingFly>
+            <dropPodLeavingFly>DropPodLeavingDragonFlyA</dropPodLeavingFly>
+      </li>
+    </modExtensions>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>DragonFly2</defName>
+    <label>short jump</label>
+    <description>Your side's Taihao quickly rushes into the air and loads up its ammunition, then land in the designated position.</description>
+    <iconPath>UI/Abilities/Fly</iconPath>
+    <cooldownTicksRange>6000</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <!--<ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>-->
+    <targetRequired>false</targetRequired>
+    <!--所需目标-->
+    <verbProperties>
+      <verbClass>SZ.Mech.Verb_CastAbilityDragonFly</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>50</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+   <modExtensions>
+      <li  Class="SZ.Mech.DragonFlyExtension">
+        <activeDropPodFly>SZ_DragonFlyAB</activeDropPodFly>
+        <dropPodIncomingFly>DropPodIncomingDragonFlyAB</dropPodIncomingFly>
+        <dropPodLeavingFly>DropPodLeavingDragonFlyAB</dropPodLeavingFly>
+      </li>
+    </modExtensions>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>DragonFly3</defName>
+    <label>short jump</label>
+    <description>Your side's Taihao quickly rushes into the air and loads up its ammunition, then land in the designated position.</description>
+    <iconPath>UI/Abilities/Fly</iconPath>
+    <cooldownTicksRange>0</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <!--<ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>-->
+    <targetRequired>false</targetRequired>
+    <!--所需目标-->
+    <verbProperties>
+      <verbClass>SZ.Mech.Verb_CastAbilityDragonFly</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>50</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <modExtensions>
+      <li  Class="SZ.Mech.DragonFlyExtension">
+        <activeDropPodFly>SZ_DragonFlyB</activeDropPodFly>
+          <dropPodIncomingFly>DropPodIncomingDragonFlyB</dropPodIncomingFly>
+            <dropPodLeavingFly>DropPodLeavingDragonFlyB</dropPodLeavingFly>
+      </li>
+    </modExtensions>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>DragonFlyMap3</defName>
+    <label>long jump</label>
+    <description>Taihao stretches his body, flies out of the colony and deploys in the air, then land in the designated position.</description>
+    <iconPath>UI/Abilities/Fly</iconPath>
+    <cooldownTicksRange>0</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <targetRequired>false</targetRequired>
+    <!--所需目标-->
+    <verbProperties>
+      <verbClass>SZ.Mech.Verb_CastAbilityDragonFlyMap</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>200</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <modExtensions>
+      <li  Class="SZ.Mech.DragonFlyExtension">
+        <activeDropPodFly>SZ_DragonFlyB</activeDropPodFly>
+        <dropPodIncomingFly>DropPodIncomingDragonFlyB</dropPodIncomingFly>
+        <dropPodLeavingFly>DropPodLeavingDragonFlyB</dropPodLeavingFly>
+      </li>
+    </modExtensions>
+  </AbilityDef>
+  <!-- 死劫 -->
+  <AbilityDef>
+    <defName>MechDie</defName>
+    <label>doom</label>
+    <description>The frantic dragon roar mobilized every nanomachine in the air, which would attach and invade the enemy's body at Tai Hao's call, and finally tear it apart.</description>
+    <jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
+    <iconPath>Things/Item/雷劫核心_画板 1</iconPath>
+    <cooldownTicksRange>1500</cooldownTicksRange>
+    <aiCanUse>true</aiCanUse>
+    <targetRequired>false</targetRequired>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <showCastingProgressBar>true</showCastingProgressBar>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupEffecter>DragonAttached</warmupEffecter>
+      <warmupTime>3</warmupTime>
+      <requireLineOfSight>false</requireLineOfSight>
+      <range>60</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_MechDie">
+        <centerEffecter>MIAO_BlastMechBandShockwave</centerEffecter>
+        <soundExplosion>Explosion_MechBandShockwave</soundExplosion>
+        <EMP>40</EMP>
+        <Flame>35</Flame>
+        <scale>1</scale>
+      </li>
+    </comps>
+  </AbilityDef>
+  <!-- 蛟龙得水 -->
+  <AbilityDef>
+    <defName>DragonWeather</defName>
+    <label>territorial waters</label>
+    <description>Taihao fires a shockwave of immense range that inflicts heavy damage with EMP and burning effects on all affected enemies, plus it absorbs rare gases from the air and alters the atmospheric composition through its unique weather control device, putting the current area under the dual control of a lightning storm and a solar flare (! Do not use it in your own colony).</description>
+    <iconPath>UI/Abilities/Flashstorm</iconPath>
+    <cooldownTicksRange>2700</cooldownTicksRange>
+    <writeCombatLog>True</writeCombatLog>
+    <hotKey>Misc12</hotKey>
+    <warmupStartSound>AcidSpray_Warmup</warmupStartSound>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>1</warmupTime>
+      <burstShotCount>1</burstShotCount>
+      <range>100</range>
+      <targetParams>
+        <canTargetLocations>True</canTargetLocations>
+      </targetParams>
+      <soundCast>Shot_HellsphereCannonGun</soundCast>
+      <soundCastTail>GunTail_Heavy</soundCastTail>
+      <!--<aimingChargeMote>Mote_HellsphereCannon_Charge</aimingChargeMote>
+      <aimingChargeMoteOffset>1.07</aimingChargeMoteOffset>-->
+      <aimingTargetMote>SZ_Mote_HellsphereCannon_Target</aimingTargetMote>
+      <warmupEffecter>DragonAttached</warmupEffecter>
+      <beamTargetsGround>true</beamTargetsGround>
+      <soundAiming>HellsphereCannon_Aiming</soundAiming>
+    </verbProperties>
+    <comps>
+      <li Class="SZ.Mech.CompProperties_AbilityDragonWeather">
+        <goodwillImpact>-35</goodwillImpact>
+        <duration>3600</duration>
+        <projectileDef>SZ_Bullet_DragonCannonAB</projectileDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  
+  
+  
+</Defs>

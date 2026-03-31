@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- 巡逻部队 -->
+  <IncidentDef>
+    <defName>SZ_PatrolTroop</defName>
+    <label>Celestial patrol troops</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SZ.Mech.IncidentWorker_PatrolTroop</workerClass>
+	<letterLabel>Celestial patrol troops</letterLabel>
+    <letterText>...</letterText>
+    <letterDef>ThreatBig</letterDef>
+    <baseChance>1.5</baseChance>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+  </IncidentDef>
+  
+  <IncidentDef>
+	<!-- 雕像 -->
+    <defName>IncidentWorker_SZ</defName>
+    <label>The celestial mechanoid statue lands</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SZ.Mech.IncidentWorker_StatueLanding</workerClass>
+    <letterLabel>The celestial mechanoid statue lands</letterLabel>
+    <letterText>With a loud bang, a number of mechanoid statues have landed near the colony, and we can't just sit back and watch these "uninvited guests" anyway.</letterText>
+    <letterDef>ThreatSmall</letterDef>
+    <earliestDay>90</earliestDay> <!-- 90天保护期 -->
+    <baseChance>3.5</baseChance>
+    <minRefireDays>25</minRefireDays>
+    <tags>
+      <li>MechanoidShip</li>
+    </tags>
+    <refireCheckTags>
+      <li>MechanoidShip</li>
+    </refireCheckTags>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>600</minThreatPoints>
+    <mechClusterBuilding>SZ_Flashstorm</mechClusterBuilding>
+    <tale>ShipPartCrash</tale>
+  </IncidentDef>
+  
+  <!-- 支援雕像 -->
+  <IncidentDef>
+    <defName>SubIncidentWorker_SZ</defName>
+    <label>Celestial Mechanoid Statue Support</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SZ.Mech.IncidentWorker_StatueLanding</workerClass>
+    <letterLabel>Celestial Mechanoid Statue Support</letterLabel>
+    <letterText>More celestiall statues landed on the colony. If left unchecked, it was feared that these threats would soon swell to an unmanageable level.</letterText>
+    <letterDef>ThreatSmall</letterDef>
+    <baseChance>0</baseChance>
+    <baseChanceWithRoyalty>0</baseChanceWithRoyalty>
+    <minRefireDays>25</minRefireDays>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>600000</minThreatPoints>
+    <tale>ShipPartCrash</tale>
+  </IncidentDef>
+  
+  <!-- 破军 -->
+  <IncidentDef>
+    <defName>BossIncidentWorker_SZ</defName>
+    <label>Heaven forged Battlefield destroyer in place</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SZ.Mech.IncidentWorker_StatueLanding</workerClass>
+    <letterLabel>Heaven forged Battlefield destroyer in place</letterLabel>
+    <letterText>The Heaven forged Battlefield destroyer and his entourage of troops have landed near the colony. A transmitter will continue to recruit troops for him, and to stop the situation from escalating, a quick battle should be fought.</letterText>
+    <letterDef>ThreatBig</letterDef>
+    <baseChance>2.7</baseChance>
+    <minRefireDays>25</minRefireDays>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>600000</minThreatPoints>
+    <mechClusterBuilding>SZ_StatueGeneral</mechClusterBuilding><!--将军雕像-->
+    <tale>ShipPartCrash</tale>
+  </IncidentDef>
+  
+  <!-- 太昊 -->
+  <IncidentDef>
+    <defName>BossIncidentWorker_Taihao</defName>
+    <label>"Tai Hao" in position</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SZ.Mech.IncidentWorker_Dragon</workerClass>
+    <letterLabel>"Tai Hao" in position</letterLabel>
+    <letterText>The colonists have heard the dragon's roar from the distant deep sky - a sign that the ultimate weapon of the ancient celestiall has arrived. \n\nAll the celestiall mechanoids will answer the dragon's call to come and besiege your colony, and every colonist must be ready to live and die with their homeland - just like the countless brave warriors who were once destroyed by the Ancient Celestiall.</letterText>
+    <letterDef>ThreatBig</letterDef>
+    <baseChance>2.7</baseChance>
+    <minRefireDays>25</minRefireDays>
+    <category>ThreatBig</category>
+    <pointsScaleable>true</pointsScaleable>
+    <minThreatPoints>600000</minThreatPoints>
+    <pawnKind>SZ_DragonA</pawnKind>
+    <tale>ShipPartCrash</tale>
+  </IncidentDef>
+  
+  <!-- 飞船残骸 -->
+  <IncidentDef>
+    <defName>SZ_ShipChunkDrop</defName>
+    <label>Celestiall Spaceship parts Drops</label>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>HitAct.IncidentWorker_SZShipChunkDrop</workerClass>
+    <category>ShipChunkDrop</category>
+    <baseChance>2</baseChance>
+  </IncidentDef>
+</Defs>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--特殊攻击-->
+  <ToolCapacityDef>
+    <defName>SZCleave</defName><!--群体攻击-->
+    <label>cleaving</label>
+  </ToolCapacityDef>
+  
+  <ToolCapacityDef>
+    <defName>SZBloodCleave</defName><!--吸血群攻-->
+    <label>cleaving</label>
+  </ToolCapacityDef>
+  
+  <ToolCapacityDef>
+    <defName>SZPoJun</defName><!--破军-->
+    <label>cleaving</label>
+  </ToolCapacityDef>
+  
+  <ToolCapacityDef>
+    <!--天兵杖-->
+    <defName>SZHarmer</defName>
+    <label>harmer</label>
+  </ToolCapacityDef>
+  
+  <ToolCapacityDef>
+    <!--天兵锤-->
+    <defName>SZBreachHarmer</defName>
+    <label>harmer</label>
+  </ToolCapacityDef>
+  
+  <ToolCapacityDef>
+    <defName>SZDragon</defName>
+    <!--龙群攻-->
+    <label>claw attack</label>
+  </ToolCapacityDef>
+  
+  <ManeuverDef>
+    <defName>SZ_Cleave</defName>
+    <requiredCapacity>SZCleave</requiredCapacity>
+    <verb>
+      <label>cleaving</label>
+      <verbClass>SZ.Mech.Verb_MeleeCleave</verbClass>
+      <meleeDamageDef>Cut</meleeDamageDef>
+    </verb>
+      <logEntryDef>MeleeAttack</logEntryDef>
+      <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+      <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+      <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+      <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+  
+  <ManeuverDef>
+    <defName>SZ_BloodCleave</defName>
+    <requiredCapacity>SZBloodCleave</requiredCapacity>
+    <verb>
+      <label>cleaving</label>
+      <verbClass>SZ.Mech.Verb_SZBloodCleave</verbClass>
+      <meleeDamageDef>Cut</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+  
+  <ManeuverDef>
+    <defName>SZ_PoJun</defName>
+    <requiredCapacity>SZPoJun</requiredCapacity>
+    <verb>
+      <label>cleaving</label>
+      <verbClass>SZ.Mech.Verb_SZPoJun</verbClass>
+      <meleeDamageDef>Cut</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <ManeuverDef>
+    <defName>SZDragon</defName>
+    <requiredCapacity>SZDragon</requiredCapacity>
+    <verb>
+      <label>impact</label>
+      <verbClass>SZ.Mech.Verb_DragonKnockback</verbClass>
+      <meleeDamageDef>SZ_Blunt</meleeDamageDef><!--定义伤害类型，钝器-->
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+    <modExtensions>
+      <li Class="SZ.Mech.KnockbackExtension">
+        <speedMultiplication>4</speedMultiplication>
+        <heightMultiplication>0</heightMultiplication>
+        <stunFor>400</stunFor>
+      </li>
+    </modExtensions>
+  </ManeuverDef>
+  
+  <ManeuverDef>
+    <defName>SZHarmer</defName>
+    <requiredCapacity>SZHarmer</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>SZ_Blunt</meleeDamageDef>
+	  <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+  
+  <ManeuverDef>
+    <defName>SZBreachHarmer</defName>
+    <requiredCapacity>SZBreachHarmer</requiredCapacity>
+    <verb>
+      <verbClass>SZ.Mech.Verb_BreachHarmer</verbClass>
+      <meleeDamageDef>SZ_Blunt</meleeDamageDef>
+	  <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+</Defs>  

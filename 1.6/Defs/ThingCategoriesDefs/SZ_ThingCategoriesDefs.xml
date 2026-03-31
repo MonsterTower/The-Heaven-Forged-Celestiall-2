@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>SZ_Shields</defName>
+    <label>Celestial Soldier Mechanoid Shield</label>
+	<parent>Apparel</parent>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>SZ_Imitation_Shields</defName>
+    <label>Imitation Celestiall Shield</label>
+	<parent>Apparel</parent>
+  </ThingCategoryDef>
+
+
+  <ThingCategoryDef>
+		<defName>SZ_Imitation_Future_Melee</defName>
+		<label>Imitation of the ancient celestiall melee weapons</label>
+		<parent>WeaponsMelee</parent>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>SZ_Imitation_Future_Ranged</defName>
+		<label>Imitation of the ancient celestiall range weapons</label>
+		<parent>WeaponsRanged</parent>
+	</ThingCategoryDef>
+  
+	<ThingCategoryDef>
+		<defName>SZ_Future_Melee</defName>
+		<label>Celestiall Mechanoid Melee Weapons</label>
+		<parent>WeaponsMelee</parent>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>SZ_Future_Ranged</defName>
+		<label>Celestiall Mechanoid Range Weapons</label>
+		<parent>WeaponsRanged</parent>
+	</ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>SZ_Boss_Melee</defName>
+    <label>The ultimate weapon of the celestiall mechanoids</label>
+    <parent>WeaponsMelee</parent>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>SZ_Imitation_Boss_Melee</defName>
+    <label>Imitation of the celestiall's ultimate weapon</label>
+    <parent>WeaponsMelee</parent>
+  </ThingCategoryDef>
+  
+</Defs>

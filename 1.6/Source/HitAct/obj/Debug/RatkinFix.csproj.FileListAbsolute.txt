@@ -1,0 +1,5 @@
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Mechanoid Spawn Fix\Assemblies\RatkinFix.dll
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Mechanoid Spawn Fix\Source\RatkinFix\obj\Debug\RatkinFix.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Mechanoid Spawn Fix\Source\RatkinFix\obj\Debug\RatkinFix.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Mechanoid Spawn Fix\Source\RatkinFix\obj\Debug\RatkinFix.csproj.CopyComplete
+E:\Steam\steamapps\common\RimWorld\Mods\Ratkin Mechanoid Spawn Fix\Source\RatkinFix\obj\Debug\RatkinFix.dll

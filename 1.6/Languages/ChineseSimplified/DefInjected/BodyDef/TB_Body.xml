@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: heaven forged thorax -->
+  <TB_BaseRobot.label>神铸躯体</TB_BaseRobot.label>
+  <!-- EN: 左神铸机械眼 -->
+  <TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.1.customLabel>左神铸机械眼</TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.1.customLabel>
+  <!-- EN: 右神铸机械眼 -->
+  <TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.2.customLabel>右神铸机械眼</TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.2.customLabel>
+  <!-- EN: 左神铸机械耳 -->
+  <TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.3.customLabel>左神铸机械耳</TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.3.customLabel>
+  <!-- EN: 右神铸机械耳 -->
+  <TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.4.customLabel>右神铸机械耳</TB_BaseRobot.corePart.parts.TB_MechanicalNeck.parts.MechanicalHead.parts.4.customLabel>
+  <!-- EN: 神铸左肩部 -->
+  <TB_BaseRobot.corePart.parts.1.customLabel>神铸左肩部</TB_BaseRobot.corePart.parts.1.customLabel>
+  <!-- EN: 左神铸机械臂 -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.customLabel>左神铸机械臂</TB_BaseRobot.corePart.parts.1.parts.0.customLabel>
+  <!-- EN: left blade -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_blade.customLabel>左臂刃</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_blade.customLabel>
+  <!-- EN: left hand -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.customLabel>左手</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.customLabel>
+  <!-- EN: left pinky -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_pinky.customLabel>左小指</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_pinky.customLabel>
+  <!-- EN: left middle finger -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_middle_finger.customLabel>左中指</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_middle_finger.customLabel>
+  <!-- EN: left index finger -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_index_finger.customLabel>左食指</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_index_finger.customLabel>
+  <!-- EN: left thumb -->
+  <TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_thumb.customLabel>左拇指</TB_BaseRobot.corePart.parts.1.parts.0.parts.left_hand.parts.left_thumb.customLabel>
+  <!-- EN: 神铸右肩部 -->
+  <TB_BaseRobot.corePart.parts.2.customLabel>神铸右肩部</TB_BaseRobot.corePart.parts.2.customLabel>
+  <!-- EN: 神铸右机械臂 -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.customLabel>神铸右机械臂</TB_BaseRobot.corePart.parts.2.parts.0.customLabel>
+  <!-- EN: right blade -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_blade.customLabel>右臂刃</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_blade.customLabel>
+  <!-- EN: right hand -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.customLabel>右手</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.customLabel>
+  <!-- EN: right pinky -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_pinky.customLabel>右小指</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_pinky.customLabel>
+  <!-- EN: right middle finger -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_middle_finger.customLabel>右中指</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_middle_finger.customLabel>
+  <!-- EN: right index finger -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_index_finger.customLabel>右食指</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_index_finger.customLabel>
+  <!-- EN: right thumb -->
+  <TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_thumb.customLabel>右拇指</TB_BaseRobot.corePart.parts.2.parts.0.parts.right_hand.parts.right_thumb.customLabel>
+  <!-- EN: 左神铸机械腿 -->
+  <TB_BaseRobot.corePart.parts.3.customLabel>左神铸机械腿</TB_BaseRobot.corePart.parts.3.customLabel>
+  <!-- EN: left foot -->
+  <TB_BaseRobot.corePart.parts.3.parts.left_foot.customLabel>左足</TB_BaseRobot.corePart.parts.3.parts.left_foot.customLabel>
+  <!-- EN: 右神铸机械腿 -->
+  <TB_BaseRobot.corePart.parts.4.customLabel>右神铸机械腿</TB_BaseRobot.corePart.parts.4.customLabel>
+  <!-- EN: right foot -->
+  <TB_BaseRobot.corePart.parts.4.parts.right_foot.customLabel>右足</TB_BaseRobot.corePart.parts.4.parts.right_foot.customLabel>
+  
+  <!-- EN: 太昊躯体 -->
+  <TB_DragonA.label>太昊躯体</TB_DragonA.label>
+  <!-- EN: 身体装甲 -->
+  <TB_DragonA.corePart.customLabel>躯干装甲</TB_DragonA.corePart.customLabel>
+  <!-- EN: 头部装甲 -->
+  <TB_DragonA.corePart.parts.0.customLabel>头部装甲</TB_DragonA.corePart.parts.0.customLabel>
+  <!-- EN: 第一体节装甲 -->
+  <TB_DragonA.corePart.parts.1.customLabel>第一体节装甲</TB_DragonA.corePart.parts.1.customLabel>
+  <!-- EN: 太昊核心 -->
+  <TB_DragonA.corePart.parts.1.parts.0.customLabel>雷劫核心</TB_DragonA.corePart.parts.1.parts.0.customLabel>
+  <!-- EN: 第二体节装甲 -->
+  <TB_DragonA.corePart.parts.2.customLabel>第二体节装甲</TB_DragonA.corePart.parts.2.customLabel>
+  <!-- EN: 第三体节装甲 -->
+  <TB_DragonA.corePart.parts.3.customLabel>第三体节装甲</TB_DragonA.corePart.parts.3.customLabel>
+  <!-- EN: 第四体节装甲 -->
+  <TB_DragonA.corePart.parts.4.customLabel>第四体节装甲</TB_DragonA.corePart.parts.4.customLabel>
+  <!-- EN: 第五体节装甲 -->
+  <TB_DragonA.corePart.parts.5.customLabel>第五体节装甲</TB_DragonA.corePart.parts.5.customLabel>
+  <!-- EN: 第六体节装甲 -->
+  <TB_DragonA.corePart.parts.6.customLabel>第六体节装甲</TB_DragonA.corePart.parts.6.customLabel>
+  <!-- EN: 第七体节装甲 -->
+  <TB_DragonA.corePart.parts.7.customLabel>第七体节装甲</TB_DragonA.corePart.parts.7.customLabel>
+  <!-- EN: 第八体节装甲 -->
+  <TB_DragonA.corePart.parts.8.customLabel>第八体节装甲</TB_DragonA.corePart.parts.8.customLabel>
+  <!-- EN: 第九体节装甲 -->
+  <TB_DragonA.corePart.parts.9.customLabel>第九体节装甲</TB_DragonA.corePart.parts.9.customLabel>
+  <!-- EN: 第十体节装甲 -->
+  <TB_DragonA.corePart.parts.10.customLabel>第十体节装甲</TB_DragonA.corePart.parts.10.customLabel>
+  <!-- EN: 第十一体节装甲 -->
+  <TB_DragonA.corePart.parts.11.customLabel>第十一体节装甲</TB_DragonA.corePart.parts.11.customLabel>
+  <!-- EN: 第十二体节装甲 -->
+  <TB_DragonA.corePart.parts.12.customLabel>第十二体节装甲</TB_DragonA.corePart.parts.12.customLabel>
+  <!-- EN: 第十三体节装甲 -->
+  <TB_DragonA.corePart.parts.13.customLabel>第十三体节装甲</TB_DragonA.corePart.parts.13.customLabel>
+  <!-- EN: 第十四体节装甲 -->
+  <TB_DragonA.corePart.parts.14.customLabel>第十四体节装甲</TB_DragonA.corePart.parts.14.customLabel>
+  <!-- EN: 第十五体节装甲 -->
+  <TB_DragonA.corePart.parts.15.customLabel>第十五体节装甲</TB_DragonA.corePart.parts.15.customLabel>
+  <!-- EN: 第十六体节装甲 -->
+  <TB_DragonA.corePart.parts.16.customLabel>第十六体节装甲</TB_DragonA.corePart.parts.16.customLabel>
+  <!-- EN: 第十七体节装甲 -->
+  <TB_DragonA.corePart.parts.17.customLabel>第十七体节装甲</TB_DragonA.corePart.parts.17.customLabel>
+  <!-- EN: 第十八体节装甲 -->
+  <TB_DragonA.corePart.parts.18.customLabel>第十八体节装甲</TB_DragonA.corePart.parts.18.customLabel>
+  <!-- EN: 第十九体节装甲 -->
+  <TB_DragonA.corePart.parts.19.customLabel>第十九体节装甲</TB_DragonA.corePart.parts.19.customLabel>
+  <!-- EN: 第二十体节装甲 -->
+  <TB_DragonA.corePart.parts.20.customLabel>第二十体节装甲</TB_DragonA.corePart.parts.20.customLabel>
+  <!-- EN: 第二十一体节装甲 -->
+  <TB_DragonA.corePart.parts.21.customLabel>第二十一体节装甲</TB_DragonA.corePart.parts.21.customLabel>
+  <!-- EN: 第二十二体节装甲 -->
+  <TB_DragonA.corePart.parts.22.customLabel>第二十二体节装甲</TB_DragonA.corePart.parts.22.customLabel>
+  <!-- EN: 第二十三体节装甲 -->
+  <TB_DragonA.corePart.parts.23.customLabel>第二十三体节装甲</TB_DragonA.corePart.parts.23.customLabel>
+  <!-- EN: 第二十四体节装甲 -->
+  <TB_DragonA.corePart.parts.24.customLabel>第二十四体节装甲</TB_DragonA.corePart.parts.24.customLabel>
+  <!-- EN: 第二十五体节装甲 -->
+  <TB_DragonA.corePart.parts.25.customLabel>第二十五体节装甲</TB_DragonA.corePart.parts.25.customLabel>
+  <!-- EN: 第二十六体节装甲 -->
+  <TB_DragonA.corePart.parts.26.customLabel>第二十六体节装甲</TB_DragonA.corePart.parts.26.customLabel>
+  <!-- EN: 第二十七体节装甲 -->
+  <TB_DragonA.corePart.parts.27.customLabel>第二十七体节装甲</TB_DragonA.corePart.parts.27.customLabel>
+  <!-- EN: 第二十八体节装甲 -->
+  <TB_DragonA.corePart.parts.28.customLabel>第二十八体节装甲</TB_DragonA.corePart.parts.28.customLabel>
+  <!-- EN: 龙尾 -->
+  <TB_DragonA.corePart.parts.29.customLabel>龙尾</TB_DragonA.corePart.parts.29.customLabel>
+  
+  <!-- EN: 太昊躯体 -->
+  <TB_DragonAB.label>太昊躯体</TB_DragonAB.label>
+  <!-- EN: 巨龙躯干 -->
+  <TB_DragonAB.corePart.customLabel>巨龙躯干</TB_DragonAB.corePart.customLabel>
+  <!-- EN: 龙首 -->
+  <TB_DragonAB.corePart.parts.0.customLabel>龙首</TB_DragonAB.corePart.parts.0.customLabel>
+  <!-- EN: 龙角信标（左） -->
+  <TB_DragonAB.corePart.parts.0.parts.0.customLabel>龙角信标（左）</TB_DragonAB.corePart.parts.0.parts.0.customLabel>
+  <!-- EN: 龙角信标（右） -->
+  <TB_DragonAB.corePart.parts.0.parts.1.customLabel>龙角信标（右）</TB_DragonAB.corePart.parts.0.parts.1.customLabel>
+  <!-- EN: 第一体节 -->
+  <TB_DragonAB.corePart.parts.1.customLabel>第一体节</TB_DragonAB.corePart.parts.1.customLabel>
+  <!-- EN: 雷劫核心 -->
+  <TB_DragonAB.corePart.parts.1.parts.0.customLabel>雷劫核心</TB_DragonAB.corePart.parts.1.parts.0.customLabel>
+  <!-- EN: 第二体节 -->
+  <TB_DragonAB.corePart.parts.2.customLabel>第二体节</TB_DragonAB.corePart.parts.2.customLabel>
+  <!-- EN: 第三体节 -->
+  <TB_DragonAB.corePart.parts.3.customLabel>第三体节</TB_DragonAB.corePart.parts.3.customLabel>
+  <!-- EN: 第四体节 -->
+  <TB_DragonAB.corePart.parts.4.customLabel>第四体节</TB_DragonAB.corePart.parts.4.customLabel>
+  <!-- EN: 第五体节 -->
+  <TB_DragonAB.corePart.parts.5.customLabel>第五体节</TB_DragonAB.corePart.parts.5.customLabel>
+  <!-- EN: 第六体节 -->
+  <TB_DragonAB.corePart.parts.6.customLabel>第六体节</TB_DragonAB.corePart.parts.6.customLabel>
+  <!-- EN: 第七体节 -->
+  <TB_DragonAB.corePart.parts.7.customLabel>第七体节</TB_DragonAB.corePart.parts.7.customLabel>
+  <!-- EN: 第八体节 -->
+  <TB_DragonAB.corePart.parts.8.customLabel>第八体节</TB_DragonAB.corePart.parts.8.customLabel>
+  <!-- EN: 第九体节 -->
+  <TB_DragonAB.corePart.parts.9.customLabel>第九体节</TB_DragonAB.corePart.parts.9.customLabel>
+  <!-- EN: 第十体节 -->
+  <TB_DragonAB.corePart.parts.10.customLabel>第十体节</TB_DragonAB.corePart.parts.10.customLabel>
+  <!-- EN: 第十一体节 -->
+  <TB_DragonAB.corePart.parts.11.customLabel>第十一体节</TB_DragonAB.corePart.parts.11.customLabel>
+  <!-- EN: 第十二体节 -->
+  <TB_DragonAB.corePart.parts.12.customLabel>第十二体节</TB_DragonAB.corePart.parts.12.customLabel>
+  <!-- EN: 第十三体节 -->
+  <TB_DragonAB.corePart.parts.13.customLabel>第十三体节</TB_DragonAB.corePart.parts.13.customLabel>
+  <!-- EN: 第十四体节 -->
+  <TB_DragonAB.corePart.parts.14.customLabel>第十四体节</TB_DragonAB.corePart.parts.14.customLabel>
+  <!-- EN: 龙翼信标（左） -->
+  <TB_DragonAB.corePart.parts.14.parts.0.customLabel>龙翼信标（左）</TB_DragonAB.corePart.parts.14.parts.0.customLabel>
+  <!-- EN: 龙翼信标（右） -->
+  <TB_DragonAB.corePart.parts.14.parts.1.customLabel>龙翼信标（右）</TB_DragonAB.corePart.parts.14.parts.1.customLabel>
+  <!-- EN: 第十五体节 -->
+  <TB_DragonAB.corePart.parts.15.customLabel>第十五体节</TB_DragonAB.corePart.parts.15.customLabel>
+  <!-- EN: 第十六体节 -->
+  <TB_DragonAB.corePart.parts.16.customLabel>第十六体节</TB_DragonAB.corePart.parts.16.customLabel>
+  <!-- EN: 第十七体节 -->
+  <TB_DragonAB.corePart.parts.17.customLabel>第十七体节</TB_DragonAB.corePart.parts.17.customLabel>
+  <!-- EN: 第十八体节 -->
+  <TB_DragonAB.corePart.parts.18.customLabel>第十八体节</TB_DragonAB.corePart.parts.18.customLabel>
+  <!-- EN: 第十九体节 -->
+  <TB_DragonAB.corePart.parts.19.customLabel>第十九体节</TB_DragonAB.corePart.parts.19.customLabel>
+  <!-- EN: 第二十体节 -->
+  <TB_DragonAB.corePart.parts.20.customLabel>第二十体节</TB_DragonAB.corePart.parts.20.customLabel>
+  <!-- EN: 第二十一体节 -->
+  <TB_DragonAB.corePart.parts.21.customLabel>第二十一体节</TB_DragonAB.corePart.parts.21.customLabel>
+  <!-- EN: 第二十二体节 -->
+  <TB_DragonAB.corePart.parts.22.customLabel>第二十二体节</TB_DragonAB.corePart.parts.22.customLabel>
+  <!-- EN: 第二十三体节 -->
+  <TB_DragonAB.corePart.parts.23.customLabel>第二十三体节</TB_DragonAB.corePart.parts.23.customLabel>
+  <!-- EN: 第二十四体节 -->
+  <TB_DragonAB.corePart.parts.24.customLabel>第二十四体节</TB_DragonAB.corePart.parts.24.customLabel>
+  <!-- EN: 第二十五体节 -->
+  <TB_DragonAB.corePart.parts.25.customLabel>第二十五体节</TB_DragonAB.corePart.parts.25.customLabel>
+  <!-- EN: 第二十六体节 -->
+  <TB_DragonAB.corePart.parts.26.customLabel>第二十六体节</TB_DragonAB.corePart.parts.26.customLabel>
+  <!-- EN: 第二十七体节 -->
+  <TB_DragonAB.corePart.parts.27.customLabel>第二十七体节</TB_DragonAB.corePart.parts.27.customLabel>
+  <!-- EN: 第二十八体节 -->
+  <TB_DragonAB.corePart.parts.28.customLabel>第二十八体节</TB_DragonAB.corePart.parts.28.customLabel>
+  <!-- EN: 龙尾 -->
+  <TB_DragonAB.corePart.parts.29.customLabel>龙尾</TB_DragonAB.corePart.parts.29.customLabel>
+  <!-- EN: 龙尾信标 -->
+  <TB_DragonAB.corePart.parts.29.parts.0.customLabel>龙尾信标</TB_DragonAB.corePart.parts.29.parts.0.customLabel>
+  
+  <!-- EN: heaven forged mystical tortoise -->
+  <TB_TurtleLike.label>神铸玄龟</TB_TurtleLike.label>
+  <!-- EN: 左神铸机械眼 -->
+  <TB_TurtleLike.corePart.parts.MechanicalHead.parts.1.customLabel>左神铸机械眼</TB_TurtleLike.corePart.parts.MechanicalHead.parts.1.customLabel>
+  <!-- EN: 右神铸机械眼 -->
+  <TB_TurtleLike.corePart.parts.MechanicalHead.parts.2.customLabel>右神铸机械眼</TB_TurtleLike.corePart.parts.MechanicalHead.parts.2.customLabel>
+  <!-- EN: front left leg -->
+  <TB_TurtleLike.corePart.parts.front_left_leg.customLabel>左前腿</TB_TurtleLike.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front right leg -->
+  <TB_TurtleLike.corePart.parts.front_right_leg.customLabel>右前腿</TB_TurtleLike.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: rear left leg -->
+  <TB_TurtleLike.corePart.parts.rear_left_leg.customLabel>左后腿</TB_TurtleLike.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear right leg -->
+  <TB_TurtleLike.corePart.parts.rear_right_leg.customLabel>右后腿</TB_TurtleLike.corePart.parts.rear_right_leg.customLabel>
+  
+</LanguageData>

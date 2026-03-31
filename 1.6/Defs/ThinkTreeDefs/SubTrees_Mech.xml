@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+
+  <ThinkTreeDef>
+    <defName>SZTurtleConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+
+        <!-- Despawned -->
+        <li Class="ThinkNode_Subtree">
+          <treeDef>Despawned</treeDef>
+        </li>
+		
+        <!-- Non-player mechs -->
+        <li Class="ThinkNode_ConditionalPlayerMech">
+          <invert>true</invert>
+          <subNodes>
+            <li Class="ThinkNode_ConditionalCanDoConstantThinkTreeJobNow">
+              <subNodes>
+
+                <!-- Huddle up -->
+				<li Class="ThinkNode_ConditionalHasAbility">
+				  <ability>SZ_HuddleUp</ability>
+				  <subNodes>					
+					<li Class="SZ.Mech.JobGiver_HuddleUp">
+					  <ability>SZ_HuddleUp</ability>
+					</li>
+				  </subNodes>
+				</li>
+              
+              </subNodes>
+            </li>
+          </subNodes>
+        </li>
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+
+</Defs>

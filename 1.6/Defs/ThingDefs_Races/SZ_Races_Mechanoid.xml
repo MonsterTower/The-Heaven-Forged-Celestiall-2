@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <!--基类-->
+    <ThingDef ParentName="BaseMechanoid" Name="SZ_BaseHeavenForged" Abstract="True">
+        <statBases>
+            <MoveSpeed>4.7</MoveSpeed>
+            <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+            <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+            <EnergyShieldEnergyMax>1.50</EnergyShieldEnergyMax>
+          <PsychicSensitivity>0</PsychicSensitivity>
+        </statBases>
+        <race>
+            <intelligence>ToolUser</intelligence>
+            <thinkTreeMain>Mechanoid</thinkTreeMain>
+            <baseBodySize>1.0</baseBodySize>
+            <lifeStageAges>
+                <li>
+                    <def>MechanoidFullyFormed</def>
+                    <minAge>0</minAge>
+                    <soundWounded>Pawn_Mech_Termite_Wounded</soundWounded>
+				    <soundDeath>Pawn_Mech_Termite_Death</soundDeath>
+				    <soundCall>Pawn_Mech_Termite_Call</soundCall>
+                </li>
+            </lifeStageAges>
+            <soundCallIntervalRange>1000~2000</soundCallIntervalRange>
+        </race>
+      <comps>
+        <li Class="SZ.Mech.CompProperties_AddMechHediff"></li>
+        <li>
+          <compClass>HitAct.CompIgnoreStun</compClass>
+        </li>
+		<li Class="HitAct.CompProperties_Colony" >
+          <hediffToAdd>SZ_XunLeiAct</hediffToAdd>
+        </li>
+      </comps>
+	  <modExtensions>
+        <li Class="SZ.Mech.IsCelestial"></li>
+      </modExtensions>
+    </ThingDef>
+    <PawnKindDef Name="SZ_BaseHeavenForgedKind" Abstract="True">
+        <defaultFactionType>SZ_HeavenForgedCelestiall</defaultFactionType>
+        <aiAvoidCover>true</aiAvoidCover>
+        <destroyGearOnDrop>true</destroyGearOnDrop>
+		<allowInMechClusters>false</allowInMechClusters>
+    </PawnKindDef>
+	
+	<!-- 轻车-->
+	<ThingDef ParentName="SZ_BaseHeavenForged">
+		<defName>SZ_HeavenForgedRanger</defName>
+		<label>Heaven forged ranger</label>
+		<description>A fast-moving unit of celestiall mechanoids, like the wagons of the ancient gods, might fight in clusters using razor-sharp alloy swords or power staffs, posing some threat.</description>
+		<statBases>
+		  <MoveSpeed>5.5</MoveSpeed>
+		  <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+		  <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+		</statBases>
+		<tools>
+		  <li>
+			<label>left fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>right fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>head</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>8.5</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+			<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+			<chanceFactor>0.2</chanceFactor>
+		  </li>
+		</tools>
+		<butcherProducts>
+		   <Uranium>10</Uranium>
+		   <ShenZhuHeJi>5</ShenZhuHeJi>
+		</butcherProducts>
+		<race>
+		  <body>TB_BaseRobot</body>
+		  <baseHealthScale>1</baseHealthScale>
+		  <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+		  <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+		  <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+		<defName>SZ_HeavenForgedRanger</defName>
+		<label>Heaven forged ranger</label>
+		<race>SZ_HeavenForgedRanger</race>
+		<combatPower>150</combatPower>
+		<lifeStages>
+		  <li>
+			<bodyGraphicData>
+			  <texPath>Things/Pawn/HeavenForged/HeavenForgedRanger</texPath>
+			  <graphicClass>Graphic_Multi</graphicClass>
+			  <drawSize>1.5</drawSize>
+			  <shadowData>
+				<volume>(0.4, 0.8, 0.4)</volume>
+			  </shadowData>
+			</bodyGraphicData>
+		  </li>
+		</lifeStages>
+		<weaponMoney>9999~9999</weaponMoney>
+		<weaponTags>
+		  <li>SZ_MeleeSword</li>
+		</weaponTags>
+	</PawnKindDef>
+  
+    <!-- 射手-->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_HeavenForgedMarksman</defName>
+        <label>heaven forged marksman</label>
+        <description>A fast-moving celestiall mechanoid long-range unit, as lithe and agile as the Ancient Divine State Riders, using extremely long-range magnetic crossbows for precision strikes that the colonists will need to beware of when confronting.</description>
+        <statBases>
+            <MoveSpeed>4.5</MoveSpeed>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+        </statBases>
+        <tools>
+            <li>
+                <label>left fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>right fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>head</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>8.5</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+                <chanceFactor>0.2</chanceFactor>
+            </li>
+        </tools>
+        <race>
+            <body>TB_BaseRobot</body>
+            <baseHealthScale>1</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+        </race>
+		<butcherProducts>
+		   <Uranium>10</Uranium>
+		   <ShenZhuHeJi>5</ShenZhuHeJi>
+		</butcherProducts>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_HeavenForgedMarksman</defName>
+        <label>heaven forged marksman</label>
+        <race>SZ_HeavenForgedMarksman</race>
+        <combatPower>150</combatPower>
+        <lifeStages>
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/HeavenForgedMarksman</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>1.5</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>9999~9999</weaponMoney>
+        <weaponTags>
+            <li>SZ_RangedSniper</li>
+        </weaponTags>
+    </PawnKindDef>
+	
+	<!-- 铁卫 -->
+	<ThingDef ParentName="SZ_BaseHeavenForged">
+		<defName>SZ_HeavenForgedIronGuard</defName>
+		<label>Heaven forged iron guard</label>
+		<description>...</description>
+		<statBases>
+		  <MoveSpeed>4.0</MoveSpeed>
+		  <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+		  <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+		  <StaggerDurationFactor>0.2</StaggerDurationFactor>
+		</statBases>
+		<tools>
+		  <li>
+			<label>left fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>right fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>head</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>8.5</power>
+			<cooldownTime>2</cooldownTime>
+			<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+			<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+			<chanceFactor>0.2</chanceFactor>
+		  </li>
+		</tools>
+		<butcherProducts>
+		   <Uranium>10</Uranium>
+		   <ShenZhuHeJi>5</ShenZhuHeJi>
+		</butcherProducts>
+		<comps>
+		  <li><compClass>SZ.Mech.CompAlwaysBreachAI</compClass></li>
+		</comps>
+		<race>
+		  <body>TB_BaseRobot</body>
+		  <baseHealthScale>1</baseHealthScale>
+		  <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+		  <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+		  <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+		<defName>SZ_HeavenForgedIronGuard</defName>
+		<label>Heaven forged iron guard</label>
+		<race>SZ_HeavenForgedIronGuard</race>
+		<combatPower>150</combatPower>
+		<isGoodBreacher>true</isGoodBreacher>
+		<lifeStages>
+		  <li>
+			<bodyGraphicData>
+			  <texPath>Things/Pawn/HeavenForged/HeavenForgedIronGuard</texPath>
+			  <graphicClass>Graphic_Multi</graphicClass>
+			  <drawSize>1.5</drawSize>
+			  <shadowData>
+				<volume>(0.4, 0.8, 0.4)</volume>
+			  </shadowData>
+			</bodyGraphicData>
+		  </li>
+		</lifeStages>
+		<weaponMoney>9999~9999</weaponMoney>
+		<weaponTags>
+		  <li>SZ_MeleeStick</li>
+		</weaponTags>
+	</PawnKindDef>
+	
+    <!-- 破阵-->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_HeavenForgedPositionDestroyer</defName>
+        <label>Heaven forged Position Destroyer</label>
+       <description>A heavy chariot unit of the celestiall mechanoid race, he is a high threat, both offensively and defensively, able to block enemy attacks with his energy shield, and quickly break down enemy defenses with his powerful melee weapons. When wounded, he can mobilize nanomicroarms to briefly fortify himself and improve his combat abilities.</description>
+        <statBases>
+            <MoveSpeed>5.2</MoveSpeed>
+            <ArmorRating_Blunt>0.85</ArmorRating_Blunt>
+            <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+        </statBases>
+        <tools>
+            <li>
+                <label>left fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>right fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>head</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>8.5</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+                <chanceFactor>0.2</chanceFactor>
+            </li>
+        </tools>
+        <race>
+            <body>TB_BaseRobot</body>
+            <baseBodySize>2</baseBodySize>
+            <baseHealthScale>2.1</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>Heavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+          <Uranium>30</Uranium>
+          <ShenZhuHeJi>10</ShenZhuHeJi>
+		</butcherProducts>
+		<comps>
+          <li Class="SZ.Mech.CompProperties_SZ_Shield" >
+			<blocksRangedWeapons>false</blocksRangedWeapons>
+			<imitation>false</imitation>
+			<energyLossPerDamage>0.02</energyLossPerDamage>
+		    <minDrawSize>1.55</minDrawSize>
+		    <maxDrawSize>2.80</maxDrawSize>
+          </li>
+		  <li Class="HitAct.CompProperties_HitAct" >
+			<hediffToAdd>SZ_PoZhenHitAct</hediffToAdd>
+			<severity>0.001</severity>
+			<severityToAdd>0.2</severityToAdd>
+		  </li>
+		</comps>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_HeavenForgedPositionDestroyer</defName>
+        <label>Heaven forged Position Destroyer</label>
+        <race>SZ_HeavenForgedPositionDestroyer</race>
+        <combatPower>400</combatPower>
+        <lifeStages><!--一个生命阶段-->
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/HeavenForgedPositionDestroyer</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>3.2</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>9999~9999</weaponMoney>
+        <weaponTags>
+            <li>SZ_MeleeHeavy</li>
+        </weaponTags>
+    </PawnKindDef>
+
+	<!-- 迅雷 -->
+	<ThingDef ParentName="SZ_BaseHeavenForged">
+		<defName>SZ_HeavenForgedThunder</defName>
+		<label>Heaven forged Thunderbolt</label>
+		<description>A heavy long-range unit of celestiall with long range and high damage, its sturdy mechanical structure also grants it a strong wound-bearing ability, and it is equipped with a long-range weapon reminiscent of a powerful weapon of the ancient divine state, the Zhuge crossbow. By sharing data and arithmetic, he can improve the combat capabilities of other long-range celestiall around him.</description>
+		<statBases>
+		  <MoveSpeed>4.75</MoveSpeed>
+		  <ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+		  <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+		</statBases>
+		<tools>
+		  <li>
+			<label>left fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>1</cooldownTime>
+			<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>right fist</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>12.0</power>
+			<cooldownTime>1</cooldownTime>
+			<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			<alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+		  </li>
+		  <li>
+			<label>head</label>
+			<capacities>
+			  <li>Blunt</li>
+			</capacities>
+			<power>8.5</power>
+			<cooldownTime>1</cooldownTime>
+			<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+			<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+			<chanceFactor>0.2</chanceFactor>
+		  </li>
+		</tools>
+		<race>
+		  <body>TB_BaseRobot</body>
+		  <baseBodySize>2</baseBodySize>
+		  <baseHealthScale>2.1</baseHealthScale>
+		  <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+		  <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+		  <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+		  <mechWeightClass>Heavy</mechWeightClass>
+		</race>
+		<butcherProducts>
+		   <Uranium>30</Uranium>
+		   <ShenZhuHeJi>10</ShenZhuHeJi>
+		</butcherProducts>
+		<comps>
+		  <li Class="SZ.Mech.CompProperties_SZ_Shield" >
+			<blocksRangedWeapons>false</blocksRangedWeapons>
+			<imitation>false</imitation>
+			<energyLossPerDamage>0.02</energyLossPerDamage>
+			<minDrawSize>1.55</minDrawSize>
+			<maxDrawSize>2.80</maxDrawSize>
+		  </li>
+		</comps>
+	</ThingDef>
+	<PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+		<defName>SZ_HeavenForgedThunder</defName>
+		<label>Heaven forged Thunderbolt</label>
+		<race>SZ_HeavenForgedThunder</race>
+		<combatPower>400</combatPower>
+		<lifeStages><!--一个生命阶段-->
+		  <li>
+			<bodyGraphicData>
+			  <texPath>Things/Pawn/HeavenForged/Thunder</texPath>
+			  <graphicClass>Graphic_Multi</graphicClass>
+			  <drawSize>3.2</drawSize>
+			  <shadowData>
+				<volume>(0.4, 0.8, 0.4)</volume>
+			  </shadowData>
+			</bodyGraphicData>
+		  </li>
+		</lifeStages>
+		<weaponMoney>9999~9999</weaponMoney>
+		<weaponTags>
+		  <li>SZ_RangedHeavy</li>
+		</weaponTags>
+	</PawnKindDef>
+	
+	<!-- 勇将-->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_HeavenForgedValiantGeneral</defName>
+        <label>Heaven forged Valiant General</label>
+       <description>...</description>
+        <statBases>
+            <MoveSpeed>4.35</MoveSpeed>
+            <ArmorRating_Blunt>0.95</ArmorRating_Blunt>
+            <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+			<StaggerDurationFactor>0.2</StaggerDurationFactor>
+        </statBases>
+        <tools>
+            <li>
+                <label>left fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>right fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+            </li>
+            <li>
+                <label>head</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>8.5</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+                <chanceFactor>0.2</chanceFactor>
+            </li>
+        </tools>
+        <race>
+            <body>TB_BaseRobot</body>
+            <baseBodySize>2</baseBodySize>
+            <baseHealthScale>2.1</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>Heavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+          <Uranium>30</Uranium>
+          <ShenZhuHeJi>10</ShenZhuHeJi>
+		</butcherProducts>
+		<comps>
+          <li><compClass>SZ.Mech.CompAlwaysBreachAI</compClass></li>
+		</comps>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_HeavenForgedValiantGeneral</defName>
+        <label>Heaven forged Valiant General</label>
+        <race>SZ_HeavenForgedValiantGeneral</race>
+        <combatPower>400</combatPower>
+		<isGoodBreacher>true</isGoodBreacher>
+        <lifeStages><!--一个生命阶段-->
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/HeavenForgedValiantGeneral</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>3.2</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>9999~9999</weaponMoney>
+        <weaponTags>
+            <li>SZ_MeleeHarmer</li>
+        </weaponTags>
+    </PawnKindDef>
+	
+	<!--===== BOSS =====-->
+	<!-- 玄龟 -->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_HeavenForgedTurtle</defName>
+        <label>heaven forged black tortoise</label>
+        <description>...</description>
+        <statBases>
+            <MoveSpeed>1.8</MoveSpeed>
+            <ArmorRating_Blunt>1.35</ArmorRating_Blunt>
+            <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+			<BandwidthCost>9999</BandwidthCost>
+			<MaxHitPoints>2500</MaxHitPoints>
+        </statBases>
+        <tools>
+            <li>
+                <label>head</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>14.5</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+            </li>
+        </tools>
+        <race>
+            <body>TB_BaseRobot</body>
+			<baseBodySize>4.5</baseBodySize>
+            <baseHealthScale>6</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>UltraHeavy</mechWeightClass>
+			<renderTree>SZ_Turtle</renderTree>
+			<thinkTreeConstant>SZTurtleConstant</thinkTreeConstant>
+			<lifeStageAges Inherit="false">
+				<li>
+                  <def>MechanoidFullyFormed</def>
+                  <soundWounded>Pawn_Mech_Termite_Wounded</soundWounded>
+				  <soundDeath>Pawn_Mech_Termite_Death</soundDeath>
+				  <soundCall>Pawn_Mech_Termite_Call</soundCall>
+                </li>
+				<li>
+				  <def>MechanoidFullyFormed</def>
+                  <soundWounded>Pawn_Mech_Termite_Wounded</soundWounded>
+				  <soundDeath>Pawn_Mech_Termite_Death</soundDeath>
+				  <soundCall>Pawn_Mech_Termite_Call</soundCall>
+				</li>
+			</lifeStageAges>
+        </race>
+		<comps>
+		  <li Class="CompProperties_ProjectileInterceptor">
+			<compClass>SZ.Mech.CompTurtleProjectileInterceptor</compClass>
+			<radius>24.9</radius>
+			<interceptGroundProjectiles>true</interceptGroundProjectiles>
+			<interceptAirProjectiles>true</interceptAirProjectiles>
+			<color>(0.95, 0.35, 0.57)</color>
+			<reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+			<activeSound>BulletShield_Ambience</activeSound>
+			<drawWithNoSelection>True</drawWithNoSelection>
+			<disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+			<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+   		  </li>
+   		  <li Class="SZ.Mech.CompProperties_AddMechHediff"></li>
+   	    </comps>
+   	    <modExtensions><!--能力变化忽略-->
+   		  <li Class="SZ.Mech.CapacityIgnoreExtension"></li>
+   	    </modExtensions>
+  		<butcherProducts>
+		   <Uranium>70</Uranium>
+		   <ShenZhuHeJi>55</ShenZhuHeJi>
+		</butcherProducts>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_HeavenForgedTurtle</defName>
+        <label>heaven forged black tortoise</label>
+        <race>SZ_HeavenForgedTurtle</race>
+        <combatPower>1500</combatPower>
+        <lifeStages Inherit="false">
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/BlackTortoise</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>7.5</drawSize>
+                    <shadowData>
+                        <volume>(0.8, 0.8, 0.8)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+			<li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/BlackTortoise_guard</texPath>
+                    <graphicClass>Graphic_Single</graphicClass>
+                    <drawSize>7.5</drawSize>
+                    <shadowData>
+                        <volume>(0.8, 0.8, 0.8)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>9999~9999</weaponMoney>
+        <weaponTags>
+            <li>SZ_RangedTurtle</li>
+        </weaponTags>
+		<abilities>
+          <li>SZ_HuddleUp</li>
+		</abilities>
+    </PawnKindDef>
+	
+    <!-- 破军是个boss-->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_HeavenForgedBattlefieldDestroyer</defName>
+        <label>Heaven Forged Battlefield Destroyer</label>
+		<description>The "Mechanical General" of the celestiall mechanoid race, it usually appears in large-scale celestiall mechanoid raids, and has a fairly high level of intelligence, strategizing. \With the aid of powerful bionic muscle fibers and thrusters, the Heaven forged Battlefield destroyer can leap high into the enemy's line, and through the nano-mechanisms in his halberd, he can convert the enemy's blood into materials for repairing himself. \n\nUnder his command the celestiall forces have shown an amazing level of organization and tactics, no fleet roaming the universe dares to imagine the consequences of encountering a Battlefield destroyer. And now, he has appeared before you.</description>
+		<thingClass>SZ.Mech.BattlefieldDestroyer</thingClass>
+        <statBases>
+            <MoveSpeed>5.2</MoveSpeed>
+            <ArmorRating_Blunt>0.85</ArmorRating_Blunt>
+            <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+			<BandwidthCost>9999</BandwidthCost>
+			<MaxHitPoints>2500</MaxHitPoints>
+			<EnergyShieldEnergyMax>6.00</EnergyShieldEnergyMax>
+			<EnergyShieldRechargeRate>0.75</EnergyShieldRechargeRate>
+        </statBases>
+        <tools>
+            <li>
+                <label>left fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>18.0</power>
+                <cooldownTime>1.8</cooldownTime>
+                <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+            </li>
+            <li>
+                <label>right fist</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12.0</power>
+                <cooldownTime>1.2</cooldownTime>
+                <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+            </li>
+        </tools>
+        <race>
+            <body>TB_BaseRobot</body>
+            <baseBodySize>5</baseBodySize>
+            <baseHealthScale>6.6</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>UltraHeavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+		   <Uranium>200</Uranium>
+		   <ShenZhuHeJi>85</ShenZhuHeJi>
+		</butcherProducts>
+      <comps>
+        <!-- <li Class="CompProperties_ProjectileInterceptor">
+          <radius>17.9</radius>
+		  <interceptGroundProjectiles>false</interceptGroundProjectiles>
+		  <interceptAirProjectiles>true</interceptAirProjectiles>
+          <color>(0.95, 0.35, 0.57)</color>
+          <reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+          <activeSound>BulletShield_Ambience</activeSound>
+          <drawWithNoSelection>True</drawWithNoSelection>
+          <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+          <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+        </li> -->
+		<li Class="SZ.Mech.CompProperties_SZ_Shield" >
+          <blocksRangedWeapons>false</blocksRangedWeapons>
+          <imitation>false</imitation>
+          <energyLossPerDamage>0.02</energyLossPerDamage>
+          <minDrawSize>4.45</minDrawSize>
+          <maxDrawSize>5.40</maxDrawSize>
+		  <drawOffset>(0,0,0.2)</drawOffset>
+		</li>
+        <li Class="SZ.Mech.CompProperties_AddMechHediff"></li>
+		<li Class="HitAct.CompProperties_PoJunColony" />
+		<li Class="SZ.Mech.CompProperties_HighHeatWave">
+          <radius>4.9</radius>
+        </li>
+      </comps>
+      <killedLeavingsPlayerHostile>
+        <!--玩家杀死敌对单位后掉落-->
+        <TianbingChip>1</TianbingChip>
+      </killedLeavingsPlayerHostile>
+      <modExtensions><!--能力变化忽略-->
+        <li Class="SZ.Mech.CapacityIgnoreExtension"></li>
+        <li Class="SZ.Mech.JumpExplosionExtension">
+          <damage>SZ_PoJunBomb</damage>
+          <damageAmount>30</damageAmount>
+          <range>4.9</range>
+        </li>
+		<li Class="SZ.Mech.PoJunDamageExt">
+          <damage>25</damage>
+          <penetration>1.05</penetration>
+        </li>
+      </modExtensions>
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_HeavenForgedBattlefieldDestroyer</defName>
+        <label>Heaven Forged Battlefield Destroyer</label>
+        <race>SZ_HeavenForgedBattlefieldDestroyer</race>
+        <combatPower>2000</combatPower>
+		<isBoss>true</isBoss>
+        <lifeStages>
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/HeavenForgedBattlefieldDestroyer</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>6.4</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>99999~99999</weaponMoney>
+        <weaponTags><!--可携带武器-->
+            <li>SZ_BossMelee</li>
+        </weaponTags>
+        <!--<apparelTags>
+        <li>SZ_Shields</li>
+      </apparelTags>-->
+      <abilities>
+        <li>SZJump</li>
+      </abilities>
+    </PawnKindDef>
+	
+	<!-- 太昊也是个boss-->
+	<!-- 远程武器在文件 ranged.xml 里 -->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_DragonA</defName>
+        <label>“Taihao”</label>
+		<description>The ultimate killing weapon of the celestiall mechanoid race, divided into two forms, the two different forms of Tai Hao have different skills and attack mechanisms. This is the first form of Taihao. \n\nTai Hao adopts the image of the "dragon" in the Shenzhou culture, which can give a strong psychological shock to the enemies in the Shenzhou colony. --According to the statistics of the Divine State Data Center of the Shining World, there are no more than ten colonies in the whole galaxy that can withstand one round of "Thunderjack" attack at full power.</description>
+        <statBases>
+            <MoveSpeed>1.0</MoveSpeed>
+            <ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+            <ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+            <ArmorRating_Heat>2</ArmorRating_Heat>
+			<IncomingDamageFactor>0.5</IncomingDamageFactor>
+			<PsychicSensitivity>0</PsychicSensitivity>
+			<BandwidthCost>99999</BandwidthCost>
+			<MaxHitPoints>25000</MaxHitPoints>
+        </statBases>
+        <tools>
+            <li>
+				<!-- 待编辑的近战攻击 -->
+                <label>tmp</label>
+                <capacities>
+                    <li>SZDragon</li>
+                </capacities>
+                <power>25.0</power>
+                <cooldownTime>0.4</cooldownTime>
+                <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+              <extraMeleeDamages>
+                  <li>
+                    <def>EMP</def>
+                    <amount>30</amount>
+                    <chance>0.15</chance>
+                  </li>
+                </extraMeleeDamages>
+            
+            </li>
+        </tools>
+        <race>
+            <body>TB_DragonA</body>
+            <!--<baseBodySize>12.8</baseBodySize>-->
+            <baseBodySize>97.2</baseBodySize>
+            <baseHealthScale>15</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>UltraHeavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+		   <Uranium>200</Uranium>
+		   <ShenZhuHeJi>50</ShenZhuHeJi>
+		</butcherProducts>
+		<comps>
+          <li Class="SZ.Mech.CompProperties_DragonShield">
+			<radius>20</radius>
+			<interceptAirProjectiles>true</interceptAirProjectiles>
+			<color>(0.88, 0.26, 0.43)</color>
+			<reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+			<activeSound>BulletShield_Ambience</activeSound>
+			<drawWithNoSelection>True</drawWithNoSelection>
+			<disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+			<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+          </li>
+          <li Class="SZ.Mech.CompProperties_GnomonGroup"></li><!--后日光环-->
+		  <li Class="CompProperties_TurretGun"><!--额外枪-->
+			<turretDef>Gun_DragonTurretA</turretDef>
+			<angleOffset>-90</angleOffset>
+		  </li>
+		  <li Class="CompProperties_CausesGameCondition">
+			<conditionDef>Flashstorm</conditionDef><!--闪电风暴定义-->
+			<worldRange>9999</worldRange>
+		  </li>
+          <li Class ="SZ.Mech.CompProperties_DraginToMode2"/><!--倒地既死亡，死亡转阶段-->
+		  <li Class="SZ.Mech.CompProperties_AddMechHediff"/>
+		</comps>
+      <!-- <modExtensions>
+        <li  Class="SZ.Mech.CapacityIgnoreExtension"></li>
+      </modExtensions> -->
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_DragonA</defName>
+        <label>“Taihao”</label>
+        <race>SZ_DragonA</race>
+        <combatPower>2000</combatPower>
+		<isBoss>true</isBoss>
+		<isGoodBreacher>true</isGoodBreacher>
+        <lifeStages>
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/Dragon_AA</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>7.2</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>99999~99999</weaponMoney>
+        <weaponTags><!--可携带武器-->
+            <li>SZ_DragonA</li>
+        </weaponTags>
+          <abilities>
+               <li>DragonFly</li>
+         </abilities>
+    </PawnKindDef>
+	
+	<!-- 二阶段 -->
+    <ThingDef ParentName="SZ_BaseHeavenForged">
+        <defName>SZ_DragonAB</defName>
+        <label>“Taihao”</label>
+		<description>The ultimate killing weapon of the celestiall mechanoid race, divided into two forms, the two different forms of Tai Hao have different skills and attack mechanisms. This is the second form of Tai Hao. \n\nAlthough still barely maintaining its dragon form, at this point Tai Hao had completely lost its dignity as a dragon, constantly releasing shocking electromagnetic waves from its coiled and wildly dancing body like a snake, seemingly wanting to die with the earth. In addition to the non-stop release of thunderbolts, the crazy dragon roar would also mobilize every nanomachine in the air, which would adsorb and invade the enemy's body at Tai Hao's call, and finally tear it apart.</description>
+        <statBases>
+            <MoveSpeed>5.0</MoveSpeed>
+            <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+            <ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+			<IncomingDamageFactor>1.5</IncomingDamageFactor>
+			<PsychicSensitivity>0</PsychicSensitivity>
+			<BandwidthCost>99999</BandwidthCost>
+			<MaxHitPoints>25000</MaxHitPoints>
+        </statBases>
+        <tools>
+            <li>
+				<!-- 待编辑的近战攻击 -->
+                <label>撞击</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>25.0</power>
+                <cooldownTime>0.2</cooldownTime>
+                <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+                <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+              <extraMeleeDamages>
+                  <li>
+                    <def>EMP</def>
+                    <amount>30</amount>
+                    <chance>0.5</chance>
+                  </li>
+                  <li>
+                    <def>Flame</def>
+                    <amount>2</amount>
+                    <chance>0.5</chance>
+                  </li>
+              </extraMeleeDamages>
+            </li>
+        </tools>
+        <race>
+            <body>TB_DragonAB</body>
+            <baseBodySize>97.2</baseBodySize>
+            <baseHealthScale>25</baseHealthScale>
+            <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+            <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+            <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+			<mechWeightClass>UltraHeavy</mechWeightClass>
+        </race>
+		<butcherProducts>
+		   <Uranium>250</Uranium>
+		   <ShenZhuHeJi>350</ShenZhuHeJi>
+		</butcherProducts>
+      <comps>
+        <li Class="SZ.Mech.CompProperties_DragonShield">
+          <radius>20</radius>
+          <interceptGroundProjectiles>true</interceptGroundProjectiles>
+		  <interceptAirProjectiles>true</interceptAirProjectiles>
+          <color>(0.88, 0.26, 0.43)</color>
+          <reactivateEffect>SZ_BulletShieldGenerator_Reactivate</reactivateEffect>
+          <activeSound>BulletShield_Ambience</activeSound>
+          <drawWithNoSelection>True</drawWithNoSelection>
+          <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+          <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+        </li>
+        <li Class ="CompProperties_CausesGameCondition">
+          <conditionDef>Flashstorm</conditionDef>
+          <!--闪电风暴定义-->
+          <worldRange>9999</worldRange>
+        </li>
+        <li><compClass>SZ.Mech.CompThunderRadius</compClass></li>
+        <li Class="SZ.Mech.CompProperties_InjuryRebound"><!--反伤-->
+          <extraDamages>
+            <li>
+              <def>EMP</def>
+              <amount>9</amount>
+            </li>
+            <li>
+              <def>Flame</def>
+              <amount>9</amount>
+            </li>
+          </extraDamages>
+        </li>
+      </comps>
+      <killedLeavingsPlayerHostile>
+        <!--玩家杀死敌对单位后掉落-->
+        <TaihaoChip>1</TaihaoChip>
+      </killedLeavingsPlayerHostile>
+      <!-- <modExtensions>
+        <li  Class="SZ.Mech.CapacityIgnoreExtension"></li>
+      </modExtensions> -->
+    </ThingDef>
+    <PawnKindDef ParentName="SZ_BaseHeavenForgedKind">
+        <defName>SZ_DragonAB</defName>
+        <label>“Taihao”</label>
+        <race>SZ_DragonAB</race>
+        <combatPower>2000</combatPower>
+		<isBoss>true</isBoss>
+		<isGoodBreacher>true</isGoodBreacher>
+        <lifeStages>
+            <li>
+                <bodyGraphicData>
+                    <texPath>Things/Pawn/HeavenForged/Dragon_AC</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>7.2</drawSize>
+                    <shadowData>
+                        <volume>(0.4, 0.8, 0.4)</volume>
+                    </shadowData>
+                </bodyGraphicData>
+            </li>
+        </lifeStages>
+        <weaponMoney>99999~99999</weaponMoney>
+        <weaponTags>
+          <li>SZ_DragonA</li>
+        </weaponTags>
+      <abilities>
+        <li>MechDie</li>
+        <li>DragonFly2</li>
+      </abilities>
+    </PawnKindDef>
+</Defs>

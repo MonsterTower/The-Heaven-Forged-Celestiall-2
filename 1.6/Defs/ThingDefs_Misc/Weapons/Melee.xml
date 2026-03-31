@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+
+  <ThingDef Name="SZ_MeleeLargeBase" ParentName="BaseWeapon" Abstract="True">
+    <techLevel>Ultra</techLevel>
+    <tradeNeverStack>true</tradeNeverStack>
+    <relicChance>0</relicChance>
+    <tradeability>None</tradeability>
+    <weaponTags>
+      <li>SZ_HeavenForged_Melee_Large</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Ultratech</li>
+      <li>Melee</li>
+    </weaponClasses>
+    <comps>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponMelee</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponMelee</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+      <!--<li>
+        <compClass>CompQuality</compClass>
+      </li>-->
+    </comps>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>true</burnableByRecipe>
+	<destroyOnDrop>true</destroyOnDrop>
+    <thingCategories>
+      <li>SZ_Future_Melee</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!--剑-->
+  <ThingDef ParentName="SZ_MeleeLargeBase">
+    <defName>SZ_Melee_PowerSword_Large</defName>
+    <label>Heaven Forged Power Sword</label>
+    <description>The weapon, cast using a mysterious forging method, blew away the hair. The ghostly red light seems to be warning those who dare to resist to give up their pointless struggle.</description>
+    <soundInteract>Interact_MonoSword</soundInteract>
+    <meleeHitSound>MeleeHit_MonoSword</meleeHitSound>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <statBases>
+      <MarketValue>2500</MarketValue>
+      <Mass>2</Mass>
+    </statBases>
+	<weaponTags Inherit="false">
+      <li>SZ_MeleeSword</li>
+    </weaponTags>
+    <graphicData>
+      <drawSize>1.3</drawSize>
+      <texPath>Things/Weapons/Melee/ImitationPowerSwordLarge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <!--<power>11</power>-->
+        <power>8</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <!--<power>24</power>-->
+        <power>18</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetration>0.6</armorPenetration>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <!--<power>12</power>-->
+        <power>8</power>
+        <cooldownTime>1.2</cooldownTime>
+        <armorPenetration>0.35</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <!--杖-->
+  <ThingDef ParentName="SZ_MeleeLargeBase">
+    <defName>SZ_Melee_EMPHammer_Large</defName>
+    <label>heaven forged power staff</label>
+    <description>A weapon forged using a mysterious forging method is indestructible. The eerie red light seemed to reveal the ghastly sight of a crushed head.</description>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <graphicData>
+      <drawSize>1.3</drawSize>
+      <texPath>Things/Weapons/Melee/ImitationEMPHammerLarge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>2700</MarketValue>
+      <Mass>3</Mass>
+    </statBases>
+	<weaponTags Inherit="false">
+      <li>SZ_MeleeStick</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <!--<power>9</power>-->
+        <power>6</power>
+        <cooldownTime>1.4</cooldownTime>
+        <armorPenetration>0.5</armorPenetration>
+      </li>
+      <li>
+        <label>head</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>SZHarmer</li>
+        </capacities>
+        <!--<power>30</power>-->
+        <power>25</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>3.4</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>EMP</def>
+            <amount>9</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!--动力锤-->
+  <ThingDef ParentName="SZ_MeleeLargeBase">
+    <defName>SZ_Melee_HeavenForgedHarmer_Large</defName>
+    <label>heaven forged harmer</label>
+    <description>...</description>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <graphicData>
+      <drawSize>2.1</drawSize>
+      <texPath>Things/Weapons/Melee/HeavenForgedHarmer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>2700</MarketValue>
+      <Mass>3</Mass>
+    </statBases>
+	<weaponTags Inherit="false">
+      <li>SZ_MeleeHarmer</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>0.5</armorPenetration>
+      </li>
+      <li>
+        <label>head</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>SZBreachHarmer</li>
+        </capacities>
+        <power>40</power>
+        <armorPenetration>0.9</armorPenetration>
+        <cooldownTime>4.8</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <!--动力戟-->
+  <ThingDef ParentName="SZ_MeleeLargeBase">
+    <defName>SZ_Melee_Halberd_Large</defName>
+    <label>heaven forged power halberd</label>
+    <description>The weapon, forged using a mysterious forging method, cut iron like clay. The ghostly red light seemed to prophesy the invincibility of the ancient Fleet.</description>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <graphicData>
+      <drawSize>2.4</drawSize>
+      <texPath>Things/Weapons/Melee/ImitationPowerHalberdLarge</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>3000</MarketValue>
+      <Mass>5</Mass>
+    </statBases>
+	<equippedStatOffsets>
+	   <MeleeHitChance>15</MeleeHitChance>
+    </equippedStatOffsets>
+	<weaponTags Inherit="false">
+      <li>SZ_MeleeHeavy</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>handle of a halberd</label>
+        <capacities>
+          <li>SZCleave</li>
+        </capacities>
+        <power>8</power>
+        <!--<power>12</power>-->
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>0.5</armorPenetration>
+        <chanceFactor>0.2</chanceFactor>
+
+      </li>
+      <li>
+        <label>combined spear</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>SZCleave</li>
+        </capacities>
+        <power>40</power>
+        <!--<power>56</power>-->
+        <armorPenetration>0.8</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+        <chanceFactor>0.6</chanceFactor>
+
+      </li>
+      <li>
+        <label>halberd last</label>
+        <capacities>
+          <li>SZCleave</li>
+        </capacities>
+        <power>28</power>
+        <!--<power>32</power>-->
+        <armorPenetration>0.65</armorPenetration>
+        <chanceFactor>0.4</chanceFactor>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZ_MeleeLargeBase">
+    <defName>SZ_Melee_BreakingArmyHalberd_Large</defName>
+    <label>Heaven forged Breaking-Army Halberd</label>
+    <description>A weapon forged using a mysterious forging method and held by the Heaven forged Battlefield destroyer, the Force Split Mountains. The icy halberd has already witnessed the destruction of countless radiant worlds with its owner, and now it wouldn't mind adding another.</description>
+    <soundInteract>Interact_ZeusHammer</soundInteract>
+    <meleeHitSound>MeleeHit_ZeusHammer</meleeHitSound>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <weaponTags>
+      <li>SZ_BossMelee</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <thingCategories>
+      <li>SZ_Boss_Melee</li>
+    </thingCategories>
+    <graphicData>
+      <drawSize>3.2</drawSize>
+      <texPath>Things/Weapons/Melee/神铸破军戟</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>3000</MarketValue>
+      <Mass>5</Mass>
+    </statBases>
+    <tools>
+      <!-- <li>
+        <label>handle of a halberd</label>
+        <capacities>
+          <li>SZBloodCleave</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>0.9</cooldownTime>
+        <armorPenetration>0.5</armorPenetration>
+        <chanceFactor>0.2</chanceFactor>
+
+      </li>
+      <li>
+        <label>combined spear</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>SZBloodCleave</li>
+        </capacities>
+        <power>55</power>
+        <armorPenetration>1.05</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+      <li>
+        <label>halberd last</label>
+        <capacities>
+          <li>SZBloodCleave</li>
+        </capacities>
+        <power>33</power>
+        <armorPenetration>0.75</armorPenetration>
+        <chanceFactor>0.4</chanceFactor>
+        <cooldownTime>1.6</cooldownTime>
+      </li> -->
+	  <li>
+        <label>combined spear</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>SZPoJun</li>
+        </capacities>
+        <power>55</power>
+        <armorPenetration>1.05</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>  

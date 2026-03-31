@@ -1,0 +1,18 @@
+<LanguageData>
+
+  <SZ_MagenticCrossbow.label>神铸磁弩</SZ_MagenticCrossbow.label>
+  <SZ_MagenticCrossbow.description>神铸射手使用的武器，通过磁力吸附产生巨大的穿透力量，常用于狙杀绝望奔逃的溃兵。</SZ_MagenticCrossbow.description>
+
+  <SZ_HeavyCrossbow.label>神铸重弩</SZ_HeavyCrossbow.label>
+  <SZ_HeavyCrossbow.description>射程远，穿透力强的重型远程武器，为神铸迅雷所用。就算没有直接命中，恐怖的爆炸也足以令周围的敌人肝胆俱裂。</SZ_HeavyCrossbow.description>
+
+  <SZ_RapidFireCrossbow.label>神铸连弩</SZ_RapidFireCrossbow.label>
+  <SZ_RapidFireCrossbow.description>射速快，伤害高的重型远程武器，为神铸迅雷所用。经过加速后抛洒出的电荷弹幕足以令装备最精良的部队无法抬头。</SZ_RapidFireCrossbow.description>
+
+  <SZ_DragonCannonA.label>雷劫</SZ_DragonCannonA.label>
+  <SZ_DragonCannonA.description>如同天雷一样的瞬间性爆炸伤害，再强大的防御单位也很难抵挡住这样的一次雷击。</SZ_DragonCannonA.description>
+
+  <SZ_DragonCannonAB.label>雷劫（二）</SZ_DragonCannonAB.label>
+  <SZ_DragonCannonAB.description>如同天雷一样的瞬间性爆炸伤害，再强大的防御单位也很难抵挡住这样的一次雷击。</SZ_DragonCannonAB.description>
+
+</LanguageData>

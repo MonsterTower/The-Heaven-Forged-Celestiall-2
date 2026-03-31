@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+ <ThingDef ParentName="ResourceBase">
+    <defName>ShenZhuHeJi</defName>
+    <label>Heaven forged alloy</label>
+    <description>One of the best alloys in terms of hardness and properties. The forging method of this alloy is mastered by the most mysterious group of ancient celestaill, and no one has mastered this mysterious technique yet. This alloy is usually obtained from the disintegration of celestiall mechanoids wrecks, and some mysterious merchant ships will also sell this material. \n\nThe heaven forged Alloy is suitable for making anything, whether as a building material or weaponry material, it can be sharpened into a sharp spear or forged into a strong shield. \n\nHeaven forged Alloy will fade its original red color and emit a green ethereal light after being recast into the Heavenly series of weapons, which is why imitation Divine Casting Weapons are different in color from the Mechanoids's Celestiall Weapons.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Resource/HeavenForgedAlloy</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <useHitPoints>false</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <uiIconScale>1.2</uiIconScale>
+    <statBases>
+      <MarketValue>35</MarketValue>
+      <Mass>0.5</Mass>
+      <StuffPower_Armor_Sharp>1.75</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.8</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>0.75</StuffPower_Armor_Heat>
+      <StuffPower_Insulation_Cold>10</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>50</StuffPower_Insulation_Heat>
+      <SharpDamageMultiplier>1.25</SharpDamageMultiplier>
+      <BluntDamageMultiplier>1.35</BluntDamageMultiplier>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+   <stackLimit>500</stackLimit>
+   <deepCommonality>0</deepCommonality>
+   <deepCountPerPortion>70</deepCountPerPortion>
+   <deepLumpSizeRange>0</deepLumpSizeRange>
+   <burnableByRecipe>false</burnableByRecipe>
+   <smeltable>true</smeltable>
+   <possessionCount>40</possessionCount>
+    <stuffProps>
+      <stuffAdjective>Heaven forged alloy</stuffAdjective>
+      <categories>
+        <li>Metallic</li>
+      </categories>
+      <appearance>Metal</appearance>
+      <commonality>0.05</commonality>
+      <constructEffect>ConstructMetal</constructEffect>
+      <color>(80,84,91)</color>
+      <!-- <soundImpactStuff>BulletImpact_Metal</soundImpactStuff> -->
+      <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
+      <statOffsets>
+        <Beauty>7</Beauty>
+        <Cleanliness>3</Cleanliness>
+      </statOffsets>
+      <statFactors>
+        <MaxHitPoints>4.5</MaxHitPoints>
+        <Beauty>2.2</Beauty>
+        <Flammability>0</Flammability>
+        <WorkToMake>1.2</WorkToMake>
+        <WorkToBuild>1.2</WorkToBuild>
+        <MeleeWeapon_CooldownMultiplier>0.55</MeleeWeapon_CooldownMultiplier>
+      </statFactors>
+    </stuffProps>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+   <allowedArchonexusCount>100</allowedArchonexusCount>
+  </ThingDef>
+ <ThingDef ParentName="RockBase">
+    <defName>MineableShenZhuHeJi</defName>
+    <label>Mineable heaven forged alloy</label>
+    <description>The ore that is buried under pressure can be mined for heaven forged alloys.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(139,10,80)</color>
+      <colorTwo>(139,10,80)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>7500</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>ShenZhuHeJi</mineableThing>
+      <mineableYield>10</mineableYield>
+      <mineableScatterCommonality>0.001</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>2~8</mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="MechResourceBase">
+    <defName>TianbingChip</defName>
+    <label>Alkaid Chip</label>
+    <description>The chip taken out from the throat of the heaven forged battlefield destroyer is light but surprisingly tough. \n\nAlkaid, the seventh star of the Big Dipper, also known as the "broken army". He is a man who is able to break through the battlefield, but he is not immune to losing soldiers and generals.</description>
+    <graphicData>
+      <texPath>Things/Item/先古天兵芯片_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+     <comps>
+      <li Class="CompProperties_CompAnalyzableUnlockResearch">
+        <analysisID>2630166313</analysisID>
+        <requiresMechanitor>true</requiresMechanitor>
+
+        <!-- Analyzable -->
+
+        <analysisDurationHours>0.5</analysisDurationHours>
+        <destroyedOnAnalyzed>false</destroyedOnAnalyzed>
+        <completedLetterLabel> chip studied: {RESEARCH} unlocked</completedLetterLabel>
+        <completedLetter>By studying the  chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology.</completedLetter>
+        <completedLetterDef>PositiveEvent</completedLetterDef>
+
+        <!-- Interactable -->
+
+        <activateTexPath>UI/Icons/Study</activateTexPath>
+
+        <activateLabelString>Analyze...</activateLabelString>
+        <activateDescString>Analyze the Alkaid chip</activateDescString>
+        <jobString>Analyze Alkaid chip</jobString>
+        <guiLabelString>Choose who should analyze this</guiLabelString>
+        <inspectString>Can be analyzed by a colonist.</inspectString>
+
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>false</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetControlledPawns>true</onlyTargetControlledPawns>
+        </targetingParameters>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="MechResourceBase">
+    <defName>TaihaoChip</defName>
+    <label>core of the thunderbolt</label>
+    <description>The core taken out of the dragon's mouth is crystal clear and still emits high heat. \n\nTaihao, Fuxi's, originated from "Chaos", and its archetype is also the chaotic energy at the beginning of the world. At the beginning of heaven and earth, the thunder roared down, opening up everything and destroying everything at the same time. The tide rises and falls, and the changes continue.</description>
+    <graphicData>
+      <texPath>Things/Item/雷劫核心_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Flammability>0</Flammability>
+	  <MaxHitPoints>25000</MaxHitPoints>
+    </statBases>
+      <comps>
+      <li Class="CompProperties_CompAnalyzableUnlockResearch">
+        <analysisID>1630424314</analysisID>
+        <requiresMechanitor>true</requiresMechanitor>
+
+        <!-- Analyzable -->
+
+        <analysisDurationHours>0.5</analysisDurationHours>
+        <destroyedOnAnalyzed>false</destroyedOnAnalyzed>
+        <completedLetterLabel> chip studied: {RESEARCH} unlocked</completedLetterLabel>
+        <completedLetter>By studying the  chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology.</completedLetter>
+        <completedLetterDef>PositiveEvent</completedLetterDef>
+
+        <!-- Interactable -->
+
+        <activateTexPath>UI/Icons/Study</activateTexPath>
+
+        <activateLabelString>Analyze...</activateLabelString>
+        <activateDescString>Analyze the core of the thunderbolt</activateDescString>
+        <jobString>Analyze core of the thunderbolt</jobString>
+        <guiLabelString>Choose who should analyze this</guiLabelString>
+        <inspectString>Can be analyzed by a colonist.</inspectString>
+
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>false</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetControlledPawns>true</onlyTargetControlledPawns>
+        </targetingParameters>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <Mech_Die.label>死劫</Mech_Die.label>
+    <Mech_Die.description>疯狂的龙吼调动着空气中的每一台纳米机械，它们会在太昊的号召下吸附并入侵敌人的身体，最后将其四分五裂。</Mech_Die.description>
+  
+    <Mech_Hediff.label>天兵机械再生装置</Mech_Hediff.label>
+    <Mech_Hediff.description>天兵机械族自带的机械体再生装置，内置了数个适合机械体使用的再生组装纳米机器人，它们会自动检测机械体的受损情况并迅速组装修复受损零件，在再生装置的帮助下机械族每秒都会自动恢复耐久。</Mech_Hediff.description>
+
+    <Command_Range.label>太昊-控制范围增强</Command_Range.label>
+    <Command_Range.description>己方机械师获得了太昊的信息感知系统的帮助，对机械体的控制范围大大增加。</Command_Range.description>
+
+    <SZ_Gnomon.label>继晷</SZ_Gnomon.label>
+    <SZ_Gnomon.description>太昊释放出装置内的特殊附着纳米机器人并传播到每个天兵机械体身上，受到增益的机械体移动速度，近战和远程命中率大大提高，同时纳米机器人特殊的绝缘装置会使得机械体免疫雷击。</SZ_Gnomon.description>
+
+    <SZ_PoZhenHitAct.label>破阵强化系统激活</SZ_PoZhenHitAct.label>
+    <SZ_PoZhenHitAct.description>破阵在受到伤害后会激活强化系统，降低自身的承伤系数和增加移动速度，停止受到攻击三秒后解除。</SZ_PoZhenHitAct.description>
+
+    <SZ_XunLeiAct.label>迅雷强化系统激活</SZ_XunLeiAct.label>
+    <SZ_XunLeiAct.description>神铸迅雷在进入作战状态后会激活强化系统，增强命中率和缩短远程冷却时间。</SZ_XunLeiAct.description>
+	
+	<SZ_PoJunHitAct.label>破军强化系统激活</SZ_PoJunHitAct.label>
+    <SZ_PoJunHitAct.description>破军在受到伤害后会激活强化系统，降低自身的承伤系数和增加移动速度，停止受到攻击三秒后解除。</SZ_PoJunHitAct.description>
+
+
+</LanguageData>

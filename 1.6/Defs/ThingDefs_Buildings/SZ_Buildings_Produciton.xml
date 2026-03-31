@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>SZ_ShenZhuBench</defName>
+    <label>Prehistoric assembly bench</label>
+    <description>The Heaven forged advanced assembly table which has been improved and designed by Sanguine Technology has a smaller footprint and faster working speed, colonizers are not only able to process parts on it, but also able to make imitation Heaven forged equipment, it is a very practical and advanced manufacturing facility. \n\nThe Heaven forged assembly table is designed with a silver - fiberglass coating, capable of achieving the effect of setting fire and water, and at the same time giving people a unique look and feel from the future technology.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>25</pathCost>
+    <statBases>
+      <Beauty>30</Beauty>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>7000</WorkToBuild>
+      <Flammability>0</Flammability>
+      <WorkTableWorkSpeedFactor>1.25</WorkTableWorkSpeedFactor>
+      <Cleanliness>10</Cleanliness>
+    </statBases>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <size>(5,2)</size>
+    <costList>
+      <Plasteel>40</Plasteel>
+      <Silver>200</Silver>
+      <Steel>250</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>ToolCabinet</li>
+        </linkableFacilities>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+         <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <recipes>
+      <li>Make_ComponentIndustrial</li>
+      <li>Make_ComponentSpacer</li>
+      <li>Make_ShenZhuHeJi</li>
+    </recipes>
+    <graphicData>
+      <texPath>Buildings/ZhuangPeiTai/ZhuangPeiTai</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(7,4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>false</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+    </building>
+    <fillPercent>0.5</fillPercent>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>SZ_Furniture</designationCategory>
+    <surfaceType>Item</surfaceType>
+    <designationHotKey>Misc12</designationHotKey>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>SZ_XianBing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>SZ_DanFurnace</defName>
+    <thingClass>Building_WorkTable_HeatPush</thingClass>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <!-- <thingClass>Building_WorkTable_HeatPushChangeGraphic</thingClass> -->
+    <!--电炉-->
+    <label>Imitation Pill Furnace</label>
+    <description>The Elixir Furnace built according to the latest construction method after being cracked through the Ancient Technology, although its appearance is no different from the Taoist Alchemy Furnace of the Ancient Divine Region, it is able to help the colonizers to create the most powerful Shining Era Elixir by using the medicine guide and other materials! \n\n Under the effect of the imitation alchemy furnace, any crazy fantasies could be transformed into reality.</description>
+    <graphicData>
+      <texPath>Buildings/DanFurnace/SZ_DanFurnace</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(4.2,4.2)</drawSize>
+	  <drawOffset>(0,0,0.15)</drawOffset>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <!--<castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>-->
+    <constructEffect>ConstructMetal</constructEffect>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <useHitPoints>True</useHitPoints>
+    <statBases>
+      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>1080</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <size>(3,3)</size>
+    <designationCategory>SZ_Furniture</designationCategory>
+    <uiOrder>2110</uiOrder>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>True</hasInteractionCell>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset><!--交互单元格偏移-->
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <inspectorTabs><!--检查器选项卡-->
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <!--<isMealSource>true</isMealSource>-->
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <paintable>true</paintable><!--可涂漆的？-->
+      <heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
+    </building>
+    <designationHotKey>Misc8</designationHotKey>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities"><!--收设施影响-->
+        <linkableFacilities>
+          <li>ToolCabinet</li>
+        </linkableFacilities>
+      </li>
+	  <li Class="HitAct.CompProperties_WorkingDraw">
+        <graphicData>
+          <texPath>Buildings/DanFurnace/SZ_DanFurnaceWorking</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(4.2,4.2)</drawSize>
+        </graphicData>
+      </li>
+      <!-- <li Class="CompProperties_WorkGraphic">
+        <graphicData>
+          <texPath>Buildings/DanFurnace/SZ_DanFurnaceWorking</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(4.2,4.2)</drawSize>
+        </graphicData>
+      </li> -->
+      <!--<li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>350</basePowerConsumption>
+      </li>-->
+      <!--<li Class="CompProperties_Flickable"/>-->
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_HeatPusher">
+        <!--热推进-->
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>3</heatPerSecond>
+      </li>
+    </comps>
+	<recipes>
+      <li>Make_InediaDan</li>
+      <li>Make_InediaDanPack</li>
+    </recipes>
+    <placeWorkers><!--安置工人-->
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>SZ_XianBing2</li>
+    </researchPrerequisites>
+	<tickerType>Normal</tickerType>
+  </ThingDef>
+
+<!--敌方电炉-->
+  <ThingDef ParentName="BuildingBase"><!--<thingClass>Building_Crate</thingClass>-->
+    <defName>SZ_TianbingDanFurnace</defName>
+    <thingClass>SZ.Mech.Building_CrateAwake</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    
+    <!--<designationCategory>SZ_FurnitureTest</designationCategory>-->
+    <!--古代人休眠仓-->
+    <label>celestial army elixir furnace</label>
+    <description>The elixir furnace located in the ruins of the celestiall exudes a strange red glow, and according to the information provided by some divine merchant ships, this elixir furnace contains a large amount of secrets about elixir formulas, so if we can spend some time cracking it, I believe that creating advanced elixirs won't be a problem. \n\nWhen cracking it will attract attacks from the surrounding mechanoids, please be prepared to meet them!</description>
+    <containedPawnsSelectable>true</containedPawnsSelectable>
+    <graphicData>
+      <texPath>Buildings/DanFurnace/神铸制丹炉A-1_画板 1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4.2,4.2)</drawSize>
+	  <drawOffset>(0,0,0.15)</drawOffset>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+      <!--<shadowData>
+        <volume>(0.83, 0.3, 1.7)</volume>
+      </shadowData>-->
+    </graphicData>
+    <fillPercent>0.5</fillPercent>
+    <blockWind>true</blockWind>
+    <canOverlapZones>false</canOverlapZones>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+    </statBases>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset><!--交互单元偏移-->
+    <building>
+      <openingStartedSound>CrateOpeningStarted</openingStartedSound>
+    </building>
+    <comps>
+      <li Class="CompProperties_EmptyStateGraphic">
+        <graphicData>
+          <texPath>Buildings/DanFurnace/神铸制丹炉A-2_画板 1</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(4.2, 4.2)</drawSize>
+		  <drawOffset>(0,0,0.15)</drawOffset>
+        </graphicData>
+      </li>
+      <!--<li Class="CompProperties_ThrownFleckEmitter">--><!--微光发射器？--><!--
+        <fleck>TerminalScreenLensFlare</fleck>
+        <offsetMin>(-0.3,0,-0.7)</offsetMin>
+        <offsetMax>(0.3,0,-0.7)</offsetMax>
+        <emissionInterval>90</emissionInterval>
+        <scale>1~1.1</scale>
+        <colorA>(239,133,50,255)</colorA>
+        <colorB>(239,133,50,255)</colorB>
+      </li>-->
+      <li Class="CompProperties_Glower"><!--发光？-->
+        <glowRadius>3</glowRadius>
+        <glowColor>(239,133,50,0)</glowColor>
+      </li>
+    </comps>
+    <tickerType>Normal</tickerType>
+  </ThingDef>
+</Defs>

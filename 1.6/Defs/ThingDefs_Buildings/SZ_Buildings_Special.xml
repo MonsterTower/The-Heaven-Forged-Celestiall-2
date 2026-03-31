@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>SZ_VanometricPowerCell</defName>
+    <label>Shenzhou Vanometric Power Cell</label>
+    <description>Adopting the celestiall's oldest power storage technology to build the void battery, it can store a large amount of electricity, due to its unique material, the Vanometric Power Cell is immune to the effects of solar flares, and if it is in a state of damage, the repair robots inside the battery will automatically activate and repair the damaged location.</description>
+    <graphicData>
+      <texPath>Buildings/PowerCell/SZPowerCell</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5.5, 5.5)</drawSize>
+	  <drawOffset>(0,0,0.2)</drawOffset>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <pathCost>42</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <passability>PassThroughOnly</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <thingCategories>
+      <li>BuildingsSpecial</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>2000</MarketValue>
+	  <WorkToBuild>4000</WorkToBuild>
+      <MaxHitPoints>400</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <size>(2, 2)</size>
+    <costList>
+      <SZ_VanometricPowerCell_Item>1</SZ_VanometricPowerCell_Item>
+	  <Plasteel>75</Plasteel>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlant</compClass>
+        <basePowerConsumption>-4000</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(109,225,191,0)</glowColor>
+      </li>
+    </comps>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <tradeability>Sellable</tradeability>
+    <tradeTags>
+      <li>ExoticBuilding</li>
+    </tradeTags>
+	<designationCategory>SZ_Furniture</designationCategory>
+	<researchPrerequisites>
+      <li>SZ_XianBing3</li>
+    </researchPrerequisites>
+  </ThingDef>
+  
+  <ThingDef ParentName="ResourceBase">
+    <defName>SZ_VanometricPowerCell_Item</defName>
+    <label>Shenzhou Vanometric Power Cell</label>
+    <description>Adopting the celestiall's oldest power storage technology to build the void battery, it can store a large amount of electricity, due to its unique material, the Vanometric Power Cell is immune to the effects of solar flares, and if it is in a state of damage, the repair robots inside the battery will automatically activate and repair the damaged location. \n\nThe Vanometric Power Cell is also one of the necessary materials for the imitation of the "Tai Hao".</description>
+    <graphicData>
+      <texPath>Buildings/PowerCell/SZPowerCell_Item</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>20</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MarketValue>2000</MarketValue>
+      <MaxHitPoints>400</MaxHitPoints>
+	  <WorkToMake>15000</WorkToMake>
+      <Mass>10</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+	<recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SZ_ShenZhuBench</li>
+      </recipeUsers>
+    </recipeMaker>
+	<costList>
+    <ShenZhuHeJi>100</ShenZhuHeJi>
+	  <Uranium>200</Uranium>
+	  <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <thingCategories>
+      <li>Items</li>
+    </thingCategories>
+    <tradeability>Sellable</tradeability>
+    <techLevel>Ultra</techLevel>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+	<comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(109,225,191,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

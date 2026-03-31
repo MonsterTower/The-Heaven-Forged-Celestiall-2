@@ -1,0 +1,24 @@
+<LanguageData>
+
+  <SZ_HeavenForgedRangerImitation.label>仿制神铸轻车</SZ_HeavenForgedRangerImitation.label>
+  <SZ_HeavenForgedRangerImitation.description>通过天兵机械族数据解密仿制而成的机械体，它较好地继承了前天兵机械族单位的技能和属性，为殖民者所用。原本用于操作精密武器的双手也可以被用于从事生产活动，充分发扬了殖民者的种田精神。</SZ_HeavenForgedRangerImitation.description>
+  <SZ_HeavenForgedRangerImitation.comps.0.toggleLabelKey>切换武器</SZ_HeavenForgedRangerImitation.comps.0.toggleLabelKey>
+  <SZ_HeavenForgedRangerImitation.comps.0.toggleDescKey>切换成该武器。</SZ_HeavenForgedRangerImitation.comps.0.toggleDescKey>
+
+  <SZ_HeavenForgedMarksmanImitation.label>仿制神铸射手</SZ_HeavenForgedMarksmanImitation.label>
+  <SZ_HeavenForgedMarksmanImitation.description>通过天兵机械族数据解密仿制而成的机械体，它较好地继承了前天兵机械族单位的技能和属性，为殖民者所用。原本用于操作精密武器的双手也可以被用于从事生产活动，充分发扬了殖民者的种田精神。</SZ_HeavenForgedMarksmanImitation.description>
+
+  <SZ_HeavenForgedPositionDestroyerImitation.label>仿制神铸破阵</SZ_HeavenForgedPositionDestroyerImitation.label>
+  <SZ_HeavenForgedPositionDestroyerImitation.description>通过天兵机械族数据解密仿制而成的重型机械体，它较好地继承了前天兵机械族单位的技能和属性。这样的庞然大物具有很强的作战能力，在殖民地战斗中扮演着重要的角色。</SZ_HeavenForgedPositionDestroyerImitation.description>
+
+  <SZ_HeavenForgedThunderImitation.label>仿制神铸迅雷</SZ_HeavenForgedThunderImitation.label>
+  <SZ_HeavenForgedThunderImitation.description>通过天兵机械族数据解密仿制而成的重型机械体，它较好地继承了前天兵机械族单位的技能和属性。这样的庞然大物具有很强的作战能力，在殖民地战斗中扮演着重要的角色。</SZ_HeavenForgedThunderImitation.description>
+  <SZ_HeavenForgedThunderImitation.comps.0.toggleLabelKey>切换武器</SZ_HeavenForgedThunderImitation.comps.0.toggleLabelKey>
+  <SZ_HeavenForgedThunderImitation.comps.0.toggleDescKey>切换成该武器。</SZ_HeavenForgedThunderImitation.comps.0.toggleDescKey>
+
+  <SZ_HeavenForgedBattlefieldDestroyerImitation.label>仿制神铸破军</SZ_HeavenForgedBattlefieldDestroyerImitation.label>
+  <SZ_HeavenForgedBattlefieldDestroyerImitation.description>通过天兵机械族数据解密仿制而成的机械族将军，和原机械族一样，它可以使用独特的技能以击退来犯的敌人，捍卫殖民地。而他的智能则暂时被封存了起来，可能在未来某些时刻需要的时候才会被激活。</SZ_HeavenForgedBattlefieldDestroyerImitation.description>
+
+  <SZ_DragonB.label>仿制太昊</SZ_DragonB.label>
+  <SZ_DragonB.description>即便是仿制出来的太昊也依旧具有不可阻挡的力量，它可以一如既往地使用技能，腾云驾雾，不费吹灰之力地消灭所有被标记的敌人。\n\n如果你好奇的话还可以摸摸它的头或角，它会很顺从的。</SZ_DragonB.description>
+</LanguageData>

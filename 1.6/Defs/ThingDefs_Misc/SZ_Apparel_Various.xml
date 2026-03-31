@@ -1,0 +1,466 @@
+<Defs>
+
+  <!-- 破军盔甲 -->
+  <ThingDef Name="SZPowerArmorBase" ParentName="ArmorMachineableBase" Abstract="true">
+    <techLevel>Spacer</techLevel>
+	<description>破军盔甲...</description>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>SZ_XianBing2</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SZ_ShenZhuBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <uiIconScale>1.25</uiIconScale>
+	<costList Inherit="false">
+      <ShenZhuHeJi>75</ShenZhuHeJi>
+	  <Uranium>180</Uranium>
+	  <ComponentSpacer>6</ComponentSpacer>
+      <Plasteel>120</Plasteel>
+	  <TianbingChip>1</TianbingChip>
+    </costList>
+    <statBases>
+      <WorkToMake>150000</WorkToMake>
+      <MaxHitPoints>400</MaxHitPoints>
+      <Mass>25</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.2</ArmorRating_Heat>
+      <Insulation_Cold>48</Insulation_Cold>
+      <Insulation_Heat>36</Insulation_Heat>
+      <EquipDelay>17</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.2</MoveSpeed>
+	  <PainShockThreshold>0.25</PainShockThreshold>
+	  <Flammability>-1</Flammability>
+	  <CarryingCapacity>80</CarryingCapacity>
+	  <ToxicResistance>1</ToxicResistance>
+	  <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+	  <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+	  <MeleeHitChance>4</MeleeHitChance>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <apparel>
+	  <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <bodyPartGroups Inherit="false">
+	    <li>FullHead</li>
+		<li>UpperHead</li>
+		<li>Torso</li>
+		<li>Neck</li>
+		<li>Shoulders</li>
+		<li>Arms</li>
+		<li>Legs</li>
+      </bodyPartGroups>
+	  <!-- <shellCoversHead>true</shellCoversHead> -->
+      <layers>
+	    <li>Overhead</li>
+	    <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+		<li>Royal</li>
+		<li>PrestigeCombatGear</li>
+      </tags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+    </apparel>
+    <verbs>
+      <li>
+        <verbClass>HitAct.Verb_JumpExplosion</verbClass>
+        <label>Leap smash</label>
+        <violent>false</violent>
+        <commandIcon>UI/Abilities/SZ_JumpUI</commandIcon>
+        <range>30</range>
+        <hasStandardCommand>true</hasStandardCommand>
+        <onlyManualCast>True</onlyManualCast>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <warmupTime>0.5</warmupTime>
+        <warmupEffecter>JumpWarmupEffect</warmupEffecter>
+        <requireLineOfSight>true</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>false</canTargetPawns>
+          <canTargetBuildings>false</canTargetBuildings>
+        </targetParams>
+      </li>
+      <!--<li>
+        <verbClass>SZ.Mech.Verb_DragonFly</verbClass>
+        <label>flyWorld</label>
+        <commandIcon>UI/Abilities/Fly</commandIcon>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <targetable>false</targetable>
+        --><!--是否有目标--><!--
+        <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+        --><!--非中断自投--><!--
+        <onlyManualCast>True</onlyManualCast>
+        --><!--仅手动铸造--><!--
+      </li>-->
+    </verbs>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable">
+        <maxCharges>1</maxCharges>
+        <replenishAfterCooldown>true</replenishAfterCooldown>
+        <baseReloadTicks>2000</baseReloadTicks>
+        <soundReload>Standard_Reload</soundReload>
+        <hotKey>Misc4</hotKey>
+        <!--<chargeNoun>smokepop</chargeNoun>-->
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+    </comps>
+	<modExtensions>
+      <li Class="VEF.Apparels.ApparelExtension">
+		<hideHead>true</hideHead>
+	  </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZPowerArmorBase">
+    <defName>PJArmorL</defName>
+    <label>Imitation Battlefield destroyer armor (large)</label>
+    <description>Heavy gauge replica Battlefield destroyer armor provides heavy protection. The wearer can initiate a leaping ground slam similar to the heaven forged Battlefield destroyer with the aid of powerful leg mechanics.</description>
+    <graphicData>
+      <texPath>Things/Armor/PJArmor_L</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/PJArmor_L</wornGraphicPath>
+      <drawData>
+      <scale>1.1</scale>
+      </drawData>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="SZPowerArmorBase">
+    <defName>PJArmorM</defName>
+    <label>Imitation Battlefield destroyer armor (medium)</label>
+    <description>A medium-sized replica of the Battlefield destroyer armor that balances defensive performance with mobility. The wearer can initiate a leaping ground slam similar to the heaven forged Battlefield destroyer with the aid of powerful leg mechanics.</description>
+    <graphicData>
+      <texPath>Things/Armor/PJArmor_M</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/PJArmor_M</wornGraphicPath>
+      <drawData>
+      <scale>1.1</scale>
+      </drawData>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>116</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="SZPowerArmorBase">
+    <defName>PJArmorS</defName>
+    <label>Imitation Battlefield destroyer armor (small)</label>
+    <description>A small-sized replica of Battlefield destroyer armor suitable for use by a mechanoid in mobile combat. The wearer can initiate a leaping ground slam similar to the heaven forged Battlefield destroyer with the aid of powerful leg mechanics.</description>
+    <graphicData>
+      <texPath>Things/Armor/PJArmor_S</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/PJArmor_S</wornGraphicPath>
+      <drawData>
+		<dataWest>
+		  <offset>(-0.05,0,0)</offset>
+		  <layer>21</layer>
+		</dataWest>
+		<dataEast>
+		  <offset>(0.05,0,0)</offset>
+		</dataEast>
+		<dataNorth>
+		  <offset>(0,0,0)</offset>
+		</dataNorth>
+		<dataSouth>
+		  <offset>(0,0,0)</offset>
+		</dataSouth>
+      </drawData>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>117</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  
+  <!-- 龙盔甲 -->
+  <ThingDef Name="SZDragonArmorBase" ParentName="ArmorMachineableBase" Abstract="true">
+    <techLevel>Spacer</techLevel>
+    <tickerType>Normal</tickerType>
+	<description>龙盔甲...</description>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>18</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SZ_ShenZhuBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <uiIconScale>1.25</uiIconScale>
+	<costList Inherit="false">
+      <ShenZhuHeJi>200</ShenZhuHeJi>
+	  <Uranium>400</Uranium>
+	  <ComponentSpacer>8</ComponentSpacer>
+	  <TianbingChip>4</TianbingChip>
+    </costList>
+    <statBases>
+      <WorkToMake>150000</WorkToMake>
+      <MaxHitPoints>980</MaxHitPoints>
+      <Mass>16</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.5</ArmorRating_Heat>
+      <Insulation_Cold>36</Insulation_Cold>
+      <Insulation_Heat>36</Insulation_Heat>
+      <EquipDelay>12</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>1.5</MoveSpeed>
+	  <Flammability>-1</Flammability>
+	  <CarryingCapacity>80</CarryingCapacity>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>ApparelArmor</li>
+    </thingCategories>
+    <verbs>
+      <li>
+        <verbClass>SZ.Mech.Verb_DragonFly</verbClass>
+        <label>fly(World)</label>
+        <commandIcon>UI/Abilities/Fly</commandIcon>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <targetable>false</targetable>
+        <!--是否有目标-->
+        <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+        <!--非中断自投-->
+        <onlyManualCast>True</onlyManualCast>
+        <!--仅手动铸造-->
+      </li>
+      <li>
+        <verbClass>SZ.Mech.Verb_DragonFlyMap</verbClass>
+        <label>fly(Map)</label>
+        <commandIcon>UI/Abilities/Fly</commandIcon>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <targetable>false</targetable>
+        <!--是否有目标-->
+        <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+        <!--非中断自投-->
+        <onlyManualCast>True</onlyManualCast>
+        <!--仅手动铸造-->
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CompProperties_ApparelReloadable">
+        <maxCharges>1</maxCharges>
+        <replenishAfterCooldown>true</replenishAfterCooldown>
+        <baseReloadTicks>2000</baseReloadTicks>
+        <soundReload>Standard_Reload</soundReload>
+        <hotKey>Misc4</hotKey>
+        <!--<chargeNoun>smokepop</chargeNoun>-->
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+    </comps>
+    <apparel>
+      <bodyPartGroups Inherit="false">
+		<li>Torso</li>
+		<li>Neck</li>
+		<li>Shoulders</li>
+		<li>Arms</li>
+		<li>Legs</li>
+      </bodyPartGroups>
+      <layers>
+	    <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>Mechlord</li>
+        <li>Royal</li>
+        <li>PrestigeCombatGear</li>
+      </tags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZDragonArmorBase">
+    <defName>THArmorL</defName>
+    <label>Imitation Phoenix Scale Armor (Large)</label>
+    <description>Imitating the structure of Tai Hao's scales, the battle suit was crafted to provide powerful protection without losing its lightness and aesthetics. The radiant light quietly told of its owner's great deeds of defeating the Ancient Celestiall.</description>
+    <graphicData>
+      <texPath>Things/Armor/THArmor_L</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/THArmor_L</wornGraphicPath>
+      <drawData>
+		<scale>1.7</scale>
+		<dataWest>
+		  <offset>(0,0,0.05)</offset>
+		  <layer>21</layer>
+		</dataWest>
+		<dataEast>
+		  <offset>(0,0,0.05)</offset>
+		</dataEast>
+		<dataNorth>
+		  <offset>(0,0,0.05)</offset>
+		</dataNorth>
+		<dataSouth>
+		  <offset>(0,0,0.05)</offset>
+		</dataSouth>
+      </drawData>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>118</displayPriority>
+    </recipeMaker>
+	<modExtensions>
+    <li  Class="SZ.Mech.DragonFlyExtension">
+      <activeDropPodFly>SZ_Fly</activeDropPodFly>
+      <dropPodIncomingFly>DropPodIncomingFlyA</dropPodIncomingFly>
+      <dropPodLeavingFly>DropPodLeavingFlyA</dropPodLeavingFly>
+    </li>
+	</modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="SZDragonArmorBase">
+    <defName>THArmorS</defName>
+    <label>Imitation Phoenix Scale Armor (Small)</label>
+    <description>Imitating the structure of Tai Hao's scales, the battle suit was crafted to provide powerful protection without losing its lightness and aesthetics. The radiant light quietly told of its owner's great deeds of defeating the Ancient Celestiall.</description>
+    <graphicData>
+      <texPath>Things/Armor/THArmor_S</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/THArmor_S</wornGraphicPath>
+      <drawData>
+		<scale>1.7</scale>
+		<dataWest>
+		  <offset>(0,0,0.05)</offset>
+		  <layer>21</layer>
+		</dataWest>
+		<dataEast>
+		  <offset>(0,0,0.05)</offset>
+		</dataEast>
+		<dataNorth>
+		  <offset>(0,0,0.05)</offset>
+		</dataNorth>
+		<dataSouth>
+		  <offset>(0,0,0.05)</offset>
+		</dataSouth>
+      </drawData>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>119</displayPriority>
+    </recipeMaker>
+	<modExtensions>
+    <li  Class="SZ.Mech.DragonFlyExtension">
+      <activeDropPodFly>SZ_Fly</activeDropPodFly>
+      <dropPodIncomingFly>DropPodIncomingFlyA</dropPodIncomingFly>
+      <dropPodLeavingFly>DropPodLeavingFlyA</dropPodLeavingFly>
+    </li>
+	</modExtensions>
+  </ThingDef>
+  
+  <!-- 龙头饰 -->
+  <ThingDef Name="THArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+	<description>龙头饰...</description>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>SZ_XianBing3</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>18</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SZ_ShenZhuBench</li>
+      </recipeUsers>
+    </recipeMaker>
+	<equippedStatOffsets>
+	  <MechBandwidth>300</MechBandwidth>
+	  <ShootingAccuracyPawn>20</ShootingAccuracyPawn>
+	  <MechRepairSpeed>2</MechRepairSpeed>
+	  <MechFormingSpeed>2</MechFormingSpeed>
+    </equippedStatOffsets>
+    <statBases>
+      <WorkToMake>52500</WorkToMake>
+      <MaxHitPoints>680</MaxHitPoints>
+      <Mass>2</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>1.2</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.6</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>2</Insulation_Heat>
+      <EquipDelay>6</EquipDelay>
+    </statBases>
+    <costList>
+      <ShenZhuHeJi>300</ShenZhuHeJi>
+	  <Uranium>400</Uranium>
+	  <ComponentSpacer>28</ComponentSpacer>
+	  <TianbingChip>4</TianbingChip>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PrestigeCombatGear</li>
+      </tags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="THArmorHelmetBase">
+    <defName>THHelmet</defName>
+	<label>Imitation Phoenix Crown (A)</label>
+    <description>Looking and feeling like a vicious black dragon, it exudes an aura that can shock people's hearts, and this kind of headdress is usually worn by sorcerers during Shinto ritual festivals.</description>
+    <graphicData>
+      <texPath>Things/Armor/THHelmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/THHelmet</wornGraphicPath>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>119</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  
+  <ThingDef ParentName="THArmorHelmetBase">
+    <defName>THHelmetB</defName>
+	<label>Imitation Phoenix Crown (B)</label>
+    <description>Styled to resemble real dragons, colonists often wore such headdresses to show off their distinctive style, and such headdresses were sought after by a few colonists.</description>
+    <graphicData>
+      <texPath>Things/Armor/THHelmetB</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Things/Armor/THHelmetB</wornGraphicPath>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>119</displayPriority>
+    </recipeMaker>
+  <verbs>
+      <li>
+        <verbClass>Verb_Smokepop</verbClass>
+        <label>pop smoke</label>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <targetable>false</targetable>
+        <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+        <onlyManualCast>True</onlyManualCast>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

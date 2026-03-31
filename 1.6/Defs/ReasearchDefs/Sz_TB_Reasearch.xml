@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>Celestial</defName>
+    <label>Forged Celestial</label>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>SZ_XianBing</defName>
+    <label>Description of differences</label>
+    <description>In the study of the various ancient books, some of the contents recorded in the Record of Descriptions of Differences caught our attention, and after data simulation, we found that some of the strange things recorded in it were actually related to some of the contents encrypted by the celestiall mechanoids, and we believe that after precise research and calculation, we can initially unravel the secrets of the celestiall mechanoids by virtue of the key information contained in the ancient books.</description>
+    <techLevel>Spacer</techLevel>
+    <baseCost>2000</baseCost>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <prerequisites>
+      <li>Fabrication</li>
+    </prerequisites>
+    <tab>Celestial</tab><!--科技-->
+    <researchViewX>0</researchViewX>
+    <researchViewY>0</researchViewY>
+    <requiredResearchFacilities><!--所需设施-->
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SZ_XianBing2</defName>
+    <label>Halberd-making - Alchemy</label>
+    <description>The legendary invincible Battlefield destroyer mechanoid has been shattered by us, so that with further knowledge of the celestiall mechanoid, we should be able to unlock the secrets of the powerful weapon used by the Battlefield destroyer mechanoid, the Battlefield halberd, and at the same time, the research on the lost techniques about alchemy should also have a breakthrough.</description>
+    <techLevel>Spacer</techLevel>
+    <baseCost>2000</baseCost>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <prerequisites>
+      <li>SZ_XianBing</li>
+    </prerequisites>
+    <requiredAnalyzed>
+      <!--所使用的研究芯片-->
+      <li>TianbingChip</li>
+    </requiredAnalyzed>
+    <tab>Celestial</tab>
+    <!--科技-->
+    <researchViewX>1</researchViewX>
+    <researchViewY>0</researchViewY>
+    <requiredResearchFacilities>
+      <!--所需设施-->
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef> 
+  <ResearchProjectDef>
+    <defName>SZ_XianBing3</defName>
+    <label>Out of this world and beyond</label>
+    <description>With the breaking of the Tai Hao mechanoid, the most mysterious layer of celestiall technology will be unraveled by us. All the secrets are waiting for us to discover in the wreckage of Tai Hao's mechanoid.</description>
+    <techLevel>Spacer</techLevel>
+    <baseCost>12000</baseCost>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <prerequisites>
+      <li>SZ_XianBing2</li>
+    </prerequisites>
+    <requiredAnalyzed>
+      <!--所使用的研究芯片-->
+      <li>TaihaoChip</li>
+    </requiredAnalyzed>
+    <tab>Celestial</tab>
+    <!--科技-->
+    <researchViewX>2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <requiredResearchFacilities>
+      <!--所需设施-->
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+
+
+</Defs>
